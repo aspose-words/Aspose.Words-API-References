@@ -4,6 +4,8 @@ linktitle: Aspose.Words Product Family
 additionalTitle: Aspose API References
 description: The comprehensive Aspose.Words API Reference empowers developers with advanced document processing capabilities, enabling efficient manipulation and generation of Word documents.
 type: docs
+layout: family
+family: words
 weight: 10
 url: /
 keywords: "Aspose.Words for .NET, Aspose Words, Aspose API Reference."
