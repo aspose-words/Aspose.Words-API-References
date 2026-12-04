@@ -3,6 +3,10 @@ title: Семейство продуктов Aspose.Words
 additionalTitle: Ссылки на API Aspose
 description: "Aspose.Words — это библиотека классов, которую разработчики могут использовать на различных платформах для решения различных задач обработки документов."
 type: docs
+layout: family
+family: words
+family_translated: [net, java, cpp]
+family_english: ["java/com.aspose.words.net.system", "java/com.aspose.words.net.system.data", "java/com.aspose.words.net.system.data.common", "java/com.aspose.words.net.system.globalization"]
 weight: 10
 url: /ru/
 keywords: "Aspose.Words for .NET, Aspose Words, Aspose API Reference."

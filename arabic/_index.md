@@ -3,6 +3,9 @@ title: عائلة منتجات Aspose.Words
 additionalTitle: مراجع Aspose API
 description: "Aspose.Words مكتبة صفية يمكن للمطورين استخدامها لمنصات مختلفة لمجموعة متنوعة من مهام معالجة المستندات."
 type: docs
+layout: family
+family: words
+family_translated: [net]
 weight: 10
 url: /ar/
 keywords: "Aspose.Words for .NET, Aspose Words, Aspose API Reference."

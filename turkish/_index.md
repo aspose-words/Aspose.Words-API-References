@@ -3,6 +3,9 @@ title: Aspose.Words Ürün Ailesi
 additionalTitle: Aspose API Referansları
 description: "Aspose.Words, geliştiriciler tarafından çeşitli platformlar için çeşitli belge işleme görevleri için kullanılabilecek bir sınıf kitaplığıdır."
 type: docs
+layout: family
+family: words
+family_translated: [net]
 weight: 10
 url: /tr/
 keywords: "Aspose.Words for .NET, Aspose Words, Aspose API Reference."
