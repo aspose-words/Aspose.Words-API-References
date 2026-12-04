@@ -3,6 +3,9 @@ title: Famiglia di prodotti Aspose.Words
 additionalTitle: Aspose i riferimenti dell'API
 description: "Aspose.Words è una libreria di classi che può essere utilizzata dagli sviluppatori per varie piattaforme per una varietà di attività di elaborazione dei documenti."
 type: docs
+layout: family
+family: words
+family_translated: [net]
 weight: 10
 url: /it/
 keywords: "Aspose.Words per .NET, Aspose Words, Aspose API Reference."

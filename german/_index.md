@@ -3,6 +3,9 @@ title: Aspose.Words-Produktfamilie
 additionalTitle: Aspose-API-Referenzen
 description: "Aspose.Words ist eine Klassenbibliothek, die von Entwicklern für verschiedene Plattformen für eine Vielzahl von Dokumentenverarbeitungsaufgaben verwendet werden kann."
 type: docs
+layout: family
+family: words
+family_translated: [net]
 weight: 10
 url: /de/
 keywords: "Aspose.Words für .NET, Aspose Words, Aspose-API-Referenz."

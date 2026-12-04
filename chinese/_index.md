@@ -3,6 +3,9 @@ title: Aspose.Words 产品系列
 additionalTitle: Aspose API 参考
 description: "Aspose.Words 是一个类库，可供各种平台的开发人员用于各种文档处理任务。"
 type: docs
+layout: family
+family: words
+family_translated: [net, java]
 weight: 12
 url: /zh/
 keywords: "Aspose.Words for .NET, Aspose Words, Aspose API Reference."
