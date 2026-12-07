@@ -20,6 +20,8 @@ public DigitalSignatureTimestampSettings TimestampSettings { get; set; }
 
 When this property is set to a valid [`DigitalSignatureTimestampSettings`](../../digitalsignaturetimestampsettings/) object, and [`XmlDsigLevel`](../xmldsiglevel/) is set to XAdEsT or higher, the digital signature will be time-stamped.
 
+This is only relevant for the following document formats: DOC, DOCX, and XPS. It is ignored in other document formats, which always produce a signature without a timestamp.
+
 ## Examples
 
 Shows how to sign a document with timestamping using DigitalSignatureUtil.

@@ -158,6 +158,7 @@ public class Document : DocumentBase
 | [RemoveBlankPages](../../aspose.words/document/removeblankpages/)() | Removes blank pages from the document. |
 | [RemoveChild&lt;T&gt;](../../aspose.words/compositenode/removechild/)(*T*) | Removes the specified child node. |
 | [RemoveCustomizations](../../aspose.words/document/removecustomizations/)() | Removes toolbar and keyboard command customizations from the document. |
+| [RemoveDocumentInformation](../../aspose.words/document/removedocumentinformation/)(*[RemoveDocumentInformationType](../removedocumentinformationtype/)*) | Removes the specified kinds of information from the document. |
 | [RemoveExternalSchemaReferences](../../aspose.words/document/removeexternalschemareferences/)() | Removes external XML schema references from this document. |
 | [RemoveMacros](../../aspose.words/document/removemacros/)() | Removes all macros (the VBA project) as well as toolbars and command customizations from the document. |
 | [RemoveSmartTags](../../aspose.words/compositenode/removesmarttags/)() | Removes all [`SmartTag`](../../aspose.words.markup/smarttag/) descendant nodes of the current node. |

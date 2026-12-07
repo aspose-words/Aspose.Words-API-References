@@ -46,13 +46,7 @@ Unlike [`OpenAiModel`](../openaimodel/) / [`GoogleAiModel`](../googleaimodel/) /
 
 Aspose.LLM is not a dependency of Aspose.Words. To use this class, install the Aspose.LLM package (version 26.6.0 or higher) into your project, so that Aspose.LLM.dll is placed next to Aspose.Words.dll. If it cannot be loaded, the first call to the model throws InvalidOperationException.
 
-Aspose.LLM has its own license, separate from the Aspose.Words license. You should set it directly, the same way as for any other Aspose product, for example:
-
-```csharp
-new Aspose.LLM.License().SetLicense("Aspose.Total.lic");
-```
-
-This class does not manage that license itself.
+Aspose.LLM has its own license, separate from the Aspose.Words license. You should set it directly, the same way as for any other Aspose product. This class does not manage that license itself.
 
 The native runtime and the model weights are downloaded by Aspose.LLM on the first request.
 

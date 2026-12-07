@@ -5,7 +5,7 @@ articleTitle: ShowPageBorder
 second_title: Aspose.Words for .NET
 description: Discover the SvgSaveOptions ShowPageBorder property to customize your page outline. Control borders effortlessly—default setting is true for easy use!
 type: docs
-weight: 110
+weight: 130
 url: /net/aspose.words.saving/svgsaveoptions/showpageborder/
 ---
 ## SvgSaveOptions.ShowPageBorder property

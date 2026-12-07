@@ -37,14 +37,22 @@ doc.StopTrackRevisions();
 doc.RemovePersonalInformation = saveWithoutPersonalInfo;
 
 // This option will not take effect during a save operation made using Aspose.Words.
-// Personal data will be removed from our document with the flag set when we save it manually using Microsoft Word.
+// Personal data will be removed from document with the flag set when we save it manually using Microsoft Word.
 doc.Save(ArtifactsDir + "Document.RemovePersonalInformation.docx");
 doc = new Document(ArtifactsDir + "Document.RemovePersonalInformation.docx");
 
 Assert.That(doc.RemovePersonalInformation, Is.EqualTo(saveWithoutPersonalInfo));
-Assert.That(doc.BuiltInDocumentProperties.Author, Is.EqualTo("John Doe"));
-Assert.That(doc.BuiltInDocumentProperties.Company, Is.EqualTo("Placeholder Inc."));
 Assert.That(doc.Revisions[0].Author, Is.EqualTo("John Doe"));
+
+if (saveWithoutPersonalInfo) {
+    Assert.That(doc.BuiltInDocumentProperties.Author, Is.Empty);
+    Assert.That(doc.BuiltInDocumentProperties.Company, Is.Empty);
+}
+else
+{
+    Assert.That(doc.BuiltInDocumentProperties.Author, Is.EqualTo("John Doe"));
+    Assert.That(doc.BuiltInDocumentProperties.Company, Is.EqualTo("Placeholder Inc."));
+}
 ```
 
 ### See Also

@@ -5,7 +5,7 @@ articleTitle: RemoveJavaScriptFromLinks
 second_title: Aspose.Words for .NET
 description: Optimize SVG files with SvgSaveOptions, easily remove JavaScript from links for cleaner code. Enhance performance and security with this simple setting!
 type: docs
-weight: 60
+weight: 80
 url: /net/aspose.words.saving/svgsaveoptions/removejavascriptfromlinks/
 ---
 ## SvgSaveOptions.RemoveJavaScriptFromLinks property

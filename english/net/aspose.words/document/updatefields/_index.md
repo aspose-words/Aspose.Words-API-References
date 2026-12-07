@@ -5,7 +5,7 @@ articleTitle: UpdateFields
 second_title: Aspose.Words for .NET
 description: Revamp your document with the UpdateFields method—efficiently refresh all field values for enhanced accuracy and seamless editing.
 type: docs
-weight: 830
+weight: 840
 url: /net/aspose.words/document/updatefields/
 ---
 ## Document.UpdateFields method
