@@ -5,12 +5,12 @@ articleTitle: ResourceSavingCallback
 second_title: Aspose.Words for .NET
 description: Control image resource saving with SvgSaveOptions' ResourceSavingCallback. Optimize SVG exports for better quality and efficiency.
 type: docs
-weight: 70
+weight: 90
 url: /net/aspose.words.saving/svgsaveoptions/resourcesavingcallback/
 ---
 ## SvgSaveOptions.ResourceSavingCallback property
 
-Allows to control how resources (images) are saved when a document is exported to SVG format.
+Allows to control how resources (images and fonts) are saved when a document is exported to SVG format.
 
 ```csharp
 public IResourceSavingCallback ResourceSavingCallback { get; set; }

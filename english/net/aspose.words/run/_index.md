@@ -5,7 +5,7 @@ articleTitle: Run
 second_title: Aspose.Words for .NET
 description: Discover Aspose.Words.Run, a powerful class for managing character runs with consistent font formatting, enhancing your document processing efficiency.
 type: docs
-weight: 5660
+weight: 5670
 url: /net/aspose.words/run/
 ---
 ## Run class

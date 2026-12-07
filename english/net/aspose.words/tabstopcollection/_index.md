@@ -5,7 +5,7 @@ articleTitle: TabStopCollection
 second_title: Aspose.Words for .NET
 description: Discover Aspose.Words.TabStopCollection. Easily manage custom tab stops for paragraphs and styles, enhancing your document formatting with precision.
 type: docs
-weight: 7200
+weight: 7210
 url: /net/aspose.words/tabstopcollection/
 ---
 ## TabStopCollection class

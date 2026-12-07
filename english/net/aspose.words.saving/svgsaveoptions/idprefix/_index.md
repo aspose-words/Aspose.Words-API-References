@@ -5,12 +5,12 @@ articleTitle: IdPrefix
 second_title: Aspose.Words for .NET
 description: Discover the SvgSaveOptions IdPrefix property, which customizes element IDs in your output document for better organization and clarity. Enhance your SVG files today!
 type: docs
-weight: 40
+weight: 60
 url: /net/aspose.words.saving/svgsaveoptions/idprefix/
 ---
 ## SvgSaveOptions.IdPrefix property
 
-Specifies a prefix that is prepended to all generated element IDs in the output document. Default value is null and no prefix is prepended.
+Specifies a prefix that is prepended to all generated element IDs in the output document. Default value is `null` and no prefix is prepended.
 
 ```csharp
 public string IdPrefix { get; set; }

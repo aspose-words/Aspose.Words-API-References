@@ -6,6 +6,7 @@ type: docs
 layout: family
 family: words
 family_translated: [net, java]
+family_english: ["java/com.aspose.words.net.system", "java/com.aspose.words.net.system.data", "java/com.aspose.words.net.system.data.common", "java/com.aspose.words.net.system.globalization"]
 weight: 12
 url: /zh/
 keywords: "Aspose.Words for .NET, Aspose Words, Aspose API Reference."

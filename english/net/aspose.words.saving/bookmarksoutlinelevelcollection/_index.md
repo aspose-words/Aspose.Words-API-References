@@ -5,7 +5,7 @@ articleTitle: BookmarksOutlineLevelCollection
 second_title: Aspose.Words for .NET
 description: Discover the Aspose.Words.Saving.BookmarksOutlineLevelCollection class—a powerful tool for managing bookmarks and enhancing document navigation effortlessly.
 type: docs
-weight: 5690
+weight: 5700
 url: /net/aspose.words.saving/bookmarksoutlinelevelcollection/
 ---
 ## BookmarksOutlineLevelCollection class

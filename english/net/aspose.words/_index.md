@@ -153,6 +153,7 @@ The **Aspose.Words** namespace provides classes for generating, converting, modi
 | [PaperSize](./papersize/) | Specifies paper size. |
 | [ParagraphAlignment](./paragraphalignment/) | Specifies text alignment in a paragraph. |
 | [ProtectionType](./protectiontype/) | Protection type for a document. |
+| [RemoveDocumentInformationType](./removedocumentinformationtype/) | Specifies the kinds of information that can be removed from a document by [`RemoveDocumentInformation`](../aspose.words/document/removedocumentinformation/). |
 | [RevisionsView](./revisionsview/) | Allows to specify whether to work with the original or revised version of a document. |
 | [RevisionType](./revisiontype/) | Specifies the type of change being tracked in [`Revision`](../aspose.words/revision/). |
 | [SaveFormat](./saveformat/) | Indicates the format in which the document is saved. |
