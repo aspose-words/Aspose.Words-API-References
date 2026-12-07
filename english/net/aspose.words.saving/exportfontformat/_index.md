@@ -5,12 +5,12 @@ articleTitle: ExportFontFormat
 second_title: Aspose.Words for .NET
 description: Discover Aspose.Words.Saving.ExportFontFormat enum for optimal font export when rendering to HTML fixed format. Enhance your document's visual quality!
 type: docs
-weight: 5850
+weight: 5860
 url: /net/aspose.words.saving/exportfontformat/
 ---
 ## ExportFontFormat enumeration
 
-Indicates the format that is used to export fonts while rendering to HTML fixed format.
+Indicates the format that is used to export fonts while rendering to HTML fixed or SVG format.
 
 ```csharp
 public enum ExportFontFormat
@@ -53,5 +53,6 @@ else
 ### See Also
 
 * property [FontFormat](../htmlfixedsaveoptions/fontformat/)
+* property [FontFormat](../svgsaveoptions/fontformat/)
 * namespace [Aspose.Words.Saving](../../aspose.words.saving/)
 * assembly [Aspose.Words](../../)

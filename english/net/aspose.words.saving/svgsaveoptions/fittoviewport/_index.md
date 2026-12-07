@@ -5,7 +5,7 @@ articleTitle: FitToViewPort
 second_title: Aspose.Words for .NET
 description: Discover how the SvgSaveOptions FitToViewPort property optimizes your SVG output to perfectly fill any browser window or container for stunning visuals.
 type: docs
-weight: 30
+weight: 40
 url: /net/aspose.words.saving/svgsaveoptions/fittoviewport/
 ---
 ## SvgSaveOptions.FitToViewPort property

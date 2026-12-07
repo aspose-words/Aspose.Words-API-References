@@ -5,7 +5,7 @@ articleTitle: TextOutputMode
 second_title: Aspose.Words for .NET
 description: Discover the SvgSaveOptions TextOutputMode property, which controls text rendering in SVG for enhanced visual quality and customization. Optimize your graphics today!
 type: docs
-weight: 120
+weight: 140
 url: /net/aspose.words.saving/svgsaveoptions/textoutputmode/
 ---
 ## SvgSaveOptions.TextOutputMode property
