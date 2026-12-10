@@ -19,9 +19,10 @@ when saving in SVG format.
 
 | Name | Description |
 | --- | --- |
-| USE_SVG_FONTS | SVG fonts are used to render text. Note, not all browsers support SVG fonts. |
-| USE_TARGET_MACHINE_FONTS | Fonts installed on the target machine are used to render text.  Note, if some of fonts used in the document are not available on the target machine, document can look differently. |
-| USE_PLACED_GLYPHS | Text is rendered using curves. Note, text selection will not work if you use this option. |
+| USE_SVG_FONTS | SVG fonts are used to render text. |
+| USE_TARGET_MACHINE_FONTS | Fonts installed on the target machine are used to render text. |
+| USE_PLACED_GLYPHS | Text is rendered using curves. |
+| USE_WEB_FONTS | Fonts used in the document are attached to the output SVG via the CSS 3 ``@font-face`` at-rule, so text looks the same regardless of the fonts installed on the target machine. |
 
 ### Examples
 
@@ -35,6 +36,34 @@ options.fit_to_view_port = True
 options.show_page_border = False
 options.text_output_mode = aw.saving.SvgTextOutputMode.USE_PLACED_GLYPHS
 doc.save(file_name=ARTIFACTS_DIR + 'SvgSaveOptions.SaveLikeImage.svg', save_options=options)
+```
+
+Shows how to export SVG text with linked or embedded TrueType web fonts.
+
+```python
+doc = aw.Document()
+doc.font_settings = aw.fonts.FontSettings()
+doc.font_settings.set_fonts_sources(
+    sources=[aw.fonts.FileFontSource(file_path=FONTS_DIR + "Arvo-Regular.ttf")]
+)
+
+builder = aw.DocumentBuilder(doc=doc)
+builder.font.name = "Arvo"
+builder.write("Text with a web font.")
+
+options = aw.saving.SvgSaveOptions()
+options.text_output_mode = aw.saving.SvgTextOutputMode.USE_WEB_FONTS
+options.font_format = aw.saving.ExportFontFormat.TTF
+options.export_embedded_fonts = False
+
+# Save the font as a separate file referenced by the SVG.
+linked_svg_path = ARTIFACTS_DIR + "SvgSaveOptions.UseWebFonts.Linked.svg"
+doc.save(file_name=linked_svg_path, save_options=options)
+
+# Embed the font in the SVG as a Base64 data URI.
+embedded_svg_path = ARTIFACTS_DIR + "SvgSaveOptions.UseWebFonts.Embedded.svg"
+options.export_embedded_fonts = True
+doc.save(file_name=embedded_svg_path, save_options=options)
 ```
 
 ### See Also

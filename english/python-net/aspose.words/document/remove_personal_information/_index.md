@@ -47,9 +47,13 @@ doc.remove_personal_information = save_without_personal_info
 doc.save(file_name=ARTIFACTS_DIR + 'Document.RemovePersonalInformation.docx')
 doc = aw.Document(file_name=ARTIFACTS_DIR + 'Document.RemovePersonalInformation.docx')
 self.assertEqual(save_without_personal_info, doc.remove_personal_information)
-self.assertEqual('John Doe', doc.built_in_document_properties.author)
-self.assertEqual('Placeholder Inc.', doc.built_in_document_properties.company)
 self.assertEqual('John Doe', doc.revisions[0].author)
+if(save_without_personal_info):
+    self.assertEqual('', doc.built_in_document_properties.author)
+    self.assertEqual('', doc.built_in_document_properties.company)
+else:
+    self.assertEqual('John Doe', doc.built_in_document_properties.author)
+    self.assertEqual('Placeholder Inc.', doc.built_in_document_properties.company)
 ```
 
 ### See Also
