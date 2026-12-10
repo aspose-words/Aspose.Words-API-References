@@ -12,7 +12,8 @@ url: /python-net/aspose.words.saving/svgsaveoptions/id_prefix/
 ## SvgSaveOptions.id_prefix property
 
 Specifies a prefix that is prepended to all generated element IDs in the output document.
-Default value is null and no prefix is prepended.
+Default value is ``None`` and no prefix is prepended.
+
 
 
 ```python
