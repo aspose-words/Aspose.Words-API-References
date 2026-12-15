@@ -58,6 +58,7 @@ doc.updateListLabels();
 expect(paras.at(0).listLabel.labelString).toEqual("001.");
 expect(paras.at(1).listLabel.labelString).toEqual("001.");
 expect(paras.at(2).listLabel.labelString).toEqual("002.");
+doc.close();
 ```
 
 ### See Also

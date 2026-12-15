@@ -35,6 +35,7 @@ doc.sections.clear();
 
 expect(doc.getChildNodes(aw.NodeType.Any, true).count).toEqual(0);
 expect(doc.getText().trim()).toEqual('');
+doc.close();
 ```
 
 ### See Also

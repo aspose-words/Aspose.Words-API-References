@@ -57,6 +57,7 @@ saveOptions.saveFormat = aw.SaveFormat.Pdf;
 saveOptions.outlineOptions.headingsOutlineLevels = 2;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.headingsOutlineLevels.pdf", saveOptions);
+doc.close();
 ```
 
 ### See Also

@@ -34,6 +34,7 @@ expect(dataPoint.format.isDefined).toEqual(true);
 dataPoint.format.setDefaultFill();
 
 doc.save(base.artifactsDir + "Charts.ResetDataPointFill.docx");
+doc.close();
 ```
 
 ### See Also

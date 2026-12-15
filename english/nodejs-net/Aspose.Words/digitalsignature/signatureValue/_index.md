@@ -32,6 +32,7 @@ for (var i = 0; i < doc.digitalSignatures.count; i++) {
                                  "MhnGvDURv9KEhC25DDF1al8NRVR71TF3CjHVZXpYu7edQS5/yLw/k5CiFZzCp1+MmhOdYPcVO+Fm" +
                                  "+9fKr2iNLeyYB+fgEeZHfTqTFM2WwAqo=");
 }
+doc.close();
 ```
 
 ### See Also

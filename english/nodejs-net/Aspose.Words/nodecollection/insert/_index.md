@@ -79,6 +79,7 @@ runs.remove(run);
 expect(doc.getText().trim()).toEqual("Run 1. Run 3.");
 expect(run).not.toBe(null);
 expect(runs.contains(run)).toEqual(false);
+doc.close();
 ```
 
 ### See Also

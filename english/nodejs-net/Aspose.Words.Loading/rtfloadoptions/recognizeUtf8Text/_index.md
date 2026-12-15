@@ -46,6 +46,7 @@ let doc = new aw.Document(base.myDir + "UTF-8 characters.rtf", loadOptions);
 expect(doc.firstSection.body.getText().trim()).toEqual(recognizeUtf8Text
   ? "“John Doe´s list of currency symbols”™\r€, ¢, £, ¥, ¤"
   : "â€œJohn DoeÂ´s list of currency symbolsâ€\u009dâ„¢\râ‚¬, Â¢, Â£, Â¥, Â¤");
+doc.close();
 ```
 
 ### See Also

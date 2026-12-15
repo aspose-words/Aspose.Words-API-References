@@ -44,6 +44,7 @@ for (var style of doc.styles)
 
   expect(style.document.referenceEquals(doc)).toBe(true);
 }
+doc.close();
 ```
 
 Shows how to create and use a paragraph style with list formatting.

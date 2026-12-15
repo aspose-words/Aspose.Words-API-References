@@ -52,10 +52,12 @@ TestUtil.verifyImageInShape(1600, 1600, aw.Drawing.ImageType.Wmf, shape);
 let loadOptions = new aw.Loading.LoadOptions();
 loadOptions.convertMetafilesToPng = true;
 
+doc.close();
 doc = new aw.Document(base.artifactsDir + "Image.CreateImageDirectly.docx", loadOptions);
 shape = doc.getShape(0, true);
 
 TestUtil.verifyImageInShape(1666, 1666, aw.Drawing.ImageType.Png, shape);
+doc.close();
 ```
 
 ### See Also

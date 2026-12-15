@@ -54,6 +54,7 @@ let saveOptions = new aw.Saving.ImageSaveOptions(aw.SaveFormat.Emf);
 saveOptions.useGdiEmfRenderer = useGdiEmfRenderer;
 
 doc.save(base.artifactsDir + "ImageSaveOptions.Renderer.emf", saveOptions);
+doc.close();
 ```
 
 ### See Also

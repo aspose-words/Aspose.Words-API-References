@@ -5,7 +5,7 @@ articleTitle: Style class
 second_title: Aspose.Words for Node.js
 description: "Aspose.Words.Style class. Represents a single built-in or user-defined style"
 type: docs
-weight: 1300
+weight: 1310
 url: /nodejs-net/aspose.words/style/
 ---
 
@@ -85,6 +85,7 @@ expect([...doc.styles].every(s => s.name == "MyStyle")).toEqual(false);
 expect(firstParagraphStyle.font.name).toEqual("Times New Roman");
 expect(firstParagraphStyle.font.size).toEqual(12.0);
 expect(firstParagraphStyle.font.color).toEqual(base.emptyColor);
+doc.close();
 ```
 
 Shows how to create and use a paragraph style with list formatting.

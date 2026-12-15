@@ -121,6 +121,7 @@ let cloneWithoutChildren = para.clone(false).asParagraph();
 
 expect(cloneWithoutChildren.hasChildNodes).toEqual(false);
 expect(cloneWithoutChildren.getText().trim()).toEqual('');
+doc.close();
 ```
 
 Shows how to traverse through a composite node's collection of child nodes.
@@ -187,6 +188,7 @@ while (curNode != null)
 }
 
 expect(doc.getChildNodes(aw.NodeType.Table, true).count).toEqual(0);
+doc.close();
 ```
 
 ### See Also

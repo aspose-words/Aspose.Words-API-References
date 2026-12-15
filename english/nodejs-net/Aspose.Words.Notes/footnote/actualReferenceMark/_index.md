@@ -39,6 +39,7 @@ doc.updateFields();
 doc.updateActualReferenceMarks();
 
 expect(footnote.actualReferenceMark).toEqual("1");
+doc.close();
 ```
 
 ### See Also

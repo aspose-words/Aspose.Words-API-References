@@ -48,6 +48,7 @@ yTickLabels.orientation = aw.Drawing.ShapeTextOrientation.Horizontal;
 yTickLabels.rotation = 45;
 
 doc.save(base.artifactsDir + "Charts.TickLabelsOrientationRotation.docx");
+doc.close();
 ```
 
 ### See Also

@@ -52,6 +52,7 @@ doc.save(base.artifactsDir + "HtmlFixedSaveOptions.pageMargins.html", saveOption
 let outDocContents = fs.readFileSync(base.artifactsDir + "HtmlFixedSaveOptions.pageMargins/styles.css").toString();
 
 expect(outDocContents.includes(".awpage { position:relative; border:solid 1pt black; margin:15pt auto 15pt auto; overflow:hidden; }")).toBeTruthy();
+doc.close();
 ```
 
 ### See Also

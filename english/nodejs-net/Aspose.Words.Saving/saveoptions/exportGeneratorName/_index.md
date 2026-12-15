@@ -32,6 +32,7 @@ let saveOptions = new aw.Saving.OoxmlSaveOptions();
 saveOptions.exportGeneratorName = false;
 
 doc.save(base.artifactsDir + "OoxmlSaveOptions.exportGeneratorName.docx", saveOptions);
+doc.close();
 ```
 
 ### See Also

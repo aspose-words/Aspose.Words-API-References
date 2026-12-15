@@ -33,6 +33,7 @@ let tag = doc.getChild(aw.NodeType.StructuredDocumentTagRangeStart, 0, true).asS
 
 if (tag.appearance == aw.Markup.SdtAppearance.Hidden)
   tag.appearance = aw.Markup.SdtAppearance.Tags;
+doc.close();
 ```
 
 ### See Also

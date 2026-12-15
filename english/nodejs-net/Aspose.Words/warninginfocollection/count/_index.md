@@ -30,6 +30,7 @@ let doc = new aw.Document(base.myDir + "FB2 document.fb2", lo);
 
 expect(warnings.at(0).description).toEqual("The original file load format is FB2, which is not supported by Aspose.words. The file is loaded as an XML document.");
 expect(warnings.count).toEqual(1);
+doc.close();
 ```
 
 ### See Also

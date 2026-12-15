@@ -51,6 +51,7 @@ expect(shape.isImage).toEqual(true);
 expect(shape.imageData.imageBytes).not.toEqual(null);
 expect(aw.ConvertUtil.pointToPixel(shape.width)).toBeCloseTo(32, 2);
 expect(aw.ConvertUtil.pointToPixel(shape.height)).toBeCloseTo(32, 2);
+doc.close();
 ```
 
 ### See Also

@@ -69,6 +69,7 @@ switch (htmlOfficeMathOutputMode)
        '</p>')).not.toEqual(-1);
     break;
 }
+doc.close();
 ```
 
 ### See Also

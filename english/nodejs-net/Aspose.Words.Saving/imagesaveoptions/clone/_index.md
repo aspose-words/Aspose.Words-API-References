@@ -40,7 +40,8 @@ imageSaveOptions.pixelFormat = imagePixelFormat;
 expect(imageSaveOptions.clone()).not.toBe(imageSaveOptions);
 expect(imageSaveOptions.clone()).toEqual(imageSaveOptions);
 
-doc.save(base.artifactsDir + "ImageSaveOptions.pixelFormat.png", imageSaveOptions);
+const outputFile = base.artifactsDir + "ImageSaveOptions.PixelFormat.png";
+doc.save(outputFile, imageSaveOptions);
 ```
 
 ### See Also

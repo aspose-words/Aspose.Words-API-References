@@ -181,6 +181,7 @@ para.appendChild(run);
 expect(doc.getText().trim()).toEqual("Hello World!");
 
 doc.save(base.artifactsDir + "Section.CreateManually.docx");
+doc.close();
 ```
 
 ### See Also

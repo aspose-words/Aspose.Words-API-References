@@ -5,7 +5,7 @@ articleTitle: copyStylesFromTemplate method
 second_title: Aspose.Words for Node.js
 description: "Aspose.Words.Document.copyStylesFromTemplate method"
 type: docs
-weight: 580
+weight: 590
 url: /nodejs-net/aspose.words/document/copyStylesFromTemplate/
 ---
 

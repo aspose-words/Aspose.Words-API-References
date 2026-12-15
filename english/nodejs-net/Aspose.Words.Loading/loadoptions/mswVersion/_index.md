@@ -43,6 +43,7 @@ let doc = new aw.Document(base.myDir + "Document.docx", loadOptions);
 
 // The style's line spacing will have this value when loaded by Microsoft Word 2007 specification.
 expect(doc.styles.defaultParagraphFormat.lineSpacing).toBeCloseTo(12.95, 2);
+doc.close();
 ```
 
 ### See Also

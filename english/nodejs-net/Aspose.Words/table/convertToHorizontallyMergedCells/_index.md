@@ -61,6 +61,7 @@ expect(row.cells.at(3).cellFormat.horizontalMerge).toEqual(aw.Tables.CellMerge.N
 expect(row.cells.at(4).cellFormat.horizontalMerge).toEqual(aw.Tables.CellMerge.First);
 expect(row.cells.at(5).cellFormat.horizontalMerge).toEqual(aw.Tables.CellMerge.Previous);
 expect(row.cells.at(6).cellFormat.horizontalMerge).toEqual(aw.Tables.CellMerge.None);
+doc.close();
 ```
 
 ### See Also

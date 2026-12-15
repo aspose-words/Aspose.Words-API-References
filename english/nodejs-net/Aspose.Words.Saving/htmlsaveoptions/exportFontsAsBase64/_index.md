@@ -46,6 +46,7 @@ let outDocContents = fs.readFileSync(base.artifactsDir + "HtmlSaveOptions.export
 expect(exportImagesAsBase64
   ? outDocContents.includes("<img src=\"data:image/png;base64")
   : outDocContents.includes("<img src=\"HtmlSaveOptions.exportImagesAsBase64.001.png\"")).toBe(true);
+doc.close();
 ```
 
 Shows how to embed fonts inside a saved HTML document.
@@ -59,6 +60,7 @@ options.cssStyleSheetType = aw.Saving.CssStyleSheetType.Embedded;
 options.prettyFormat = true;
 
 doc.save(base.artifactsDir + "HtmlSaveOptions.exportFontsAsBase64.html", options);
+doc.close();
 ```
 
 ### See Also

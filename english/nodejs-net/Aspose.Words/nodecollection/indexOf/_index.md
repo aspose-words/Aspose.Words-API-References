@@ -53,6 +53,7 @@ expect(table.indexOf(row)).toEqual(2);
 let cell = row.lastCell;
 
 expect(row.indexOf(cell)).toEqual(4);
+doc.close();
 ```
 
 ### See Also

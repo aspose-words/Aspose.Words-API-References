@@ -53,6 +53,7 @@ expect(fontSources.at(0).getAvailableFonts().Any(f => f.fullFontName == "Courier
 
 // Aspose.words will now use the default font in place of any missing fonts during any rendering calls.
 doc.save(base.artifactsDir + "FontSettings.defaultFontName.pdf");
+doc.close();
 ```
 
 ### See Also

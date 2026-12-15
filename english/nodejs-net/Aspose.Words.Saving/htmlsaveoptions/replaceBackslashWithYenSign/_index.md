@@ -41,6 +41,7 @@ let saveOptions = new aw.Saving.HtmlSaveOptions();
 saveOptions.replaceBackslashWithYenSign = true;
 
 doc.save(base.artifactsDir + "HtmlSaveOptions.replaceBackslashWithYenSign.html", saveOptions);
+doc.close();
 ```
 
 ### See Also

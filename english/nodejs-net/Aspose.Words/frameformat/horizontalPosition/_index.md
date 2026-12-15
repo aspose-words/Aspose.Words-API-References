@@ -38,6 +38,7 @@ expect(paragraphFrame.frameFormat.horizontalDistanceFromText).toEqual(9.0);
 expect(paragraphFrame.frameFormat.verticalPosition).toEqual(20.5);
 expect(paragraphFrame.frameFormat.relativeVerticalPosition).toEqual(aw.Drawing.RelativeVerticalPosition.Paragraph);
 expect(paragraphFrame.frameFormat.verticalDistanceFromText).toEqual(0.0);
+doc.close();
 ```
 
 ### See Also

@@ -55,6 +55,8 @@ let secondDoc = new aw.Document(base.myDir + "Document.docx");
 const apiKey = process.env.API_KEY;
 if (!apiKey) {
   console.warn("API_KEY environment variable is not set.");
+  secondDoc.close();
+  firstDoc.close();
   return;
 }
 

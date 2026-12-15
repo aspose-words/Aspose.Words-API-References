@@ -145,6 +145,7 @@ let glossaryDoc = new aw.BuildingBlocks.GlossaryDocument();
 doc.glossaryDocument = glossaryDoc;
 
 expect(glossaryDoc.getType().baseType).toEqual(typeof(DocumentBase));
+doc.close();
 ```
 
 ### See Also

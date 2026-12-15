@@ -43,6 +43,7 @@ let saveOptions = new aw.Saving.PdfSaveOptions();
 saveOptions.attachmentsEmbeddingMode = aw.Saving.PdfAttachmentsEmbeddingMode.Annotations;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.PdfEmbedAttachments.pdf", saveOptions);
+doc.close();
 ```
 
 ### See Also

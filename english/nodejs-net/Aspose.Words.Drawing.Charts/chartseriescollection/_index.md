@@ -86,6 +86,8 @@ expect(chartData.at(2).name).toEqual("Series 4");
 // before we can begin working on a blank chart.
 chartData.clear();
 expect(chartData.count).toEqual(0);
+
+doc.close();
 ```
 
 ### See Also

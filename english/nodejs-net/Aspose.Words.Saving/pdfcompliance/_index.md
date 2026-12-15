@@ -62,6 +62,7 @@ let saveOptions = new aw.Saving.PdfSaveOptions();
 saveOptions.compliance = pdfCompliance;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.compliance.pdf", saveOptions);
+doc.close();
 ```
 
 ### See Also

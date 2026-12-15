@@ -80,6 +80,7 @@ doc.save(base.artifactsDir + "BookmarksOutlineLevelCollection.BookmarkLevels.pdf
 
 // Emptying this collection will preserve the bookmarks and put them all on the same outline level.
 outlineLevels.clear();
+doc.close();
 ```
 
 ### See Also

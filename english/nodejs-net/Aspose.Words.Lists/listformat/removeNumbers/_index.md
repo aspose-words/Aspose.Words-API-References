@@ -126,6 +126,7 @@ for (let n of paras)
   n.asParagraph().listFormat.removeNumbers();
 
 expect(paras.filter(n => n.asParagraph().listFormat.isListItem).length).toEqual(0);
+doc.close();
 ```
 
 ### See Also

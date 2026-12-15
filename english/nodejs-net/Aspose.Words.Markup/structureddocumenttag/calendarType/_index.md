@@ -62,6 +62,7 @@ let builder = new aw.DocumentBuilder(doc);
 builder.insertNode(sdtDate);
 
 doc.save(base.artifactsDir + "StructuredDocumentTag.date.docx");
+doc.close();
 ```
 
 ### See Also

@@ -87,6 +87,7 @@ expect(variables.contains("Home address")).toEqual(false);
 variables.clear();
 
 expect(variables.count).toEqual(0);
+doc.close();
 ```
 
 ### See Also

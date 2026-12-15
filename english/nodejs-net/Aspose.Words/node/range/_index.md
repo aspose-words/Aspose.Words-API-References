@@ -40,6 +40,7 @@ doc.sections.at(0).range.delete();
 
 expect(doc.sections.count).toEqual(1);
 expect(doc.getText().trim()).toEqual("Section 2.");
+doc.close();
 ```
 
 ### See Also

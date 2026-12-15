@@ -55,6 +55,7 @@ for (let node of tags)
   expect(sdt.style.styleIdentifier).toEqual(aw.StyleIdentifier.Quote);
   expect(sdt.styleName).toEqual("Quote");
 }
+doc.close();
 ```
 
 ### See Also

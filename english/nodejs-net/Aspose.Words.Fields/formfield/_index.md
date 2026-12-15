@@ -163,7 +163,9 @@ formField.font.color = "#FF0000";
 
 formField.result = "Aspose.formField";
 
-doc = DocumentHelper.saveOpen(doc);
+const reopenedDocument2 = DocumentHelper.saveOpen(doc);
+doc.close();
+doc = reopenedDocument2;
 
 let formFieldRun = doc.firstSection.body.firstParagraph.runs.at(1);
 
@@ -171,6 +173,7 @@ expect(formFieldRun.text).toEqual("Aspose.formField");
 expect(formFieldRun.font.bold).toEqual(true);
 expect(formFieldRun.font.size).toEqual(24);
 expect(formFieldRun.font.color).toEqual("#FF0000");
+doc.close();
 ```
 
 ### See Also

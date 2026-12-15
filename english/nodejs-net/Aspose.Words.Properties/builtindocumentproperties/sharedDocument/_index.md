@@ -34,6 +34,7 @@ let doc = new aw.Document(base.myDir + "Extended properties.docx");
 expect(doc.builtInDocumentProperties.scaleCrop).toEqual(true);
 expect(doc.builtInDocumentProperties.sharedDocument).toEqual(true);
 expect(doc.builtInDocumentProperties.hyperlinksChanged).toEqual(true);
+doc.close();
 ```
 
 ### See Also

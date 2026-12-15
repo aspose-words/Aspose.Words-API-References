@@ -46,6 +46,7 @@ saveOptions.addPrinterFont("Courier New", "Courier");
 // When printing this document, the printer will use the "Courier New" font
 // to access places where our document used the "Courier" font.
 doc.save(base.artifactsDir + "PclSaveOptions.addPrinterFont.pcl", saveOptions);
+doc.close();
 ```
 
 ### See Also

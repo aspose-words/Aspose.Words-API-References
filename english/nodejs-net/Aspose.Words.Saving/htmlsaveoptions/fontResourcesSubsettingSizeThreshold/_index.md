@@ -97,6 +97,7 @@ for (let filename of fontFileNames)
   expect(fontFileInfo.size > 700000 || fontFileInfo.size < 30000).toEqual(true);
   expect(Math.max(fontResourcesSubsettingSizeThreshold, 30000) > fontFileInfo.size).toEqual(true);
 }
+doc.close();
 ```
 
 ### See Also

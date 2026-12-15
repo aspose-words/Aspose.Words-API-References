@@ -38,6 +38,7 @@ for (var table of tables)
 
 expect(tables[0].rows.count).toEqual(3);
 expect(tables[1].rows.count).toEqual(2);
+doc.close();
 ```
 
 ### See Also

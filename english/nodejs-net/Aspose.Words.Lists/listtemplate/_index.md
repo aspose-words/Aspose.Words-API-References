@@ -160,6 +160,9 @@ test('OutlineHeadingTemplates', () => {
   addOutlineHeadingParagraphs(builder, list, "Aspose.words Outline - \"Chapters\"");
 
   doc.save(base.artifactsDir + "Lists.OutlineHeadingTemplates.docx");
+  const loadedDocument1 = new aw.Document(base.artifactsDir + "Lists.OutlineHeadingTemplates.docx");
+  loadedDocument1.close();
+  doc.close();
 });
 ```
 

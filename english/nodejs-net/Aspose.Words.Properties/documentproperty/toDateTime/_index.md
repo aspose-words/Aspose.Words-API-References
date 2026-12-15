@@ -60,6 +60,7 @@ expect(properties.at("Authorized Date").toDateTime()).toEqual(authDate);
 expect(properties.at("Authorized Revision").toInt()).toEqual(1);
 expect(properties.at("Authorized Amount").type).toEqual(aw.Properties.PropertyType.Double);
 expect(properties.at("Authorized Amount").toDouble()).toEqual(123.45);
+doc.close();
 ```
 
 ### See Also

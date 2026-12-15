@@ -65,6 +65,7 @@ pdfSaveOptions.outlineOptions.headingsOutlineLevels = 1;
 pdfSaveOptions.outlineOptions.createOutlinesForHeadingsInTables = createOutlinesForHeadingsInTables;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.TableHeadingOutlines.pdf", pdfSaveOptions);
+doc.close();
 ```
 
 ### See Also

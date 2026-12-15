@@ -37,12 +37,14 @@ saveOptions.updateCreatedTimeProperty = isUpdateCreatedTimeProperty;
 doc.save(base.artifactsDir + "DocSaveOptions.updateCreatedTimeProperty.docx", saveOptions);
 
 // Open the saved document, then verify the value of the property.
+doc.close();
 doc = new aw.Document(base.artifactsDir + "DocSaveOptions.updateCreatedTimeProperty.docx");
 
 if (isUpdateCreatedTimeProperty)
   expect(doc.builtInDocumentProperties.createdTime).not.toEqual(new Date(2019, 12, 20));
 else
   expect(doc.builtInDocumentProperties.createdTime).toEqual(new Date(2019, 12, 20));
+doc.close();
 ```
 
 ### See Also

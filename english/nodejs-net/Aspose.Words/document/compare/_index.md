@@ -5,7 +5,7 @@ articleTitle: compare method
 second_title: Aspose.Words for Node.js
 description: "Aspose.Words.Document.compare method"
 type: docs
-weight: 570
+weight: 580
 url: /nodejs-net/aspose.words/document/compare/
 ---
 

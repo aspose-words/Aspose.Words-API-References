@@ -64,6 +64,7 @@ doc.save(base.artifactsDir + "DocSaveOptions.tempFolder.doc", options);
 // The folder will persist with no residual contents from the load operation.
 const fileList = fs.readdirSync(options.tempFolder);    
 expect(fileList.length).toEqual(0);
+doc.close();
 ```
 
 ### See Also

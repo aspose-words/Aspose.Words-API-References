@@ -38,6 +38,7 @@ options.matchCase = matchCase;
 doc.range.replace("Ruby", "Jade", options);
 
 expect(doc.getText().trim()).toEqual(matchCase ? "Jade bought a ruby necklace." : "Jade bought a Jade necklace.");
+doc.close();
 ```
 
 ### See Also

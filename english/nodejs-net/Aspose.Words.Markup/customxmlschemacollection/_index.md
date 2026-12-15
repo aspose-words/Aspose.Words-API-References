@@ -82,6 +82,7 @@ schemas.remove("http://www.w3.org/2001/XMLSchema");
 schemas.clear();
 
 expect(schemas.count).toEqual(0);
+doc.close();
 ```
 
 ### See Also

@@ -61,6 +61,7 @@ body.ensureMinimum();
 body.firstParagraph.appendChild(new aw.Run(doc, "Hello world!"));
 
 expect(doc.getText().trim()).toEqual("Hello world!");
+doc.close();
 ```
 
 ### See Also

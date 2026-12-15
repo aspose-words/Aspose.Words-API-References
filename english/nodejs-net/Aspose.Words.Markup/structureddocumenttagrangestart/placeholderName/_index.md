@@ -58,6 +58,7 @@ console.log(`\t|Tag: ${rangeStartTag.tag}\n`);
 console.log("StructuredDocumentTagRangeEnd values:");
 console.log(`\t|Id: ${rangeEndTag.id}`);
 console.log(`\t|NodeType: ${rangeEndTag.nodeType}`);
+doc.close();
 ```
 
 ### See Also

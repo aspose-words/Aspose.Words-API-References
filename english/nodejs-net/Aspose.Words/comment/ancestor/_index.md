@@ -43,6 +43,7 @@ for (var node of comments.filter(n => n.ancestor == null))
   }
   console.log();
 }
+doc.close();
 ```
 
 ### See Also

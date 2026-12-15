@@ -47,6 +47,7 @@ builder.write("Hello world!");
 expect(doc.fontSettings).toBe(null);
 
 doc.save(base.artifactsDir + "FontSettings.DefaultFontInstance.pdf");
+doc.close();
 ```
 
 ### See Also

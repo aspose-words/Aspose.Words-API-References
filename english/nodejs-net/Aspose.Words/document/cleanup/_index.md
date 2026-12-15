@@ -76,6 +76,7 @@ doc.firstSection.body.removeAllChildren();
 doc.cleanup(cleanupOptions);
 
 expect(doc.styles.count).toEqual(2);
+doc.close();
 ```
 
 ## See Also

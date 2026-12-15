@@ -40,9 +40,11 @@ let doc = new aw.Document(base.myDir + "Hebrew text.txt", loadOptions);
 expect(doc.firstSection.body.firstParagraph.paragraphFormat.bidi).toEqual(true);
 
 // Detect English text as right-to-left.
+doc.close();
 doc = new aw.Document(base.myDir + "English text.txt", loadOptions);
 
 expect(doc.firstSection.body.firstParagraph.paragraphFormat.bidi).toEqual(false);
+doc.close();
 ```
 
 ### See Also

@@ -48,6 +48,7 @@ series2.format.fill.foreColor = "#FFFF00";
 series3.format.fill.foreColor = "#0000FF";
 
 doc.save(base.artifactsDir + "Charts.SeriesColor.docx");
+doc.close();
 ```
 
 ### See Also

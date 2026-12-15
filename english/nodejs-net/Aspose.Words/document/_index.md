@@ -194,6 +194,7 @@ In Microsoft Word, a valid document needs to have at least one section.
 |[ cleanup()](./cleanup/#default) | Cleans unused styles and lists from the document. |
 |[ cleanup(options)](./cleanup/#cleanupoptions) | Cleans unused styles and lists from the document depending on given [CleanupOptions](../cleanupoptions/). |
 |[ clone()](./clone/#default) | Performs a deep copy of the [Document](./). |
+|[ close()](./close/#default) | Cleans up all resources and forces garbage collection to free memory used by the document. |
 |[ compare(document, author, dateTime)](./compare/#document_string_date) | Compares this document with another document producing changes as number of edit and format revisions [Revision](../revision/). |
 |[ compare(document, author, dateTime, options)](./compare/#document_string_date_compareoptions) | Compares this document with another document producing changes as a number of edit and format revisions [Revision](../revision/). Allows to specify comparison options using [CompareOptions](../../aspose.words.comparing/compareoptions/). |
 |[ copyStylesFromTemplate(template)](./copyStylesFromTemplate/#string) | Copies styles from the specified template to a document. |
@@ -241,6 +242,7 @@ In Microsoft Word, a valid document needs to have at least one section.
 |[ removeBlankPages()](./removeBlankPages/#default) | Removes blank pages from the document. |
 |[ removeChild(oldChild)](../compositenode/removeChild/#node) | Removes the specified child node.<br>(Inherited from [CompositeNode](../compositenode/)) |
 |[ removeCustomizations()](./removeCustomizations/#default) | Removes toolbar and keyboard command customizations from the document. |
+|[ removeDocumentInformation(type)](./removeDocumentInformation/#removedocumentinformationtype) | Removes the specified kinds of information from the document. |
 |[ removeExternalSchemaReferences()](./removeExternalSchemaReferences/#default) | Removes external XML schema references from this document. |
 |[ removeMacros()](./removeMacros/#default) | Removes all macros (the VBA project) as well as toolbars and command customizations from the document. |
 |[ removeSmartTags()](../compositenode/removeSmartTags/#default) | Removes all [SmartTag](../../aspose.words.markup/smarttag/) descendant nodes of the current node.<br>(Inherited from [CompositeNode](../compositenode/)) |

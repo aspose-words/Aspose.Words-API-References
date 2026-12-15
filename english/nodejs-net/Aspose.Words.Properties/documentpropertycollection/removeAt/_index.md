@@ -75,6 +75,7 @@ expect(properties.count).toEqual(3);
 properties.clear();
 
 expect(properties.count).toEqual(0);
+doc.close();
 ```
 
 ### See Also

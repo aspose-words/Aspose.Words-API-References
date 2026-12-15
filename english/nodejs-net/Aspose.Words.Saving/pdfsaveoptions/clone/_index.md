@@ -51,6 +51,7 @@ options.updateFields = updateFields;
 expect(options).not.toBe(options.clone());
 
 doc.save(base.artifactsDir + "PdfSaveOptions.updateFields.pdf", options);
+doc.close();
 ```
 
 ### See Also

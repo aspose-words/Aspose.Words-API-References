@@ -46,6 +46,7 @@ if (lastSection.previousSibling != null)
 
 // The section we removed was the first one, leaving the document with only the second.
 expect(doc.getText().trim()).toEqual("Section 2 text.");
+doc.close();
 ```
 
 ### See Also

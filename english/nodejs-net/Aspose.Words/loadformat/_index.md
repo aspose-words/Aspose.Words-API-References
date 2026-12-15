@@ -64,7 +64,8 @@ let doc = new aw.Document(dataBytes);
 
 // At this stage, we can read and edit the document's contents and then save it to the local file system.
 
-doc.save(base.artifactsDir + "Document.LoadFromWeb.docx");
+doc.save(base.artifactsDir + "Document.LoadFromWeb.docx");    
+doc.close();
 ```
 
 Shows how to use the FileFormatUtil methods to detect the format of a document.
@@ -85,6 +86,7 @@ saveFormat = aw.FileFormatUtil.loadFormatToSaveFormat(loadFormat);
 let doc = new aw.Document(docStream);
 expect(aw.FileFormatUtil.saveFormatToExtension(saveFormat)).toEqual(".doc");
 doc.save(base.artifactsDir + "File.SaveToDetectedFileFormat" + aw.FileFormatUtil.saveFormatToExtension(saveFormat));
+doc.close();
 ```
 
 ### See Also

@@ -44,6 +44,7 @@ test.skip('ReplaceWithCallback - TODO: WORDSNODEJS-107 - Add support of IReplaci
 
     expect(logger.GetLog().trim()).toEqual("\"New York City\" converted to \"Washington\" 20 characters into a Run node.\r\n" +
                             "\"NYC\" converted to \"Washington\" 42 characters into a Run node.");
+    doc.close();
   });
 
 /*

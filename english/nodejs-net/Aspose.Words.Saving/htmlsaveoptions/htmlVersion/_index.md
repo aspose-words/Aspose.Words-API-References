@@ -49,6 +49,7 @@ switch (htmlVersion)
     expect(outDocContents.includes("<table cellspacing=\"0\" cellpadding=\"0\" style=\"-aw-border:0.5pt single #000000; -aw-border-insideh:0.5pt single #000000; -aw-border-insidev:0.5pt single #000000; border-collapse:collapse\"")).toEqual(true);
     break;
 }
+doc.close();
 ```
 
 Shows how to display a DOCTYPE heading when converting documents to the Xhtml 1.0 transitional standard.
@@ -76,6 +77,7 @@ if (showDoctypeDeclaration)
     "<html xmlns=\"http://www.w3.org/1999/xhtml\">")).toEqual(true);
 else
   expect(outDocContents.includes("<html>")).toEqual(true);
+doc.close();
 ```
 
 ### See Also

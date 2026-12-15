@@ -41,12 +41,14 @@ comment.setText("My comment.");
 builder.currentParagraph.appendChild(comment);
 
 doc.save(base.artifactsDir + "Comment.UtcDateTime.docx");
+doc.close();
 doc = new aw.Document(base.artifactsDir + "Comment.UtcDateTime.docx");
 
 comment = doc.getComment(0, true);
 // DateTimeUtc return data without milliseconds.
 let expected = moment(date).add(date.getTimezoneOffset(), 'm').toDate();
 expect(comment.dateTimeUtc).toEqual(expected);
+doc.close();
 ```
 
 ### See Also

@@ -37,6 +37,9 @@ test.skip('InsertDocumentAtReplace - TODO: WORDSNODEJS-106 - Add support of rege
     mainDoc.range.replace(new Regex("\\[MY_DOCUMENT\\]"), "", options);
     mainDoc.save(base.artifactsDir + "InsertDocument.InsertDocumentAtReplace.docx");
 
+    const loadedDocument1 = new aw.Document(base.artifactsDir + "InsertDocument.InsertDocumentAtReplace.docx");
+    loadedDocument1.close();
+    mainDoc.close();
   });
 
 /*

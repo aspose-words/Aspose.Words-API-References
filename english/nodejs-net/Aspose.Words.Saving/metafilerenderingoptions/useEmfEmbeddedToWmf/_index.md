@@ -60,6 +60,7 @@ saveOptions.metafileRenderingOptions.emfPlusDualRenderingMode = renderingMode;
 saveOptions.metafileRenderingOptions.useEmfEmbeddedToWmf = true;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.RenderMetafile.pdf", saveOptions);
+doc.close();
 ```
 
 ### See Also

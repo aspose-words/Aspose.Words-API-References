@@ -61,6 +61,7 @@ doc.firstSection.range.updateFields();
 
 expect(doc.range.fields.at(0).result).toEqual("MyCategory");
 expect(doc.range.fields.at(1).result).toEqual('');
+doc.close();
 ```
 
 ### See Also

@@ -68,6 +68,7 @@ else
   expect(outDocContents.includes("<style type=\"text/css\">")).toEqual(false);
   expect(outDocContents.includes("<div><p style=\"margin-top:0pt; margin-left:222pt; margin-bottom:0pt\">")).toEqual(true);
  }
+doc.close();
 ```
 
 ### See Also

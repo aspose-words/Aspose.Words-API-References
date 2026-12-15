@@ -58,6 +58,7 @@ chartAxisYTitle.font.size = 12;
 chartAxisYTitle.font.color = "#0000FF";
 
 doc.save(base.artifactsDir + "Charts.chartAxisTitle.docx");
+doc.close();
 ```
 
 ### See Also

@@ -3,7 +3,7 @@ title: ExportFontFormat enumeration
 linktitle: ExportFontFormat enumeration
 articleTitle: ExportFontFormat enumeration
 second_title: Aspose.Words for Node.js
-description: "Aspose.Words.Saving.ExportFontFormat enumeration. Indicates the format that is used to export fonts while rendering to HTML fixed format."
+description: "Aspose.Words.Saving.ExportFontFormat enumeration. Indicates the format that is used to export fonts while rendering to HTML fixed or SVG format."
 type: docs
 weight: 170
 url: /nodejs-net/aspose.words.saving/exportfontformat/
@@ -11,7 +11,7 @@ url: /nodejs-net/aspose.words.saving/exportfontformat/
 
 ## ExportFontFormat enumeration
 
-Indicates the format that is used to export fonts while rendering to HTML fixed format.
+Indicates the format that is used to export fonts while rendering to HTML fixed or SVG format.
 
 
 ### Members
@@ -43,10 +43,12 @@ if (useTargetMachineFonts)
 else
   expect(outDocContents.includes("@font-face { font-family:'Arial'; font-style:normal; font-weight:normal; src:local('☺'), " +
 "url('HtmlFixedSaveOptions.UsingMachineFonts/font001.ttf') format('truetype'); }")).toBeTruthy();
+doc.close();
 ```
 
 ### See Also
 
 * module [Aspose.Words.Saving](../)
 * property [HtmlFixedSaveOptions.fontFormat](../htmlfixedsaveoptions/fontFormat/)
+* property [SvgSaveOptions.fontFormat](../svgsaveoptions/fontFormat/)
 

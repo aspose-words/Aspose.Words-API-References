@@ -57,9 +57,11 @@ builder.writeln("List item 4");
 
 doc.save(base.artifactsDir + "OoxmlSaveOptions.RestartingDocumentList.docx", options);
 
+doc.close();
 doc = new aw.Document(base.artifactsDir + "OoxmlSaveOptions.RestartingDocumentList.docx");
 
 expect(doc.lists.at(0).isRestartAtEachSection).toEqual(restartListAtEachSection);
+doc.close();
 ```
 
 ### See Also

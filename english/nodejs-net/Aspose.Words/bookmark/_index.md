@@ -57,6 +57,7 @@ test('CreateUpdateAndPrintBookmarks', () => {
   // Bookmarks can be accessed in the bookmark collection by index or name, and their names can be updated.
   bookmarks.at(0).name = `${bookmarks.at(0).name}_NewName`;
   bookmarks.at("MyBookmark_2").text = `Updated text contents of ${bookmarks.at(1).name}`;
+  doc.close();
 });
 ```
 

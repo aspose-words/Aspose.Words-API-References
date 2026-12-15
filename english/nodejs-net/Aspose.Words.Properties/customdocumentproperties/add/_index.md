@@ -162,6 +162,7 @@ expect(properties.count).toEqual(3);
 properties.clear();
 
 expect(properties.count).toEqual(0);
+doc.close();
 ```
 
 Shows how to create a custom document property which contains a date and time.

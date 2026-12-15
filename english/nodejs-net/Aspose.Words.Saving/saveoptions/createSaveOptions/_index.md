@@ -62,6 +62,7 @@ let saveOptions = aw.Saving.SaveOptions.createSaveOptions(aw.SaveFormat.Pdf);
 saveOptions.memoryOptimization = memoryOptimization;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.memoryOptimization.pdf", saveOptions);
+doc.close();
 ```
 
 ## See Also

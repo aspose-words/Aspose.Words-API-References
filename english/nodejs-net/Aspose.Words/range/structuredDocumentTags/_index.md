@@ -40,6 +40,7 @@ structuredDocumentTags.remove(1691867797);
 // Remove the structured document tag at position 0.
 structuredDocumentTags.removeAt(0);
 expect(structuredDocumentTags.count).toEqual(3);
+doc.close();
 ```
 
 ### See Also

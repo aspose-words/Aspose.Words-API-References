@@ -50,6 +50,7 @@ seriesGroup.gapWidth = 10;
 seriesGroup.secondSectionSize = 77;
 
 doc.save(base.artifactsDir + "Charts.PieOfPieChart.docx");
+doc.close();
 ```
 
 ### See Also

@@ -39,6 +39,7 @@ findReplaceOptions.ignoreShapes = true;
 builder.document.range.replace("Lorem ipsum dolor sit amet, consectetur adipiscing elit.Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
   "Lorem ipsum dolor sit amet, consectetur adipiscing elit.", findReplaceOptions);
 expect(builder.document.getText().trim()).toEqual("Lorem ipsum dolor sit amet, consectetur adipiscing elit.");
+doc.close();
 ```
 
 ### See Also

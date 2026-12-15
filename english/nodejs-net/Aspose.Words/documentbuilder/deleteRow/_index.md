@@ -70,6 +70,7 @@ builder.deleteRow(0, 0);
 
 expect(table.rows.count).toEqual(1);
 expect(table.getText().trim()).toEqual("Row 2, cell 1.\u0007Row 2, cell 2.\u0007\u0007");
+doc.close();
 ```
 
 ### See Also

@@ -59,6 +59,7 @@ doc.acceptAllRevisions();
 expect(paragraphs.count).toEqual(3);
 expect(para.count).toEqual(0);
 expect("Paragraph 1. \rParagraph 2. \rParagraph 4.").toEqual(doc.getText().trim());
+doc.close();
 ```
 
 ### See Also

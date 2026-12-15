@@ -52,6 +52,7 @@ test.skip('HandleBinaryRasterWarnings - TODO: WORDSNODEJS-108 - Add support of I
 
     expect(callback.Warnings.count).toEqual(1);
     expect(callback.Warnings.at(0).description).toEqual("'R2_XORPEN' binary raster operation is not supported.");
+    doc.close();
   });
 
 /*

@@ -76,8 +76,10 @@ expect(doc.getText().trim()).toEqual("Hello World!\r\rHello Word!\r\r\rHello Wor
 
 // 2 -  From a stream:
 let stream = base.loadFileToBuffer(base.myDir + "Document.docx");
+doc.close();
 doc = comHelper.open(stream);
 expect(doc.getText().trim()).toEqual("Hello World!\r\rHello Word!\r\r\rHello World!");
+doc.close();
 ```
 
 ## See Also

@@ -40,6 +40,7 @@ for (let field of doc.range.fields)
 
 expect(doc.range.fields.at(0).result.trim()).toEqual("https://www.aspose.com/");
 expect(doc.range.fields.at(1).result.trim()).toEqual("https://docs.aspose.com/words/net/");
+doc.close();
 ```
 
 ### See Also

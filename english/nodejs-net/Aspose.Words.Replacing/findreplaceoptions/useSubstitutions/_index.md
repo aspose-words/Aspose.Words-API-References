@@ -53,6 +53,7 @@ Assert.AreEqual(
   useSubstitutions
     ? "Paul bought a car from John.\rJoe bought a house from Jane."
     : "$3 bought a $2 from $1.\r$3 bought a $2 from $1.", doc.getText().trim()); */
+doc.close();
 ```
 
 ### See Also

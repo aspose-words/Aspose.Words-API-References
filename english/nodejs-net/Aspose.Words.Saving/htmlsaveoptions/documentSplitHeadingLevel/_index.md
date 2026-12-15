@@ -70,23 +70,28 @@ options.documentSplitHeadingLevel = 2;
 // The saving operation will split our document at three places, into four smaller documents.
 doc.save(base.artifactsDir + "HtmlSaveOptions.HeadingLevels.html", options);
 
+doc.close();
 doc = new aw.Document(base.artifactsDir + "HtmlSaveOptions.HeadingLevels.html");
 
 expect(doc.getText().trim()).toEqual("Heading #1");
 
+doc.close();
 doc = new aw.Document(base.artifactsDir + "HtmlSaveOptions.HeadingLevels-01.html");
 
 expect(doc.getText().trim()).toEqual("Heading #2\r" +
                         "Heading #3");
 
+doc.close();
 doc = new aw.Document(base.artifactsDir + "HtmlSaveOptions.HeadingLevels-02.html");
 
 expect(doc.getText().trim()).toEqual("Heading #4");
 
+doc.close();
 doc = new aw.Document(base.artifactsDir + "HtmlSaveOptions.HeadingLevels-03.html");
 
 expect(doc.getText().trim()).toEqual("Heading #5\r" +
                         "Heading #6");
+doc.close();
 ```
 
 ### See Also

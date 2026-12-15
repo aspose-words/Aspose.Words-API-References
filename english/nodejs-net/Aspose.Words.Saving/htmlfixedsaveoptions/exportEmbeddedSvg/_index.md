@@ -55,6 +55,7 @@ else
   const pattern = /<object type="image\/svg\+xml" data="HtmlFixedSaveOptions.ExportEmbeddedSvgs\/svg001\.svg"><\/object>/;
   expect(pattern.test(outDocContents)).toBeTruthy();
 }
+doc.close();
 ```
 
 ### See Also

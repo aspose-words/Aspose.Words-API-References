@@ -31,6 +31,7 @@ let doc = new aw.Document(base.myDir + "Custom XML part in structured document t
 let tag = doc.getChild(aw.NodeType.StructuredDocumentTag, 0, true).asStructuredDocumentTag();
 
 expect(tag.xmlMapping.storeItemId).toEqual("{F3029283-4FF8-4DD2-9F31-395F19ACEE85}");
+doc.close();
 ```
 
 ### See Also

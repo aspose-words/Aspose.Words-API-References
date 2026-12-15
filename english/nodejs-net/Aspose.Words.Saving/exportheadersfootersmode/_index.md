@@ -43,9 +43,11 @@ saveOptions.exportHeadersFootersMode = aw.Saving.ExportHeadersFootersMode.None;
 doc.save(base.artifactsDir + "HeaderFooter.ExportMode.html", saveOptions);
 
 // Open our saved document and verify that it does not contain the header's text
+doc.close();
 doc = new aw.Document(base.artifactsDir + "HeaderFooter.ExportMode.html");
 
 expect(doc.range.text.includes("First header")).toEqual(false);
+doc.close();
 ```
 
 ### See Also

@@ -39,6 +39,7 @@ saveOptions.updateLastSavedTimeProperty = updateLastSavedTimeProperty;
 
 doc.save(base.artifactsDir + "OoxmlSaveOptions.lastSavedTime.docx", saveOptions);
 
+doc.close();
 doc = new aw.Document(base.artifactsDir + "OoxmlSaveOptions.lastSavedTime.docx");
 let lastSavedTimeNew = doc.builtInDocumentProperties.lastSavedTime;
 
@@ -46,6 +47,7 @@ if (updateLastSavedTimeProperty)
   expect(lastSavedTimeNew.getUTCDate()).toEqual(new Date().getUTCDate())
 else
   expect(lastSavedTimeNew).toEqual(new Date(2021, 5 - 1, 11, 6, 32, 0));
+doc.close();
 ```
 
 ### See Also

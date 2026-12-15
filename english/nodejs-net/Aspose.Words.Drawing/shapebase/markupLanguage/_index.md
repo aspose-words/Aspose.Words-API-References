@@ -30,6 +30,7 @@ let shape = builder.insertImage(base.imageDir + "Transparent background logo.png
 
 expect(shape.markupLanguage).toEqual(aw.Drawing.ShapeMarkupLanguage.Dml);
 expect(shape.sizeInPoints2).toEqual(new aw.JSSizeF(300, 300));
+doc.close();
 ```
 
 ### See Also

@@ -71,6 +71,7 @@ else
   expect(outDocContents.includes("@font-face { font-family:'Arial Black'; font-weight:bold; src:url('ariblk.t=\r\ntf') }")).toEqual(true);
   expect(outDocContents.includes("<img src=3D\"image.003.jpeg\" width=3D\"350\" height=3D\"180\" alt=3D\"\" />")).toEqual(true);
 }
+doc.close();
 ```
 
 ### See Also

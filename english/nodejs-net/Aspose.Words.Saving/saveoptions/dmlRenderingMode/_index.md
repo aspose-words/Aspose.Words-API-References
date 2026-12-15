@@ -47,6 +47,7 @@ options.dmlEffectsRenderingMode = effectsRenderingMode;
 expect(options.dmlRenderingMode).toEqual(aw.Saving.DmlRenderingMode.DrawingML);
 
 doc.save(base.artifactsDir + "PdfSaveOptions.DrawingMLEffects.pdf", options);
+doc.close();
 ```
 
 Shows how to render fallback shapes when saving to PDF.

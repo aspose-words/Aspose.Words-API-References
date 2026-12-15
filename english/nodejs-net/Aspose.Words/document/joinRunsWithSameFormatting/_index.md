@@ -5,7 +5,7 @@ articleTitle: joinRunsWithSameFormatting method
 second_title: Aspose.Words for Node.js
 description: "Document.joinRunsWithSameFormatting method. Joins runs with same formatting in all paragraphs of the document."
 type: docs
-weight: 630
+weight: 640
 url: /nodejs-net/aspose.words/document/joinRunsWithSameFormatting/
 ---
 
@@ -53,6 +53,7 @@ expect(doc.joinRunsWithSameFormatting()).toEqual(121);
 // The number of joins and the number of runs we have after the join
 // should add up the number of runs we had initially.
 expect(doc.getChildNodes(aw.NodeType.Run, true).count).toEqual(196);
+doc.close();
 ```
 
 ### See Also

@@ -186,6 +186,7 @@ expect(field.getFieldCode()).toEqual("DATE \\@ \"dddd, MMMM dd, yyyy\"");
 
 // This overload of the InsertField method automatically updates inserted fields.
 expect((Date.now() - Date.parse(field.result)) / 86400000).toBeLessThanOrEqual(1);
+doc.close();
 ```
 
 Shows how to set up page numbering in a section.

@@ -44,6 +44,7 @@ if (!fs.existsSync(loadOptions.tempFolder)){
 }    
 
 const doc = new aw.Document(base.myDir + "Document.docx", loadOptions);
+doc.close();
 ```
 
 Shows how to use the hard drive instead of memory when loading a document.
@@ -64,6 +65,7 @@ let doc = new aw.Document(base.myDir + "Document.docx", options);
 
 // The folder will persist with no residual contents from the load operation.
 expect(fs.readdirSync(options.tempFolder).length).toEqual(0);
+doc.close();
 ```
 
 ### See Also

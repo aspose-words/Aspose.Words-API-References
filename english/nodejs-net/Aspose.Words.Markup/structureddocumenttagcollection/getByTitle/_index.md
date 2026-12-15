@@ -44,6 +44,7 @@ console.log(sdt.title);
 // Get the structured document tag or ranged tag by Title.
 sdt = doc.range.structuredDocumentTags.getByTitle("Alias4");
 console.log(sdt.id);
+doc.close();
 ```
 
 ### See Also

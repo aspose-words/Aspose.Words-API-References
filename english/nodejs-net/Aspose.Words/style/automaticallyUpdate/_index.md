@@ -64,6 +64,7 @@ expect([...doc.styles].every(s => s.name == "MyStyle")).toEqual(false);
 expect(firstParagraphStyle.font.name).toEqual("Times New Roman");
 expect(firstParagraphStyle.font.size).toEqual(12.0);
 expect(firstParagraphStyle.font.color).toEqual(base.emptyColor);
+doc.close();
 ```
 
 ### See Also

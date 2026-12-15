@@ -28,6 +28,7 @@ let doc = new aw.Document(base.myDir + "Format revision.docx");
 // This paragraph is a "Format" revision, which occurs when we change the formatting of existing text
 // while tracking revisions in Microsoft Word via "Review" -> "Track changes".
 expect(doc.firstSection.body.firstParagraph.isFormatRevision).toEqual(true);
+doc.close();
 ```
 
 ### See Also

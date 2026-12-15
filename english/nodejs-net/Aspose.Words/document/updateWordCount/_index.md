@@ -5,7 +5,7 @@ articleTitle: updateWordCount method
 second_title: Aspose.Words for Node.js
 description: "Aspose.Words.Document.updateWordCount method"
 type: docs
-weight: 800
+weight: 820
 url: /nodejs-net/aspose.words/document/updateWordCount/
 ---
 
@@ -76,6 +76,7 @@ expect(doc.builtInDocumentProperties.paragraphs).toEqual(2);
 expect(doc.builtInDocumentProperties.lines).toEqual(1);
 doc.updateWordCount(true);
 expect(doc.builtInDocumentProperties.lines).toEqual(4);
+doc.close();
 ```
 
 ## See Also

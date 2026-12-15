@@ -36,6 +36,7 @@ let plaintext = new aw.PlainTextDocument(base.artifactsDir + "PlainTextDocument.
 
 expect(plaintext.text.trim()).toEqual("Hello world!");
 expect(plaintext.builtInDocumentProperties.author).toEqual("John Doe");
+doc.close();
 ```
 
 ### See Also

@@ -30,6 +30,7 @@ let runs = doc.firstSection.body.firstParagraph.runs;
 expect(runs.at(0).isPhoneticGuide).toEqual(true);
 expect(runs.at(0).phoneticGuide.baseText).toEqual("base");
 expect(runs.at(0).phoneticGuide.rubyText).toEqual("ruby");
+doc.close();
 ```
 
 ### See Also

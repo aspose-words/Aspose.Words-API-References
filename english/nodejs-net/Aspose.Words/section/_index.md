@@ -5,7 +5,7 @@ articleTitle: Section class
 second_title: Aspose.Words for Node.js
 description: "Aspose.Words.Section class. Represents a single section in a document"
 type: docs
-weight: 1210
+weight: 1220
 url: /nodejs-net/aspose.words/section/
 ---
 
@@ -193,6 +193,7 @@ para.appendChild(run);
 expect(doc.getText().trim()).toEqual("Hello World!");
 
 doc.save(base.artifactsDir + "Section.CreateManually.docx");
+doc.close();
 ```
 
 ### See Also

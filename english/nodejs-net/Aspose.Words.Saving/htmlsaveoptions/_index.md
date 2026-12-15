@@ -126,6 +126,7 @@ saveOptions.documentSplitCriteria = aw.Saving.DocumentSplitCriteria.HeadingParag
 saveOptions.exportDocumentProperties = true;
 
 doc.save(base.artifactsDir + "HtmlSaveOptions.Doc2EpubSaveOptions.epub", saveOptions);
+doc.close();
 ```
 
 Shows how to specify the folder for storing linked images after saving to .html.

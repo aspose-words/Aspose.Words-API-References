@@ -77,6 +77,7 @@ else
       "</p>" +
     "</div>")).toBe(true);
 }
+doc.close();
 ```
 
 ### See Also

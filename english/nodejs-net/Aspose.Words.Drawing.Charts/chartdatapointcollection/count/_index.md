@@ -59,6 +59,7 @@ test('ChartDataPoint', () => {
   chart.series.at(2).dataPoints.clearFormat();
 
   doc.save(base.artifactsDir + "Charts.ChartDataPoint.docx");
+  doc.close();
 });
 ```
 

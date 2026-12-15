@@ -40,6 +40,7 @@ saveOptions.preserveFormFields = true;
 saveOptions.renderChoiceFormFieldBorder = true;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.renderChoiceFormFieldBorder.pdf", saveOptions);
+doc.close();
 ```
 
 ### See Also

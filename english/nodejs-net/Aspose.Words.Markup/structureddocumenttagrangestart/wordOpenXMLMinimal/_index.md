@@ -32,6 +32,7 @@ let tag = doc.getChild(aw.NodeType.StructuredDocumentTagRangeStart, 0, true).asS
 expect(tag.wordOpenXMLMinimal.includes("<pkg:part pkg:name=\"/docProps/app.xml\" pkg:contentType=\"application/vnd.openxmlformats-officedocument.extended-properties+xml\">"))
   .toEqual(true);
 expect(tag.wordOpenXMLMinimal.includes("xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\"")).toEqual(false);
+doc.close();
 ```
 
 ### See Also

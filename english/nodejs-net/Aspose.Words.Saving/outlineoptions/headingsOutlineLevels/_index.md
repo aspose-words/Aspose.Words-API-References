@@ -82,6 +82,7 @@ options.outlineOptions.headingsOutlineLevels = 4;
 options.outlineOptions.expandedOutlineLevels = 2;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.expandedOutlineLevels.pdf", options);
+doc.close();
 ```
 
 ### See Also
