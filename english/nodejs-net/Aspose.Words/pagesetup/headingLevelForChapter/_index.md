@@ -39,6 +39,7 @@ let pageSetup = doc.firstSection.pageSetup;
 pageSetup.pageNumberStyle = aw.NumberStyle.UppercaseRoman;
 pageSetup.chapterPageSeparator = aw.ChapterPageSeparator.Colon;
 pageSetup.headingLevelForChapter = 1;
+doc.close();
 ```
 
 ### See Also

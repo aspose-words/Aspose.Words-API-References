@@ -46,6 +46,7 @@ if (textFill.foreTintAndShade == 0)
   textFill.foreTintAndShade = 0.5;
 
 doc.save(base.artifactsDir + "Shape.FillTintAndShade.docx");
+doc.close();
 ```
 
 ### See Also

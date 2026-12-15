@@ -36,6 +36,7 @@ for (let i = 0; i < allFonts.count; i++) {
   console.log(`\tName: ${allFonts.at(i).name}`);
   console.log(`\tIs ${allFonts.at(i).isTrueType ? "" : "not "}a trueType font`);
 }
+doc.close();
 ```
 
 ### See Also

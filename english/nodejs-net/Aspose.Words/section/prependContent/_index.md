@@ -65,6 +65,7 @@ expect(doc.sections.count).toEqual(3);
 expect(section.getText()).toEqual("Section 1" + aw.ControlChar.paragraphBreak +
   "Section 3" + aw.ControlChar.paragraphBreak +
   "Section 2" + aw.ControlChar.sectionBreak);
+doc.close();
 ```
 
 ### See Also

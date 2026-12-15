@@ -79,6 +79,7 @@ else
   expect(doc.lists.count).toEqual(3);
   expect(doc.firstSection.body.paragraphs.toArray().some(p => p.getText().includes("Fourth list") && p.isListItem)).toEqual(false);
 }
+doc.close();
 ```
 
 ### See Also

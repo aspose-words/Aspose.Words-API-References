@@ -47,6 +47,7 @@ builder.insertNode(shape);
 // Aspose.words will store that title in the shape's Alt Text.
 doc.save(base.artifactsDir + "Shape.title.docx");
 
+doc.close();
 doc = new aw.Document(base.artifactsDir + "Shape.title.docx");
 shape = doc.getShape(0, true);
 

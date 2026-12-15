@@ -58,6 +58,7 @@ else
 
   expect(doc.getText().trim()).toEqual("Text immediately before the field. \u0013 AUTHOR \"John Doe\" \u0014John Doe\u0015");
 }
+doc.close();
 ```
 
 ### See Also

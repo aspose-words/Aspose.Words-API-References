@@ -85,6 +85,7 @@ expect(builder.isAtEndOfParagraph).toEqual(true);
 builder.moveToDocumentStart();
 
 expect(builder.isAtStartOfParagraph).toEqual(true);
+doc.close();
 ```
 
 Shows how to move a DocumentBuilder's cursor position to a specified node.
@@ -116,6 +117,8 @@ builder.writeln("Run 3. ");
 
 expect(doc.getText().trim()).toEqual("Run 2. \rRun 1. \rRun 3.");
 expect(builder.currentParagraph).toEqual(doc.firstSection.body.lastParagraph);
+
+doc.close();
 ```
 
 ### See Also

@@ -52,6 +52,7 @@ if (fill.backTintAndShade == 0)
   fill.backTintAndShade = 0.2;
 
 doc.save(base.artifactsDir + "Shape.FillThemeColor.docx");
+doc.close();
 ```
 
 ### See Also

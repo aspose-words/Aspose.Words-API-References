@@ -45,6 +45,7 @@ options.zoomFactor = 25;
 
 // When we open this document using a reader such as Adobe Acrobat, we will see the document scaled at 1/4 of its actual size.
 doc.save(base.artifactsDir + "PdfSaveOptions.ZoomBehaviour.pdf", options);
+doc.close();
 ```
 
 ### See Also

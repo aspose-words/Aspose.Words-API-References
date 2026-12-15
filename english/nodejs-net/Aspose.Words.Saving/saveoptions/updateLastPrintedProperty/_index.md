@@ -38,12 +38,14 @@ saveOptions.updateLastPrintedProperty = isUpdateLastPrintedProperty;
 doc.save(base.artifactsDir + "DocSaveOptions.updateLastPrintedProperty.doc", saveOptions);
 
 // Open the saved document, then verify the value of the property.
+doc.close();
 doc = new aw.Document(base.artifactsDir + "DocSaveOptions.updateLastPrintedProperty.doc");
 
 if (isUpdateLastPrintedProperty)
   expect(doc.builtInDocumentProperties.lastPrinted).not.toEqual(new Date(2019, 12, 20));
 else
   expect(doc.builtInDocumentProperties.lastPrinted).toEqual(new Date(2019, 12, 20));
+doc.close();
 ```
 
 ### See Also

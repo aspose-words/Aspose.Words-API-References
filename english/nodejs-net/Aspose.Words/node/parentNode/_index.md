@@ -44,6 +44,7 @@ expect(run.parentNode.referenceEquals(para)).toEqual(true);
 expect(para.parentNode.referenceEquals(doc.firstSection.body)).toEqual(true);
 expect(doc.firstSection.body.parentNode.referenceEquals(doc.firstSection)).toEqual(true);
 expect(doc.firstSection.parentNode.referenceEquals(doc)).toEqual(true);
+doc.close();
 ```
 
 Shows how to create a node and set its owning document.

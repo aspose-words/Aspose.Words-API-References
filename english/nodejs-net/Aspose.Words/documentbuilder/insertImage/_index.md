@@ -304,65 +304,6 @@ insertImage(image: Aspose.Words.JSImage, horzPos: Aspose.Words.Drawing.RelativeH
 
 ## Examples
 
-Shows how to insert an image from the local file system into a document.
-
-```js
-let doc = new aw.Document();
-let builder = new aw.DocumentBuilder(doc);
-
-// Below are three ways of inserting an image from a local system filename.
-// 1 -  Inline shape with a default size based on the image's original dimensions:
-builder.insertImage(base.imageDir + "Logo.jpg");
-
-builder.insertBreak(aw.BreakType.PageBreak);
-
-// 2 -  Inline shape with custom dimensions:
-builder.insertImage(base.imageDir + "Transparent background logo.png", aw.ConvertUtil.pixelToPoint(250), aw.ConvertUtil.pixelToPoint(144));
-
-builder.insertBreak(aw.BreakType.PageBreak);
-
-// 3 -  Floating shape with custom dimensions:
-builder.insertImage(base.imageDir + "Windows MetaFile.wmf", aw.Drawing.RelativeHorizontalPosition.Margin, 100,  aw.Drawing.RelativeVerticalPosition.Margin, 100, 200, 100, aw.Drawing.WrapType.Square);
-
-doc.save(base.artifactsDir + "DocumentBuilderImages.InsertImageFromFilename.docx");
-```
-
-Shows how to determine which image will be inserted.
-
-```js
-let doc = new aw.Document();
-let builder = new aw.DocumentBuilder(doc);
-
-builder.insertImage(base.imageDir + "Scalable Vector Graphics.svg");
-
-// Aspose.words insert SVG image to the document as PNG with svgBlip extension
-// that contains the original vector SVG image representation.
-doc.save(base.artifactsDir + "DocumentBuilderImages.InsertSvgImage.SvgWithSvgBlip.docx");
-
-// Aspose.words insert SVG image to the document as PNG, just like Microsoft Word does for old format.
-doc.save(base.artifactsDir + "DocumentBuilderImages.InsertSvgImage.svg.doc");
-
-doc.compatibilityOptions.optimizeFor(aw.Settings.MsWordVersion.Word2003);
-
-// Aspose.words insert SVG image to the document as EMF metafile to keep the image in vector representation.
-doc.save(base.artifactsDir + "DocumentBuilderImages.InsertSvgImage.emf.docx");
-```
-
-Shows how to insert gif image to the document.
-
-```js
-let builder = new aw.DocumentBuilder();
-
-// We can insert gif image using path or bytes array.
-// It works only if DocumentBuilder optimized to Word version 2010 or higher.
-// Note, that access to the image bytes causes conversion Gif to Png.
-let gifImage = builder.insertImage(base.imageDir + "Graphics Interchange Format.gif");
-
-gifImage = builder.insertImage(fs.readFileSync(base.imageDir + "Graphics Interchange Format.gif"));
-
-builder.document.save(base.artifactsDir + "InsertGif.docx");
-```
-
 Shows how to insert a shape with an image into a document.
 
 ```js
@@ -411,6 +352,80 @@ let builder = new aw.DocumentBuilder(doc);
 builder.insertImage(base.imageDir + "WebP image.webp");
 
 doc.save(base.artifactsDir + "Image.InsertWebpImage.docx");
+doc.close();
+```
+
+Shows how to insert an image from the local file system into a document.
+
+```js
+let doc = new aw.Document();
+let builder = new aw.DocumentBuilder(doc);
+
+// Below are three ways of inserting an image from a local system filename.
+// 1 -  Inline shape with a default size based on the image's original dimensions:
+builder.insertImage(base.imageDir + "Logo.jpg");
+
+builder.insertBreak(aw.BreakType.PageBreak);
+
+// 2 -  Inline shape with custom dimensions:
+builder.insertImage(base.imageDir + "Transparent background logo.png", aw.ConvertUtil.pixelToPoint(250), aw.ConvertUtil.pixelToPoint(144));
+
+builder.insertBreak(aw.BreakType.PageBreak);
+
+// 3 -  Floating shape with custom dimensions:
+builder.insertImage(base.imageDir + "Windows MetaFile.wmf", aw.Drawing.RelativeHorizontalPosition.Margin, 100,  aw.Drawing.RelativeVerticalPosition.Margin, 100, 200, 100, aw.Drawing.WrapType.Square);
+
+doc.save(base.artifactsDir + "DocumentBuilderImages.InsertImageFromFilename.docx");
+```
+
+Shows how to determine which image will be inserted.
+
+```js
+let doc = new aw.Document();
+let builder = new aw.DocumentBuilder(doc);
+
+builder.insertImage(base.imageDir + "Scalable Vector Graphics.svg");
+
+// Aspose.words insert SVG image to the document as PNG with svgBlip extension
+// that contains the original vector SVG image representation.
+doc.save(base.artifactsDir + "DocumentBuilderImages.InsertSvgImage.SvgWithSvgBlip.docx");
+
+// Aspose.words insert SVG image to the document as PNG, just like Microsoft Word does for old format.
+doc.save(base.artifactsDir + "DocumentBuilderImages.InsertSvgImage.svg.doc");
+
+doc.compatibilityOptions.optimizeFor(aw.Settings.MsWordVersion.Word2003);
+
+// Aspose.words insert SVG image to the document as EMF metafile to keep the image in vector representation.
+doc.save(base.artifactsDir + "DocumentBuilderImages.InsertSvgImage.emf.docx");
+doc.close();
+```
+
+Shows how to insert gif image to the document.
+
+```js
+let builder = new aw.DocumentBuilder();
+
+// We can insert gif image using path or bytes array.
+// It works only if DocumentBuilder optimized to Word version 2010 or higher.
+// Note, that access to the image bytes causes conversion Gif to Png.
+let gifImage = builder.insertImage(base.imageDir + "Graphics Interchange Format.gif");
+
+gifImage = builder.insertImage(fs.readFileSync(base.imageDir + "Graphics Interchange Format.gif"));
+
+builder.document.save(base.artifactsDir + "InsertGif.docx");
+```
+
+Shows how to insert a shape with an image from a stream into a document.
+
+```js
+let doc = new aw.Document();
+let builder = new aw.DocumentBuilder(doc);
+
+let stream = fs.createReadStream(base.imageDir + "Logo.jpg")
+builder.write("Image from stream: ");
+builder.insertImage(stream);
+
+doc.save(base.artifactsDir + "Image.FromStream.docx");
 ```
 
 Shows how to insert an image from a stream into a document.
@@ -435,19 +450,6 @@ builder.insertBreak(aw.BreakType.PageBreak);
 builder.insertImage(stream, aw.Drawing.RelativeHorizontalPosition.Margin, 100, aw.Drawing.RelativeVerticalPosition.Margin, 100, 200, 100, aw.Drawing.WrapType.Square);
 
 doc.save(base.artifactsDir + "DocumentBuilderImages.InsertImageFromStream.docx");
-```
-
-Shows how to insert a shape with an image from a stream into a document.
-
-```js
-let doc = new aw.Document();
-let builder = new aw.DocumentBuilder(doc);
-
-let stream = fs.createReadStream(base.imageDir + "Logo.jpg")
-builder.write("Image from stream: ");
-builder.insertImage(stream);
-
-doc.save(base.artifactsDir + "Image.FromStream.docx");
 ```
 
 Shows how to insert an image.

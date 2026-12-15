@@ -75,6 +75,7 @@ doc.save(base.artifactsDir + "StructuredDocumentTag.ListItemCollection.docx");
 listItems.clear();
 
 expect(listItems.count).toEqual(0);
+doc.close();
 ```
 
 ### See Also

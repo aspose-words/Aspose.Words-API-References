@@ -126,6 +126,7 @@ expect(builder.isAtEndOfParagraph).toEqual(true);
 builder.moveToDocumentStart();
 
 expect(builder.isAtStartOfParagraph).toEqual(true);
+doc.close();
 ```
 
 Shows how to move a document builder's node insertion point cursor to a bookmark.
@@ -170,6 +171,7 @@ builder.write("4.");
 
 expect(doc.range.bookmarks.at("MyBookmark").text).toEqual("2. Hello world! 3. ");
 expect(doc.getText().trim()).toEqual("1. 2. Hello world! 3. 4.");
+doc.close();
 ```
 
 ## See Also

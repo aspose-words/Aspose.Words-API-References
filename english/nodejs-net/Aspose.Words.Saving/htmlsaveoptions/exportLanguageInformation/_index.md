@@ -72,6 +72,7 @@ else
   expect(outDocContents.includes("<span>Hello again!</span>")).toEqual(true);
   expect(outDocContents.includes("<span>Привет, мир!</span>")).toEqual(true);
 }
+doc.close();
 ```
 
 ### See Also

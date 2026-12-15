@@ -151,6 +151,7 @@ options.outlineOptions.headingsOutlineLevels = 4;
 options.outlineOptions.expandedOutlineLevels = 2;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.expandedOutlineLevels.pdf", options);
+doc.close();
 ```
 
 Shows how to apply text compression when saving a document to PDF.
@@ -190,6 +191,7 @@ let pdfSaveOptions = new aw.Saving.PdfSaveOptions();
 pdfSaveOptions.colorMode = colorMode;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.ColorRendering.pdf", pdfSaveOptions);
+doc.close();
 ```
 
 ### See Also

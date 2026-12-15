@@ -44,6 +44,7 @@ if (table.textWrapping == aw.Tables.TextWrapping.Around)
   // The ArgumentException will be thrown for any other values.
   table.verticalAnchor = aw.Drawing.RelativeVerticalPosition.Page;
 }
+doc.close();
 ```
 
 ### See Also

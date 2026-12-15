@@ -91,6 +91,8 @@ test('InsertAtBookmark', () => {
 
   expect(doc.getText().trim()).toEqual("We will insert a document here: " +
                           "\rHello world!");
+  docToInsert.close();
+  doc.close();
 });
 
 

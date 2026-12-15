@@ -28,6 +28,7 @@ let doc = new aw.Document();
 doc.styles.clearQuickStyleGallery();
 
 doc.save(base.artifactsDir + "Styles.RemoveStylesFromStyleGallery.docx");
+doc.close();
 ```
 
 ### See Also

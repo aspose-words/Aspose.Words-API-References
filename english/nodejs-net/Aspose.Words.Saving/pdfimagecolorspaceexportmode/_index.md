@@ -48,6 +48,7 @@ let pdfSaveOptions = new aw.Saving.PdfSaveOptions();
 pdfSaveOptions.imageColorSpaceExportMode = pdfImageColorSpaceExportMode;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.imageColorSpaceExportMode.pdf", pdfSaveOptions);
+doc.close();
 ```
 
 ### See Also

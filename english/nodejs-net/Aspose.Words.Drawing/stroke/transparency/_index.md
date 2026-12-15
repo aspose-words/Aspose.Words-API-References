@@ -57,6 +57,7 @@ dataPoints.at(3).marker.format.stroke.foreColor = "#FFFF00";
 dataPoints.at(3).marker.format.stroke.transparency = 0.5;
 
 doc.save(base.artifactsDir + "Charts.MarkerFormatting.docx");
+doc.close();
 ```
 
 ### See Also

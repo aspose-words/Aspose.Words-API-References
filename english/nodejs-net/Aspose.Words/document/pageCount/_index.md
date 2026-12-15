@@ -36,6 +36,7 @@ expect(doc.pageCount).toEqual(3);
 // This operation will not need to be re-done when rendering the document to a fixed page save format,
 // such as .pdf. So you can save some time, especially with more complex documents.
 doc.save(base.artifactsDir + "Document.GetPageCount.pdf");
+doc.close();
 ```
 
 ### See Also

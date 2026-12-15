@@ -42,12 +42,15 @@ doc.save(base.artifactsDir + "OoxmlSaveOptions.password.docx", saveOptions);
 // We will not be able to open this document with Microsoft Word or
 // Aspose.words without providing the correct password.
 //Assert.Throws<IncorrectPasswordException>(() => doc = new aw.Document(base.artifactsDir + "OoxmlSaveOptions.password.docx"));
-expect(() => { doc = new aw.Document(base.artifactsDir + "OoxmlSaveOptions.password.docx"); }).toThrow();
+expect(() => { doc.close();
+doc = new aw.Document(base.artifactsDir + "OoxmlSaveOptions.password.docx"); }).toThrow();
 
 // Open the encrypted document by passing the correct password in a LoadOptions object.
+doc.close();
 doc = new aw.Document(base.artifactsDir + "OoxmlSaveOptions.password.docx", new aw.Loading.LoadOptions("MyPassword"));
 
 expect(doc.getText().trim()).toEqual("Hello world!");
+doc.close();
 ```
 
 ### See Also

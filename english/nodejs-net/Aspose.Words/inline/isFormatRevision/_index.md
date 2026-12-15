@@ -69,6 +69,7 @@ expect(runs.at(1).isMoveToRevision).toEqual(true);
 // it will stay in the document as a revision until we either accept the revision,
 // which will delete the text for good, or reject the revision, which will keep the text we deleted where it was.
 expect(runs.at(5).isDeleteRevision).toEqual(true);
+doc.close();
 ```
 
 ### See Also

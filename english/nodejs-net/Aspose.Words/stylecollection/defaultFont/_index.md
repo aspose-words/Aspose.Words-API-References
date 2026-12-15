@@ -44,6 +44,7 @@ styles.add(aw.StyleType.Paragraph, "MyStyle");
 
 expect(styles.at(4).font.name).toEqual("Courier New");
 expect(styles.at("MyStyle").paragraphFormat.firstLineIndent).toEqual(15.0);
+doc.close();
 ```
 
 ### See Also

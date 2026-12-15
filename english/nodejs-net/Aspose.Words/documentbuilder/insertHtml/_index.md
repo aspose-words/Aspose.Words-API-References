@@ -109,6 +109,7 @@ expect(paragraphs.at(3).getText().trim()).toEqual("Heading 1 left.");
 expect(paragraphs.at(3).paragraphFormat.style.name).toEqual("Heading 1");
 
 doc.save(base.artifactsDir + "DocumentBuilder.insertHtml.docx");
+doc.close();
 ```
 
 Shows how to apply a document builder's formatting while inserting HTML content.
@@ -137,6 +138,7 @@ expect(paragraphs.at(1).paragraphFormat.alignment).toEqual(
   useBuilderFormatting ? aw.ParagraphAlignment.Distributed : aw.ParagraphAlignment.Left);
 
 doc.save(base.artifactsDir + "DocumentBuilder.InsertHtmlWithFormatting.docx");
+doc.close();
 ```
 
 ## See Also

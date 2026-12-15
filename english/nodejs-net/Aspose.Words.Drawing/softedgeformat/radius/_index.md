@@ -30,6 +30,7 @@ let saveOptions = new aw.Saving.SvgSaveOptions();
 saveOptions.maxImageResolution = 72;
 
 doc.save(base.artifactsDir + "SvgSaveOptions.maxImageResolution.svg", saveOptions);
+doc.close();
 ```
 
 ### See Also

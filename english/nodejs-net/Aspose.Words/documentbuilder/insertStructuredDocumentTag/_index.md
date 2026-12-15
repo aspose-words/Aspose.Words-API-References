@@ -45,6 +45,7 @@ builder.moveTo(doc.firstSection.body.paragraphs.at(3));
 let sdtPlain = builder.insertStructuredDocumentTag(aw.Markup.SdtType.PlainText);
 
 doc.save(base.artifactsDir + "StructuredDocumentTag.insertStructuredDocumentTag.docx");
+doc.close();
 ```
 
 ### See Also

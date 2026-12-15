@@ -58,6 +58,7 @@ test('ChartDataPoint', () => {
   chart.series.at(2).dataPoints.clearFormat();
 
   doc.save(base.artifactsDir + "Charts.ChartDataPoint.docx");
+  doc.close();
 });
 ```
 
@@ -86,6 +87,7 @@ dataPoints.at(2).format.fill.foreColor = "#FFFF00"
 dataPoints.at(3).format.fill.foreColor = "#0000FF";
 
 doc.save(base.artifactsDir + "Charts.DataPointsFormatting.docx");
+doc.close();
 ```
 
 ### See Also

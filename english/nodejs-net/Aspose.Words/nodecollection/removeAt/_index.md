@@ -47,6 +47,7 @@ let newSection = doc.sections.at(lastSectionIdx).clone();
 doc.sections.add(newSection);
 
 expect(doc.getText().trim()).toEqual("Section 2\u000cSection 2");
+doc.close();
 ```
 
 ### See Also

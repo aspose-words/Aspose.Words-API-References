@@ -41,6 +41,7 @@ else
   expect(doc.getChildNodes(aw.NodeType.Shape, true).count).toEqual(24);
   expect(doc.getChildNodes(aw.NodeType.OfficeMath, true).count).toEqual(0);
 }
+doc.close();
 ```
 
 ### See Also

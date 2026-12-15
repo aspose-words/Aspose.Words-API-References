@@ -54,6 +54,7 @@ dataLabels.at(0).orientation = aw.Drawing.ShapeTextOrientation.Horizontal;
 dataLabels.at(0).rotation = 45;
 
 doc.save(base.artifactsDir + "Charts.LabelOrientationRotation.docx");
+doc.close();
 ```
 
 ### See Also

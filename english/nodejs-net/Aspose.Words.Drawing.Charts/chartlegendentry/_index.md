@@ -51,6 +51,7 @@ chartLegend.legendEntries.at(1).font.size = 12;
 let legendEntry = chart.series.at(0).legendEntry;
 
 doc.save(base.artifactsDir + "Charts.LegendFont.docx");
+doc.close();
 ```
 
 ### See Also

@@ -40,6 +40,7 @@ style.font.color = "#000080";
 style.font.name = "Courier New";
 
 expect(style.builtIn).toEqual(false);
+doc.close();
 ```
 
 ### See Also

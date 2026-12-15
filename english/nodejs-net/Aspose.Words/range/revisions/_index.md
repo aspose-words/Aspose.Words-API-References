@@ -42,6 +42,7 @@ for (let revision of paragraph.range.revisions)
 
 // Reject the first section revisions.
 doc.firstSection.range.revisions.rejectAll();
+doc.close();
 ```
 
 ### See Also

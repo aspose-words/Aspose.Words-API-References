@@ -80,6 +80,7 @@ for (var i = 0; i < docFiles.length; i++) {
       continue;
   const srcDoc = new aw.Document(fileName);
   dstDoc.appendDocument(srcDoc, aw.ImportFormatMode.UseDestinationStyles);
+  srcDoc.close();
 }
 dstDoc.save(base.artifactsDir + "Document.AppendAllDocumentsInFolder.doc");
 ```

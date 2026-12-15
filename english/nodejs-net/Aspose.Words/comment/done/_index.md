@@ -47,6 +47,7 @@ comment.setText("Add text to this paragraph.");
 builder.currentParagraph.appendChild(comment);
 
 doc.save(base.artifactsDir + "Comment.done.docx");
+//doc.close();
 ```
 
 Shows how print the contents of all comments and their comment ranges using a document visitor.

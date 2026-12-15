@@ -51,6 +51,7 @@ builder.writeln("Item 1");
 builder.writeln("Item 2");
 
 doc.save(base.artifactsDir + "Lists.addSingleLevelList.docx");
+doc.close();
 ```
 
 ### See Also

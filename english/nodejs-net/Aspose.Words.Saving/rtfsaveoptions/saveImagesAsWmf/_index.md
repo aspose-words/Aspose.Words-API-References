@@ -54,6 +54,7 @@ rtfSaveOptions.saveImagesAsWmf = saveImagesAsWmf;
 
 doc.save(base.artifactsDir + "RtfSaveOptions.saveImagesAsWmf.rtf", rtfSaveOptions);
 
+doc.close();
 doc = new aw.Document(base.artifactsDir + "RtfSaveOptions.saveImagesAsWmf.rtf");
 
 let shapes = doc.getChildNodes(aw.NodeType.Shape, true);
@@ -68,6 +69,7 @@ else
   expect(shapes.at(0).asShape().imageData.imageType).toEqual(aw.Drawing.ImageType.Jpeg);
   expect(shapes.at(1).asShape().imageData.imageType).toEqual(aw.Drawing.ImageType.Png);
 }
+doc.close();
 ```
 
 ### See Also

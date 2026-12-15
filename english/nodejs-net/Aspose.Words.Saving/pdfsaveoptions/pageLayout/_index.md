@@ -36,6 +36,7 @@ let saveOptions = new aw.Saving.PdfSaveOptions();
 saveOptions.pageLayout = aw.Saving.PdfPageLayout.TwoPageLeft;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.pageLayout.pdf", saveOptions);
+doc.close();
 ```
 
 ### See Also

@@ -43,6 +43,7 @@ while (curNode != null)
 }
 
 expect(doc.getChildNodes(aw.NodeType.Table, true).count).toEqual(0);
+doc.close();
 ```
 
 Shows how to delete all shapes with images from a document.
@@ -59,6 +60,7 @@ for (let shape of shapes)
 
 shapes = doc.getChildNodes(aw.NodeType.Shape, true).toArray().map(node => node.asShape());
 expect(shapes.filter(s => s.hasImage).length).toEqual(0);
+doc.close();
 ```
 
 ### See Also

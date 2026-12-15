@@ -37,6 +37,7 @@ let doc = new aw.Document(base.myDir + "Big document.docx");
 const apiKey = process.env.API_KEY;
 if (!apiKey) {
   console.warn("API_KEY environment variable is not set.");
+  doc.close();
   return;
 }
 

@@ -70,6 +70,7 @@ expect(topBorder.color).not.toEqual("");
 doc.save(base.artifactsDir + "Table.clearBorders.docx");
 
 // Verify the values of the table's properties after re-opening the document.
+doc.close();
 doc = new aw.Document(base.artifactsDir + "Table.clearBorders.docx");
 table = doc.firstSection.body.tables.at(0);
 topBorder = table.firstRow.rowFormat.borders.at(aw.BorderType.Top);
@@ -77,6 +78,7 @@ topBorder = table.firstRow.rowFormat.borders.at(aw.BorderType.Top);
 expect(topBorder.lineWidth).toEqual(0.0);
 expect(topBorder.color).toEqual(base.emptyColor);
 expect(topBorder.lineStyle).toEqual(aw.LineStyle.None);
+doc.close();
 ```
 
 ### See Also

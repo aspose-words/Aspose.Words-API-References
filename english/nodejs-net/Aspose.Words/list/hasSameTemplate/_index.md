@@ -31,6 +31,7 @@ let doc = new aw.Document(base.myDir + "Different lists.docx");
 
 expect(doc.lists.at(0).hasSameTemplate(doc.lists.at(1))).toEqual(true);
 expect(doc.lists.at(1).hasSameTemplate(doc.lists.at(2))).toEqual(false);
+doc.close();
 ```
 
 ### See Also

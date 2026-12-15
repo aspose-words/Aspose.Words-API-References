@@ -74,6 +74,7 @@ if (showDoctypeDeclaration)
     "<html xmlns=\"http://www.w3.org/1999/xhtml\">")).toEqual(true);
 else
   expect(outDocContents.includes("<html>")).toEqual(true);
+doc.close();
 ```
 
 ### See Also

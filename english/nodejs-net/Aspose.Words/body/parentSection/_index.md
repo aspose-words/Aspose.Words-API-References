@@ -52,6 +52,9 @@ test('SuppressEndnotes', () => {
   pageSetup.suppressEndnotes = true;
 
   doc.save(base.artifactsDir + "PageSetup.suppressEndnotes.docx");
+  const loadedDocument1 = new aw.Document(base.artifactsDir + "PageSetup.suppressEndnotes.docx");
+  loadedDocument1.close();
+  doc.close();
 });
 
 

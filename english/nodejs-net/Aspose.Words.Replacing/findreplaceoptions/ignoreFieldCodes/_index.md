@@ -51,6 +51,7 @@ Assert.AreEqual(
   ignoreFieldCodes
     ? "\u0013INCLUDETEXT\u0014*est I*!\u0015"
     : "\u0013INCLUDE*EX*\u0014*est I*!\u0015", doc.getText().trim());
+doc.close();
 ```
 
 ### See Also

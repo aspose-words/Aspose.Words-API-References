@@ -50,6 +50,7 @@ else
   expect(outDocContents.includes("<link rel=\"stylesheet\" type=\"text/css\" href=\"HtmlFixedSaveOptions.exportEmbeddedCss/styles.css\" media=\"all\" />")).toBeTruthy();
   expect(fs.existsSync(path.join(outPath, "styles.css"))).toBeTruthy();
 }
+doc.close();
 ```
 
 ### See Also

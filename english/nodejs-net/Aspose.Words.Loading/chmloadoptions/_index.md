@@ -60,6 +60,7 @@ loadOptions.originalFileName = "amhelp.chm";
 let doc = new aw.Document(base.myDir + "Document with ms-its links.chm", loadOptions);
 
 doc.save(base.artifactsDir + "ExChmLoadOptions.originalFileName.html");
+doc.close();
 ```
 
 ### See Also

@@ -74,6 +74,7 @@ else
                 "<span>Entry 2</span>" +
                 "</p>")).toEqual(true);
 }
+doc.close();
 ```
 
 ### See Also

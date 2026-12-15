@@ -53,6 +53,7 @@ else
   expect(outDocContents.includes("<img class=\"awimg\" style=\"left:0pt; top:0pt; width:493.1pt; height:300.55pt;\" " +
     "src=\"HtmlFixedSaveOptions.exportEmbeddedImages/image001.jpeg\" />")).toBeTruthy();
 }
+doc.close();
 ```
 
 ### See Also

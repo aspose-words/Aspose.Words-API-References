@@ -71,6 +71,7 @@ para.appendChild(run);
 expect(doc.getText().trim()).toEqual("Hello World!");
 
 doc.save(base.artifactsDir + "Section.CreateManually.docx");
+doc.close();
 ```
 
 Shows how to adjust paper size, orientation, margins, along with other settings for a section.

@@ -49,6 +49,7 @@ loadOptions.fontSettings = fontSettings;
 let doc = new aw.Document(base.myDir + "Document.docx", loadOptions);
 
 doc.save(base.artifactsDir + "LoadOptions.fontSettings.pdf");
+doc.close();
 ```
 
 ### See Also

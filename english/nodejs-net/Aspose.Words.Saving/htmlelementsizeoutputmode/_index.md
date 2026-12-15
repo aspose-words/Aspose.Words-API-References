@@ -77,6 +77,7 @@ else
   expect(outDocContents.includes(
     "<table cellspacing=\"0\" cellpadding=\"0\" style=\"margin-left:30.35pt; border:0.75pt solid #000000; -aw-border:0.5pt single #000000; -aw-border-insideh:0.5pt single #000000; -aw-border-insidev:0.5pt single #000000; border-collapse:collapse\">")).toEqual(true);
 }
+doc.close();
 ```
 
 ### See Also

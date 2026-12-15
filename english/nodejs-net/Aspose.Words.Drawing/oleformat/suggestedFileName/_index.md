@@ -36,6 +36,7 @@ expect(suggestedFileName).toEqual("CSV.csv");
 let writeStream = fs.createWriteStream(base.artifactsDir + suggestedFileName);
 oleShape.oleFormat.save(writeStream);
 await finished(writeStream);
+doc.close();
 ```
 
 ### See Also

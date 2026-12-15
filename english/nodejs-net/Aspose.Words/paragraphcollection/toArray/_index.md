@@ -33,6 +33,7 @@ let doc = new aw.Document(base.myDir + "Paragraphs.docx");
 let paras = doc.firstSection.body.paragraphs.toArray();
 
 expect(paras.length).toEqual(22);
+doc.close();
 ```
 
 Shows how to use "hot remove" to remove a node during enumeration.
@@ -52,6 +53,7 @@ for (var para of doc.firstSection.body.paragraphs.toArray())
     para.remove();
 
 expect(doc.getText().includes("The third paragraph")).toEqual(false);
+doc.close();
 ```
 
 ### See Also

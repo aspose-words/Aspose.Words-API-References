@@ -52,6 +52,7 @@ expect(doc.getText().trim()).toEqual(
   ignoreTextInsideInsertRevisions
     ? "Greetings world!\rHello again!"
     : "Greetings world!\rGreetings again!");
+doc.close();
 ```
 
 ### See Also

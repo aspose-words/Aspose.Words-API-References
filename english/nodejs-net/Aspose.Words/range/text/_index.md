@@ -36,6 +36,7 @@ let builder = new aw.DocumentBuilder(doc);
 builder.write("Hello world!");
 
 expect(doc.range.text.trim()).toEqual("Hello world!");
+doc.close();
 ```
 
 ### See Also

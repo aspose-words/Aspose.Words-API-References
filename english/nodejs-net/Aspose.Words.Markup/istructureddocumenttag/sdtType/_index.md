@@ -31,6 +31,7 @@ var tags = doc.getChildNodes(aw.NodeType.StructuredDocumentTag, true);
 expect(tags.at(0).asStructuredDocumentTag().sdtType).toEqual(aw.Markup.SdtType.RepeatingSection);
 expect(tags.at(1).asStructuredDocumentTag().sdtType).toEqual(aw.Markup.SdtType.RepeatingSectionItem);
 expect(tags.at(2).asStructuredDocumentTag().sdtType).toEqual(aw.Markup.SdtType.RichText);
+doc.close();
 ```
 
 ### See Also

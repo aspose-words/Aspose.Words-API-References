@@ -95,6 +95,7 @@ let options = new aw.Saving.SvgSaveOptions();
 options.textOutputMode = aw.Saving.SvgTextOutputMode.UsePlacedGlyphs;
 
 math.getMathRenderer().save(base.artifactsDir + "SvgSaveOptions.Output.svg", options);
+doc.close();
 ```
 
 ## See Also

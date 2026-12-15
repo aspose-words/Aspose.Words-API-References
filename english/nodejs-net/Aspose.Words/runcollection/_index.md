@@ -5,7 +5,7 @@ articleTitle: RunCollection class
 second_title: Aspose.Words for Node.js
 description: "Aspose.Words.RunCollection class. Provides typed access to a collection of [Run](../run/) nodes"
 type: docs
-weight: 1190
+weight: 1200
 url: /nodejs-net/aspose.words/runcollection/
 ---
 
@@ -90,6 +90,7 @@ expect(runs.at(1).isMoveToRevision).toEqual(true);
 // it will stay in the document as a revision until we either accept the revision,
 // which will delete the text for good, or reject the revision, which will keep the text we deleted where it was.
 expect(runs.at(5).isDeleteRevision).toEqual(true);
+doc.close();
 ```
 
 ### See Also

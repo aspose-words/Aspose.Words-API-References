@@ -50,6 +50,7 @@ series2.add(aw.Drawing.Charts.ChartXValue.fromDouble(6), aw.Drawing.Charts.Chart
 series2.add(aw.Drawing.Charts.ChartXValue.fromDouble(8), aw.Drawing.Charts.ChartYValue.fromDouble(7));
 
 doc.save(base.artifactsDir + "Charts.PopulateChartWithData.docx");
+doc.close();
 ```
 
 ### See Also

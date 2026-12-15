@@ -47,6 +47,7 @@ for (let s of doc.sections)
 // Once we print this document on both sides of the pages, we can fold all the pages down the middle at once,
 // and the contents will line up in a way that creates a booklet.
 doc.save(base.artifactsDir + "PsSaveOptions.useBookFoldPrintingSettings.ps", saveOptions);
+doc.close();
 ```
 
 ### See Also

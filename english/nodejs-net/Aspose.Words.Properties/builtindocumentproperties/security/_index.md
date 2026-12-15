@@ -44,10 +44,12 @@ expect(doc.builtInDocumentProperties.security).toEqual(aw.Properties.DocumentSec
 doc.writeProtection.readOnlyRecommended = true;
 doc.save(base.artifactsDir + "DocumentProperties.security.readOnlyRecommended.docx");
 
-expect(new aw.Document(base.artifactsDir + "DocumentProperties.security.readOnlyRecommended.docx")
+const loadedDocument3 = new aw.Document(base.artifactsDir + "DocumentProperties.security.readOnlyRecommended.docx");
+expect(loadedDocument3
   .builtInDocumentProperties.security).toEqual(aw.Properties.DocumentSecurity.ReadOnlyRecommended);
 
 // Write-protect a document, and then verify its security level.
+doc.close();
 doc = new aw.Document();
 
 expect(doc.writeProtection.isWriteProtected).toEqual(false);
@@ -59,17 +61,20 @@ expect(doc.writeProtection.isWriteProtected).toEqual(true);
 
 doc.save(base.artifactsDir + "DocumentProperties.security.readOnlyEnforced.docx");
 
-expect(new aw.Document(base.artifactsDir + "DocumentProperties.security.readOnlyEnforced.docx")
+const loadedDocument4 = new aw.Document(base.artifactsDir + "DocumentProperties.security.readOnlyEnforced.docx");
+expect(loadedDocument4
   .builtInDocumentProperties.security).toEqual(aw.Properties.DocumentSecurity.ReadOnlyEnforced);
 
 // "Security" is a descriptive property. We can edit its value manually.
+doc.close();
 doc = new aw.Document();
 
 doc.protect(aw.ProtectionType.AllowOnlyComments, "MyPassword");
 doc.builtInDocumentProperties.security = aw.Properties.DocumentSecurity.ReadOnlyExceptAnnotations;
 doc.save(base.artifactsDir + "DocumentProperties.security.readOnlyExceptAnnotations.docx");
 
-expect(new aw.Document(base.artifactsDir + "DocumentProperties.security.readOnlyExceptAnnotations.docx")
+const loadedDocument5 = new aw.Document(base.artifactsDir + "DocumentProperties.security.readOnlyExceptAnnotations.docx");
+expect(loadedDocument5
   .builtInDocumentProperties.security).toEqual(aw.Properties.DocumentSecurity.ReadOnlyExceptAnnotations);
 ```
 

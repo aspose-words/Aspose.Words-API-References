@@ -36,6 +36,7 @@ expect(doc.getChildNodes(aw.NodeType.SmartTag, true).count).toEqual(8);
 doc.removeSmartTags();
 
 expect(doc.getChildNodes(aw.NodeType.SmartTag, true).count).toEqual(0);
+doc.close();
 ```
 
 ### See Also

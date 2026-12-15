@@ -78,6 +78,7 @@ switch (htmlMetafileFormat)
                     "</p>")).toEqual(true);
     break;
 }
+doc.close();
 ```
 
 ### See Also

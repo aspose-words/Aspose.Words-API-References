@@ -53,6 +53,7 @@ expect(tableStyle.conditionalStyles.firstRow.borders.color).toEqual(base.emptyCo
 tableStyle.conditionalStyles.clearFormatting();
 
 expect([...tableStyle.conditionalStyles].every(s => s.borders.color == "")).toEqual(true);
+doc.close();
 ```
 
 ### See Also

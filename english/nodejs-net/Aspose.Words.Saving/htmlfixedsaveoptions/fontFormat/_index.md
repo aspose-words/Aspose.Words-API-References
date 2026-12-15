@@ -42,6 +42,7 @@ if (useTargetMachineFonts)
 else
   expect(outDocContents.includes("@font-face { font-family:'Arial'; font-style:normal; font-weight:normal; src:local('☺'), " +
 "url('HtmlFixedSaveOptions.UsingMachineFonts/font001.ttf') format('truetype'); }")).toBeTruthy();
+doc.close();
 ```
 
 ### See Also

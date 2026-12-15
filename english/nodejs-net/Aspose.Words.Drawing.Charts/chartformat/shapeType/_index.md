@@ -59,6 +59,7 @@ labelFormat.stroke.color = "#00008B";
 labelFormat.fill.solid("#0000FF");
 
 doc.save(base.artifactsDir + "Charts.FormatDataLables.docx");
+doc.close();
 ```
 
 ### See Also

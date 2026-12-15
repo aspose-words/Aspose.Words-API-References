@@ -68,6 +68,7 @@ test('DataLabels', () => {
   chart.series.at(2).dataLabels.clearFormat();
 
   doc.save(base.artifactsDir + "Charts.dataLabels.docx");
+  doc.close();
 });
 ```
 

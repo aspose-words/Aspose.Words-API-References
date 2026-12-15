@@ -71,6 +71,7 @@ tag.clear();
 
 expect(tag.isShowingPlaceholderText).toEqual(true);
 expect(tag.getText().trim()).toEqual("Custom placeholder text.");
+doc.close();
 ```
 
 ### See Also

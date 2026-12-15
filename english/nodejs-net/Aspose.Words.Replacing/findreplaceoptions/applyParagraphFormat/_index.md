@@ -54,6 +54,7 @@ expect(paragraphs.at(2).paragraphFormat.alignment).toEqual(aw.ParagraphAlignment
 expect(doc.getText().trim()).toEqual("Every paragraph that ends with a full stop like this one will be right aligned!\r" +
                         "This one will not!\r" +
                         "This one also will!");
+doc.close();
 ```
 
 ### See Also

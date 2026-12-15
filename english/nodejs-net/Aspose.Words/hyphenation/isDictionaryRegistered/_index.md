@@ -52,8 +52,10 @@ aw.Hyphenation.unregisterDictionary("de-CH");
 
 expect(aw.Hyphenation.isDictionaryRegistered("de-CH")).toEqual(false);
 
+doc.close();
 doc = new aw.Document(base.myDir + "German text.docx");
 doc.save(base.artifactsDir + "Hyphenation.Dictionary.Unregistered.pdf");
+doc.close();
 ```
 
 ### See Also

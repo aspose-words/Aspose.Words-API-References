@@ -79,6 +79,7 @@ expect(builder.isAtEndOfParagraph).toEqual(true);
 builder.moveToDocumentStart();
 
 expect(builder.isAtStartOfParagraph).toEqual(true);
+doc.close();
 ```
 
 ### See Also

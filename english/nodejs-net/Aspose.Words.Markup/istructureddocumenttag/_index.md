@@ -63,6 +63,7 @@ for (let sdt of sdts)
 
 sdts = doc.range.structuredDocumentTags;
 expect(sdts.count).toEqual(0);
+doc.close();
 ```
 
 ### See Also

@@ -30,6 +30,7 @@ var tags = doc.getChildNodes(aw.NodeType.StructuredDocumentTag, true);
 
 expect(tags.at(0).asStructuredDocumentTag().wordOpenXML.includes(
     "<pkg:part pkg:name=\"/docProps/app.xml\" pkg:contentType=\"application/vnd.openxmlformats-officedocument.extended-properties+xml\">")).toEqual(true);
+doc.close();
 ```
 
 ### See Also

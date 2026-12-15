@@ -102,6 +102,7 @@ else
       "</div>" +
     "</body>")).toBe(true);
 }
+doc.close();
 ```
 
 ### See Also

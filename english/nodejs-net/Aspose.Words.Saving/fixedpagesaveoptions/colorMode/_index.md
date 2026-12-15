@@ -40,6 +40,7 @@ let pdfSaveOptions = new aw.Saving.PdfSaveOptions();
 pdfSaveOptions.colorMode = colorMode;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.ColorRendering.pdf", pdfSaveOptions);
+doc.close();
 ```
 
 ### See Also

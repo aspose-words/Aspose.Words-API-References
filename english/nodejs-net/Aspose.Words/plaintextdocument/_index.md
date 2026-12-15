@@ -47,6 +47,7 @@ doc.save(base.artifactsDir + "PlainTextDocument.load.docx");
 let plaintext = new aw.PlainTextDocument(base.artifactsDir + "PlainTextDocument.load.docx");
 
 expect(plaintext.text.trim()).toEqual("Hello world!");
+doc.close();
 ```
 
 ### See Also

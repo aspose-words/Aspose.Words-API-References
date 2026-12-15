@@ -78,6 +78,7 @@ expect(doc.getText().trim()).toEqual("Text inside MyBookmark_1.\r" +
         "Text inside MyBookmark_3.\r" +
         "Text inside MyBookmark_4.\r" +
         "Text inside MyBookmark_5.");
+doc.close();
 ```
 
 ### See Also

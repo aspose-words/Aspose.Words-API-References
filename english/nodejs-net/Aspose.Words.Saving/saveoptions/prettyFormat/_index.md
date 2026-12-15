@@ -73,6 +73,7 @@ else
         "<body style=\"font-family:'Times New Roman'; font-size:12pt\">" +
         "<div><p style=\"margin-top:0pt; margin-bottom:0pt\"><span>Hello world!</span></p>" +
         "<p style=\"margin-top:0pt; margin-bottom:0pt\"><span style=\"-aw-import:ignore\">&#xa0;</span></p></div></body></html>");
+doc.close();
 ```
 
 ### See Also

@@ -32,6 +32,7 @@ test('RecurseChildren', () => {
 
   // Invoke the recursive function that will go through and print all the child nodes of a composite node.
   traverseAllNodes(doc, 0);
+  doc.close();
 });
 
 

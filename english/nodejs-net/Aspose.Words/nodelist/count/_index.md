@@ -61,6 +61,7 @@ expect(nodeList.length).toEqual(1);
 
 let shape = nodeList.at(0).asShape();
 expect(shape.hasImage).toEqual(true);
+doc.close();
 ```
 
 ### See Also

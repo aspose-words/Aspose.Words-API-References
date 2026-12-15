@@ -67,6 +67,7 @@ expect(newStyle.type).toEqual(doc.styles.at("Heading 1").type);
 expect(newStyle.font.name).toEqual(doc.styles.at("Heading 1").font.name);
 expect(newStyle.font.size).toEqual(doc.styles.at("Heading 1").font.size);
 expect(newStyle.font.color).not.toEqual(doc.styles.at("Heading 1").font.color);
+doc.close();
 ```
 
 Shows how to import a style from one document into a different document.

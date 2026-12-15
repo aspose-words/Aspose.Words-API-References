@@ -5,7 +5,7 @@ articleTitle: TabStop class
 second_title: Aspose.Words for Node.js
 description: "Aspose.Words.TabStop class. Represents a single custom tab stop"
 type: docs
-weight: 1370
+weight: 1380
 url: /nodejs-net/aspose.words/tabstop/
 ---
 

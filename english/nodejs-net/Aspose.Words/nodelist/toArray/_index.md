@@ -61,6 +61,7 @@ expect(nodeList.toArray().length).toEqual(4);
 let node = doc.selectSingleNode("//Body/Paragraph");
 
 expect(node.nodeType).toEqual(aw.NodeType.Paragraph);
+doc.close();
 ```
 
 ### See Also

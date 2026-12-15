@@ -37,6 +37,7 @@ expect(doc.firstSection.body.storyType).toEqual(aw.StoryType.MainText);
 doc.firstSection.body.deleteShapes();
 
 expect(doc.getChildNodes(aw.NodeType.Shape, true).count).toEqual(0);
+doc.close();
 ```
 
 ### See Also

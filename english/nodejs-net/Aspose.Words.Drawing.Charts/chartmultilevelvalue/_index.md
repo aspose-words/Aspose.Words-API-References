@@ -88,6 +88,7 @@ let thousandSeparator = ".";
 series.dataLabels.numberFormat.formatCode = `#${thousandSeparator}0`;
 
 doc.save(base.artifactsDir + "Charts.treemap.docx");
+doc.close();
 ```
 
 ### See Also

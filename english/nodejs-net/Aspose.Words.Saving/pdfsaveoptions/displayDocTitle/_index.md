@@ -51,6 +51,7 @@ let pdfSaveOptions = new aw.Saving.PdfSaveOptions();
 pdfSaveOptions.displayDocTitle = displayDocTitle;;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.DocTitle.pdf", pdfSaveOptions);
+doc.close();
 ```
 
 ### See Also

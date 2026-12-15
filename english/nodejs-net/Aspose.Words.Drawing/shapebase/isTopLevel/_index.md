@@ -39,6 +39,7 @@ group.appendChild(shape);
 
 // Once we assimilate a shape into a group shape, the "IsTopLevel" property changes to "false".
 expect(shape.isTopLevel).toEqual(false);
+doc.close();
 ```
 
 ### See Also

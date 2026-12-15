@@ -63,6 +63,7 @@ else
       "<option selected=\"selected\">Two</option>" +
       "<option>Three</option>" +
     "</select>")).toBe(true);
+doc.close();
 ```
 
 ### See Also

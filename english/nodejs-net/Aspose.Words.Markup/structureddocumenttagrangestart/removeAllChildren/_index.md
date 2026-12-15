@@ -52,6 +52,7 @@ test('SdtRangeExtendedMethods', () => {
 
   paragraphNode = lastOrDefault(rangeStart);
   expect(paragraphNode).toBeNull();
+  doc.close();
 });
 
 function lastOrDefault(enumeratedObject) {
