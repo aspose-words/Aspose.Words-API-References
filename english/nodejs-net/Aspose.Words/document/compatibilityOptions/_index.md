@@ -47,6 +47,7 @@ test('OptimizeFor', () => {
   doc.compatibilityOptions.optimizeFor(aw.Settings.MsWordVersion.Word2000);
   console.log("\nOptimized for Word 2000:");
   printCompatibilityOptions(options);
+  doc.close();
 });
 
 

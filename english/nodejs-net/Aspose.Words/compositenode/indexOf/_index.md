@@ -38,6 +38,7 @@ let body = doc.firstSection.body;
 
 // Retrieve the index of the last paragraph in the body of the first section.
 expect(body.getChildNodes(aw.NodeType.Any, false).indexOf(body.lastParagraph)).toEqual(24);
+doc.close();
 ```
 
 ### See Also

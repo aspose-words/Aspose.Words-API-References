@@ -46,6 +46,7 @@ saveOptions.documentSplitCriteria = aw.Saving.DocumentSplitCriteria.HeadingParag
 saveOptions.exportDocumentProperties = true;
 
 doc.save(base.artifactsDir + "HtmlSaveOptions.Doc2EpubSaveOptions.epub", saveOptions);
+doc.close();
 ```
 
 ### See Also

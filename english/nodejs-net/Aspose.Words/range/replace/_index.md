@@ -109,6 +109,7 @@ let replacementCount = doc.range.replace("_FullName_", "John Doe");
 
 expect(replacementCount).toEqual(1);
 expect(doc.getText().trim()).toEqual("Greetings, John Doe!");
+doc.close();
 ```
 
 Shows how to add formatting to paragraphs in which a find-and-replace operation has found matches.
@@ -145,6 +146,40 @@ expect(paragraphs.at(2).paragraphFormat.alignment).toEqual(aw.ParagraphAlignment
 expect(doc.getText().trim()).toEqual("Every paragraph that ends with a full stop like this one will be right aligned!\r" +
                         "This one will not!\r" +
                         "This one also will!");
+doc.close();
+```
+
+Shows how to replace all instances of String of text in a table and cell.
+
+```js
+let doc = new aw.Document();
+let builder = new aw.DocumentBuilder(doc);
+
+let table = builder.startTable();
+builder.insertCell();
+builder.write("Carrots");
+builder.insertCell();
+builder.write("50");
+builder.endRow();
+builder.insertCell();
+builder.write("Potatoes");
+builder.insertCell();
+builder.write("50");
+builder.endTable();
+
+let options = new aw.Replacing.FindReplaceOptions();
+options.matchCase = true;
+options.findWholeWordsOnly = true;
+
+// Perform a find-and-replace operation on an entire table.
+table.range.replace("Carrots", "Eggs", options);
+
+// Perform a find-and-replace operation on the last cell of the last row of the table.
+table.lastRow.lastCell.range.replace("50", "20", options);
+
+expect(table.getText().trim()).toEqual("Eggs\u000750\u0007\u0007" +
+                        "Potatoes\u000720\u0007\u0007");
+doc.close();
 ```
 
 Shows how to replace text in a document's footer.
@@ -183,6 +218,7 @@ options.matchCase = matchCase;
 doc.range.replace("Ruby", "Jade", options);
 
 expect(doc.getText().trim()).toEqual(matchCase ? "Jade bought a ruby necklace." : "Jade bought a Jade necklace.");
+doc.close();
 ```
 
 Shows how to toggle standalone word-only find-and-replace operations.
@@ -204,38 +240,7 @@ doc.range.replace("Jackson", "Louis", options);
 
 expect(doc.getText().trim()).toEqual(
   findWholeWordsOnly ? "Louis will meet you in Jacksonville." : "Louis will meet you in Louisville." );
-```
-
-Shows how to replace all instances of String of text in a table and cell.
-
-```js
-let doc = new aw.Document();
-let builder = new aw.DocumentBuilder(doc);
-
-let table = builder.startTable();
-builder.insertCell();
-builder.write("Carrots");
-builder.insertCell();
-builder.write("50");
-builder.endRow();
-builder.insertCell();
-builder.write("Potatoes");
-builder.insertCell();
-builder.write("50");
-builder.endTable();
-
-let options = new aw.Replacing.FindReplaceOptions();
-options.matchCase = true;
-options.findWholeWordsOnly = true;
-
-// Perform a find-and-replace operation on an entire table.
-table.range.replace("Carrots", "Eggs", options);
-
-// Perform a find-and-replace operation on the last cell of the last row of the table.
-table.lastRow.lastCell.range.replace("50", "20", options);
-
-expect(table.getText().trim()).toEqual("Eggs\u000750\u0007\u0007" +
-                        "Potatoes\u000720\u0007\u0007");
+doc.close();
 ```
 
 ## See Also

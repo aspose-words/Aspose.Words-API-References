@@ -62,6 +62,7 @@ expect(nodeList.toArray().length).toEqual(4);
 let node = doc.selectSingleNode("//Body/Paragraph");
 
 expect(node.nodeType).toEqual(aw.NodeType.Paragraph);
+doc.close();
 ```
 
 Shows how to use an XPath expression to test whether a node is inside a field.
@@ -77,6 +78,7 @@ let resultList =
 
 // Check if the specified run is one of the nodes that are inside the field.
 console.log(`Contents of the first Run node that's part of a field: ${resultList.find(n => n.nodeType == aw.NodeType.Run).asRun().getText().trim()}`);
+doc.close();
 ```
 
 ### See Also

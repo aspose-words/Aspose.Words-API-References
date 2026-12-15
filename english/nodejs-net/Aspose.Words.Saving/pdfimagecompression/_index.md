@@ -47,6 +47,7 @@ pdfSaveOptions.imageCompression = pdfImageCompression;
 pdfSaveOptions.jpegQuality = 10;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.imageCompression.pdf", pdfSaveOptions);
+doc.close();
 ```
 
 ### See Also

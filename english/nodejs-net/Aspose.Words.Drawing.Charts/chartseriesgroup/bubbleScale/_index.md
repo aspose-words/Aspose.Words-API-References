@@ -44,6 +44,7 @@ let seriesGroup = shape.chart.seriesGroups.at(0);
 seriesGroup.bubbleScale = 200;
 
 doc.save(base.artifactsDir + "Charts.bubbleScale.docx");
+doc.close();
 ```
 
 ### See Also

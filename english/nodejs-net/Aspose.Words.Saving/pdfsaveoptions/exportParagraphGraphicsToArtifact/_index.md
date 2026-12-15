@@ -43,6 +43,7 @@ saveOptions.exportParagraphGraphicsToArtifact = true;
 saveOptions.textCompression = aw.Saving.PdfTextCompression.None;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.exportParagraphGraphicsToArtifact.pdf", saveOptions);
+doc.close();
 ```
 
 ### See Also

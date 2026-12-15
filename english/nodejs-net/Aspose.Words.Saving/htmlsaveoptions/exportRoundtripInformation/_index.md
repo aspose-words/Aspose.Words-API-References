@@ -57,6 +57,7 @@ options.exportRoundtripInformation = exportRoundtripInformation;
 doc.save(base.artifactsDir + "HtmlSaveOptions.RoundTripInformation.html", options);
 
 let outDocContents = fs.readFileSync(base.artifactsDir + "HtmlSaveOptions.RoundTripInformation.html").toString();
+doc.close();
 doc = new aw.Document(base.artifactsDir + "HtmlSaveOptions.RoundTripInformation.html");
 
 if (exportRoundtripInformation)
@@ -107,6 +108,7 @@ else
 
   expect([...doc.range.fields].filter(f => f.type == aw.Fields.FieldType.FieldPage).length).toEqual(0);
 }
+doc.close();
 ```
 
 ### See Also

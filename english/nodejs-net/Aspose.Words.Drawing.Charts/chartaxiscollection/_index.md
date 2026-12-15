@@ -40,6 +40,7 @@ for (let axis of chart.axes)
 }
 
 doc.save(base.artifactsDir + "Charts.AxisCollection.docx");
+doc.close();
 ```
 
 ### See Also

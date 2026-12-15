@@ -69,6 +69,7 @@ expect(doc.sections.at(1).body.getChild(aw.NodeType.Any, 0, true).nodeType).toEq
 doc.sections.at(0).body.firstParagraph.appendChild(new aw.Run(doc, "Hello world!"));
 
 expect(doc.getText().trim()).toEqual("Hello world!");
+doc.close();
 ```
 
 ### See Also

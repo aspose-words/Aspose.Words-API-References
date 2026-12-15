@@ -47,6 +47,9 @@ test('CreateNestedTable', () => {
   outerTable.firstRow.firstCell.appendChild(innerTable);
 
   doc.save(base.artifactsDir + "Table.CreateNestedTable.docx");
+  const loadedDocument1 = new aw.Document(base.artifactsDir + "Table.CreateNestedTable.docx");
+  loadedDocument1.close();
+  doc.close();
 });
 
 

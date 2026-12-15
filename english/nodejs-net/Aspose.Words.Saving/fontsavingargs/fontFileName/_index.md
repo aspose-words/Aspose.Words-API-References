@@ -68,6 +68,7 @@ test.skip('SaveExportedFonts - TODO: fontSavingCallback not supported yet', () =
     }
 
     expect(fs.readdirSync(base.artifactsDir).filter((s) => s.endsWith(".ttf")).count).toEqual(10);
+    doc.close();
   });
 
 /*

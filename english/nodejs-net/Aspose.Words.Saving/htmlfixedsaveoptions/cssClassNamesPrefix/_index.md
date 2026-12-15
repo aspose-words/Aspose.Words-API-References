@@ -43,6 +43,7 @@ outDocContents = fs.readFileSync(base.artifactsDir + "HtmlFixedSaveOptions.AddCs
 
 expect(outDocContents.includes(".myprefixdiv { position:absolute; } " +
   ".myprefixspan { position:absolute; white-space:pre; color:#000000; font-size:12pt; }")).toBeTruthy();
+doc.close();
 ```
 
 ### See Also

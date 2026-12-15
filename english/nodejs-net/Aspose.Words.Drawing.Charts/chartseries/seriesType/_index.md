@@ -39,6 +39,7 @@ chart.series.add(
   [ 5.6, 7.1, 2.9, 8.9 ]);
 
 doc.save(base.artifactsDir + "Charts.RemoveSpecificChartSeries.docx");
+doc.close();
 ```
 
 ### See Also

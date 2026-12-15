@@ -38,6 +38,7 @@ table.distanceTop = 3;
 table.distanceBottom = 3;
 
 doc.save(base.artifactsDir + "Table.DistanceBetweenTableAndText.docx");
+doc.close();
 ```
 
 ### See Also

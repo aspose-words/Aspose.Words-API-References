@@ -69,6 +69,7 @@ else
       "style=\"-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline\" />" +
     "</p>")).toBe(true);
 }
+doc.close();
 ```
 
 ### See Also

@@ -42,6 +42,7 @@ saveOptions.encryptionDetails = encryptionDetails;
 
 // When we open this document, we will need to provide the password before accessing its contents.
 doc.save(base.artifactsDir + "PdfSaveOptions.EncryptionPermissions.pdf", saveOptions);
+doc.close();
 ```
 
 ### See Also

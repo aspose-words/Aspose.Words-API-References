@@ -50,6 +50,7 @@ builder.paragraphFormat.style = doc.styles.at("MyStyle Alias 2");
 builder.write("Hello again!");
 
 expect(doc.firstSection.body.paragraphs.at(1).paragraphFormat.style).toEqual(doc.firstSection.body.paragraphs.at(0).paragraphFormat.style);
+doc.close();
 ```
 
 ### See Also

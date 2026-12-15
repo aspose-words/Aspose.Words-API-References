@@ -55,6 +55,7 @@ builder.paragraphFormat.style = doc.styles.at("MyStyle Alias 2");
 builder.write("Hello again!");
 
 expect(doc.firstSection.body.paragraphs.at(1).paragraphFormat.style).toEqual(doc.firstSection.body.paragraphs.at(0).paragraphFormat.style);
+doc.close();
 ```
 
 Shows how to link styles among themselves.
@@ -74,6 +75,7 @@ styleHeading1.linkedStyleName = "Heading 1 Char";
 
 expect(styleHeading1.linkedStyleName).toEqual("Heading 1 Char");
 expect(styleHeading1Char.linkedStyleName).toEqual("Heading 1");
+doc.close();
 ```
 
 ### See Also

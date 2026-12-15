@@ -66,6 +66,7 @@ doc.save(base.artifactsDir + "Shape.OleLinks.docx");
 {
   expect(stream.length).toEqual(76);
 }*/
+doc.close();
 ```
 
 ### See Also

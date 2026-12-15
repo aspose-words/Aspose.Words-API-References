@@ -52,6 +52,7 @@ else
   expect(outDocContents.includes("<a name=\"CheckBox\" style=\"left:0pt; top:0pt;\"></a>" +
     "<div class=\"awdiv\" style=\"left:0.8pt; top:0.8pt; width:14.25pt; height:14.25pt; border:solid 0.75pt #000000;\"")).toBeTruthy();
 }
+doc.close();
 ```
 
 ### See Also

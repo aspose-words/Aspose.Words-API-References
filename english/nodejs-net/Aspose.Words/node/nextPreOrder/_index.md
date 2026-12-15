@@ -50,6 +50,7 @@ while (curNode != null)
 }
 
 expect(doc.getChildNodes(aw.NodeType.Shape, true).toArray().map(node => node.asShape()).filter(s => s.hasImage).length).toEqual(0);
+doc.close();
 ```
 
 ### See Also

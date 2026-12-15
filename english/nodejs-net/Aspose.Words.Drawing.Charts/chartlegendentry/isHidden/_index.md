@@ -51,6 +51,7 @@ let legendEntries = chart.legend.legendEntries;
 legendEntries.at(3).isHidden = true;
 
 doc.save(base.artifactsDir + "Charts.legendEntries.docx");
+doc.close();
 ```
 
 ### See Also

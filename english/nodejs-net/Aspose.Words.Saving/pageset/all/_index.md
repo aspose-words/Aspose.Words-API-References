@@ -53,6 +53,7 @@ doc.save(base.artifactsDir + "PdfSaveOptions.ExportPageSet.odd.pdf", options);
 options.pageSet = aw.Saving.PageSet.all;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.ExportPageSet.all.pdf", options);
+doc.close();
 ```
 
 ### See Also

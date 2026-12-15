@@ -94,6 +94,7 @@ switch (txtTrailingSpacesOptions)
     expect(paragraphs[2].getText().endsWith("Line 3\f")).toEqual(true);
     break;
 }
+doc.close();
 ```
 
 ### See Also

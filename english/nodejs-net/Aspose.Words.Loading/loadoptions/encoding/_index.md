@@ -43,6 +43,7 @@ loadOptions.encoding = "ascii";
 let doc = new aw.Document(base.myDir + "English text.txt", loadOptions);
 
 expect(doc.toString(aw.SaveFormat.Text).includes("This is a sample text in English.")).toEqual(true);
+doc.close();
 ```
 
 ### See Also

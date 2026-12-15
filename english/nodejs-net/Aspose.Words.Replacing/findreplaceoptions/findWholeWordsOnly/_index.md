@@ -39,6 +39,7 @@ doc.range.replace("Jackson", "Louis", options);
 
 expect(doc.getText().trim()).toEqual(
   findWholeWordsOnly ? "Louis will meet you in Jacksonville." : "Louis will meet you in Louisville." );
+doc.close();
 ```
 
 ### See Also

@@ -37,6 +37,7 @@ if (styleTitle.semiHidden)
   styleTitle.semiHidden = true;
 
 doc.save(base.artifactsDir + "Styles.StylePriority.docx");
+doc.close();
 ```
 
 ### See Also

@@ -5,7 +5,7 @@ articleTitle: SectionStart enumeration
 second_title: Aspose.Words for Node.js
 description: "Aspose.Words.SectionStart enumeration. The type of break at the beginning of the section."
 type: docs
-weight: 1240
+weight: 1250
 url: /nodejs-net/aspose.words/sectionstart/
 ---
 
@@ -69,6 +69,7 @@ para.appendChild(run);
 expect(doc.getText().trim()).toEqual("Hello World!");
 
 doc.save(base.artifactsDir + "Section.CreateManually.docx");
+doc.close();
 ```
 
 Shows how to specify how a new section separates itself from the previous.

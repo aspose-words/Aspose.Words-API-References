@@ -44,6 +44,7 @@ saveOptions.saveFormat = aw.SaveFormat.Pcl;
 saveOptions.rasterizeTransformedElements = true
 
 doc.save(base.artifactsDir + "PclSaveOptions.RasterizeElements.pcl", saveOptions);
+doc.close();
 ```
 
 ### See Also

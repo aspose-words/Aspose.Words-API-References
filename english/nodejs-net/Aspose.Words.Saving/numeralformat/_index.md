@@ -51,6 +51,7 @@ let options = new aw.Saving.PdfSaveOptions();
 options.numeralFormat = numeralFormat;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.SetNumeralFormat.pdf", options);
+doc.close();
 ```
 
 ### See Also

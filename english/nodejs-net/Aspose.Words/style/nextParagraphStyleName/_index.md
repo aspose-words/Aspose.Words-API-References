@@ -44,6 +44,7 @@ for (var style of doc.styles)
 
   expect(style.document.referenceEquals(doc)).toBe(true);
 }
+doc.close();
 ```
 
 ### See Also

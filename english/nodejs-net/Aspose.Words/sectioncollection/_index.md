@@ -5,7 +5,7 @@ articleTitle: SectionCollection class
 second_title: Aspose.Words for Node.js
 description: "Aspose.Words.SectionCollection class. A collection of [Section](../section/) objects in the document"
 type: docs
-weight: 1220
+weight: 1230
 url: /nodejs-net/aspose.words/sectioncollection/
 ---
 
@@ -78,6 +78,7 @@ let newSection = doc.sections.at(lastSectionIdx).clone();
 doc.sections.add(newSection);
 
 expect(doc.getText().trim()).toEqual("Section 2\u000cSection 2");
+doc.close();
 ```
 
 ### See Also

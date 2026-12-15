@@ -48,6 +48,7 @@ expect(paragraphs.at(1).isMoveFromRevision).toEqual(true);
 // The "Move to" revision is the paragraph where we dragged the text to.
 // If we reject the revision, this paragraph instead will disappear, and the other will remain.
 expect(paragraphs.at(3).isMoveToRevision).toEqual(true);
+doc.close();
 ```
 
 ### See Also

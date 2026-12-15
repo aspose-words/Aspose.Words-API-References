@@ -55,6 +55,7 @@ test('CalculateDepthOfNestedTables', () => {
     else
       console.log("Table #{0} is a non nested table (is not a child of another table)", i);
   }
+  doc.close();
 });
 
 

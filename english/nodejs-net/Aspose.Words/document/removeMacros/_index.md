@@ -5,7 +5,7 @@ articleTitle: removeMacros method
 second_title: Aspose.Words for Node.js
 description: "Document.removeMacros method. Removes all macros (the VBA project) as well as toolbars and command customizations from the document."
 type: docs
-weight: 690
+weight: 710
 url: /nodejs-net/aspose.words/document/removeMacros/
 ---
 
@@ -37,6 +37,7 @@ expect(doc.vbaProject.name).toEqual("Project");
 doc.removeMacros();
 expect(doc.hasMacros).toEqual(false);
 expect(doc.vbaProject).toEqual(null);
+doc.close();
 ```
 
 ### See Also

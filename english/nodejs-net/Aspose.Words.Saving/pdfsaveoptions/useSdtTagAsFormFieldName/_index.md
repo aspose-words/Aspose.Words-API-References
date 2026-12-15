@@ -48,6 +48,7 @@ saveOptions.preserveFormFields = true;
 saveOptions.useSdtTagAsFormFieldName = true;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.SdtTagAsFormFieldName.pdf", saveOptions);
+doc.close();
 ```
 
 ### See Also

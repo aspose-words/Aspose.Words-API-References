@@ -69,6 +69,7 @@ options.matchCase = matchCase;
 doc.range.replace("Ruby", "Jade", options);
 
 expect(doc.getText().trim()).toEqual(matchCase ? "Jade bought a ruby necklace." : "Jade bought a Jade necklace.");
+doc.close();
 ```
 
 Shows how to toggle standalone word-only find-and-replace operations.
@@ -90,6 +91,7 @@ doc.range.replace("Jackson", "Louis", options);
 
 expect(doc.getText().trim()).toEqual(
   findWholeWordsOnly ? "Louis will meet you in Jacksonville." : "Louis will meet you in Louisville." );
+doc.close();
 ```
 
 ### See Also

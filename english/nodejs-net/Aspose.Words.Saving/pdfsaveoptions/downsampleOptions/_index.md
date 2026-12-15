@@ -45,6 +45,7 @@ options.downsampleOptions.resolutionThreshold = 128;
 
 // Only the first two images from the document will be downsampled at this stage.
 doc.save(base.artifactsDir + "PdfSaveOptions.downsampleOptions.LowerResolution.pdf", options);
+doc.close();
 ```
 
 ### See Also

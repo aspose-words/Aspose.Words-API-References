@@ -5,7 +5,7 @@ articleTitle: StoryType enumeration
 second_title: Aspose.Words for Node.js
 description: "Aspose.Words.StoryType enumeration. Text of a Word document is stored in stories"
 type: docs
-weight: 1290
+weight: 1300
 url: /nodejs-net/aspose.words/storytype/
 ---
 
@@ -57,6 +57,7 @@ expect(doc.firstSection.body.storyType).toEqual(aw.StoryType.MainText);
 doc.firstSection.body.deleteShapes();
 
 expect(doc.getChildNodes(aw.NodeType.Shape, true).count).toEqual(0);
+doc.close();
 ```
 
 ### See Also

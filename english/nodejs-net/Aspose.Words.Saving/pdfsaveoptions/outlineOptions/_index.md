@@ -70,6 +70,7 @@ saveOptions.saveFormat = aw.SaveFormat.Pdf;
 saveOptions.outlineOptions.headingsOutlineLevels = 2;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.headingsOutlineLevels.pdf", saveOptions);
+doc.close();
 ```
 
 Shows how to work with outline levels that do not contain any corresponding headings when saving a PDF document.
@@ -108,6 +109,7 @@ saveOptions.outlineOptions.headingsOutlineLevels = 5;
 saveOptions.outlineOptions.createMissingOutlineLevels = createMissingOutlineLevels;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.createMissingOutlineLevels.pdf", saveOptions);
+doc.close();
 ```
 
 ### See Also

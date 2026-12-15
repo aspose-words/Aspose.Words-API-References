@@ -130,6 +130,7 @@ setOlePackage.fileName = "Presentation.pptx";
 setOlePackage.displayName = "Presentation.pptx";
 
 doc.save(base.artifactsDir + "DocumentBuilder.insertOleObjectAsIcon.docx");
+doc.close();
 ```
 
 ## See Also

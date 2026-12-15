@@ -39,6 +39,7 @@ fill.patterned(aw.Drawing.PatternType.DiagonalBrick);
 fill.patterned(aw.Drawing.PatternType.DiagonalBrick, "#00FFFF", "#FFE4C4");
 
 doc.save(base.artifactsDir + "Shape.FillPattern.docx");
+doc.close();
 ```
 
 ### See Also

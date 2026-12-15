@@ -45,6 +45,7 @@ expect(oleControlCollection.at(1).value).toEqual("0");
 
 expect(oleControlCollection.at(2).caption).toEqual("Delphi");
 expect(oleControlCollection.at(2).value).toEqual("0");
+doc.close();
 ```
 
 ### See Also

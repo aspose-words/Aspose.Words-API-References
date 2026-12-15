@@ -5,7 +5,7 @@ articleTitle: SaveFormat enumeration
 second_title: Aspose.Words for Node.js
 description: "Aspose.Words.SaveFormat enumeration. Indicates the format in which the document is saved."
 type: docs
-weight: 1200
+weight: 1210
 url: /nodejs-net/aspose.words/saveformat/
 ---
 
@@ -69,6 +69,7 @@ Shows how to convert from DOCX to HTML format.
 const doc = new aw.Document(base.myDir + "Document.docx");
 
 doc.save(base.artifactsDir + "Document.ConvertToHtml.html", aw.SaveFormat.Html);
+doc.close();
 ```
 
 ### See Also

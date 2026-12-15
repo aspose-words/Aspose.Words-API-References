@@ -55,6 +55,7 @@ builder.endBookmark("MyBookmark");
 expect(doc.range.bookmarks.count).toEqual(1);
 expect(doc.range.bookmarks.at(0).name).toEqual("MyBookmark");
 expect(doc.range.bookmarks.at(0).text.trim()).toEqual("Hello world!");
+doc.close();
 ```
 
 Shows how to insert a hyperlink which references a local bookmark.

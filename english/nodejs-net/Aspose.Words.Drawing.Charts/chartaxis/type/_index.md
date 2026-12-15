@@ -89,6 +89,7 @@ test('ChartSeriesCollection', () => {
     [ 2.0, 4.0, 8.0 ]);
 
   doc.save(base.artifactsDir + "Charts.ChartSeriesCollection.docx");
+  doc.close();
 });
 ```
 

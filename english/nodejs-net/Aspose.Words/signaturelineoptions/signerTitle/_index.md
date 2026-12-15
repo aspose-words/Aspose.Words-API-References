@@ -25,7 +25,7 @@ get signerTitle(): string
 Shows how to add a signature line to a document, and then sign it using a digital certificate.
 
 ```js
-test('Sign', () => {
+testWindows('Sign', () => {
   let signeeName = "Ron Williams";
   let srcDocumentPath = base.myDir + "Document.docx";
   let dstDocumentPath = base.artifactsDir + "SignDocumentCustom.sign.docx";
@@ -69,6 +69,7 @@ function signDocument(srcDocumentPath, dstDocumentPath, signeeInfo, certificateP
 
   // Overwrite the unsigned document we saved above with a version signed using the certificate.
   aw.DigitalSignatures.DigitalSignatureUtil.sign(dstDocumentPath, dstDocumentPath, certificateHolder, signOptions);
+  document.close();
 }
 
 function createSignees() {

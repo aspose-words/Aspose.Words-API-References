@@ -27,6 +27,7 @@ let doc = new aw.Document(base.myDir + "Field sample - Field with data.docx");
 
 let field = doc.range.fields.at(2);
 console.log(new Buffer.from(field.start.fieldData).toString('utf-8'));
+doc.close();
 ```
 
 ### See Also

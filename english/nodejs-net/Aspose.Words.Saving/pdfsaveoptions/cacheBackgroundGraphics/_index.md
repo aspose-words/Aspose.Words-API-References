@@ -48,6 +48,7 @@ let asposeToPdfSize = fs.statSync(base.artifactsDir + "PdfSaveOptions.cacheBackg
 let wordToPdfSize = fs.statSync(base.myDir + "Background images (word to pdf).pdf").size;
 
 expect(asposeToPdfSize <= wordToPdfSize).toBe(true);
+doc.close();
 ```
 
 ### See Also

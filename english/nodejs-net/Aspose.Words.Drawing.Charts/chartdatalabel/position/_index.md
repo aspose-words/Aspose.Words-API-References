@@ -86,6 +86,7 @@ dataLabels.at(0).position = aw.Drawing.Charts.ChartDataLabelPosition.OutsideEnd;
 dataLabels.at(0).font.color = "#8B0000";
 
 doc.save(base.artifactsDir + "Charts.labelPosition.docx");
+doc.close();
 ```
 
 ### See Also

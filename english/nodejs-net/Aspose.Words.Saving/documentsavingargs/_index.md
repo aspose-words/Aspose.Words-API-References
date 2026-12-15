@@ -39,6 +39,7 @@ test.skip.each([[aw.SaveFormat.Html, "html"],
 
   expect(() =>
     doc.save(base.artifactsDir + `HtmlSaveOptions.progressCallback.${ext}`, saveOptions)).toThrow("OperationCanceledException");
+  doc.close();
 });
 
 

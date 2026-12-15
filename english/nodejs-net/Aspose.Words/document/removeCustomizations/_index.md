@@ -5,7 +5,7 @@ articleTitle: removeCustomizations method
 second_title: Aspose.Words for Node.js
 description: "Document.removeCustomizations method. Removes toolbar and keyboard command customizations from the document."
 type: docs
-weight: 670
+weight: 680
 url: /nodejs-net/aspose.words/document/removeCustomizations/
 ---
 

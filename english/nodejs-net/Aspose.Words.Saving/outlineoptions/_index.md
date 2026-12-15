@@ -60,6 +60,7 @@ saveOptions.outlineOptions.defaultBookmarksOutlineLevel = 1;
 saveOptions.headerFooterBookmarksExportMode = headerFooterBookmarksExportMode;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.headerFooterBookmarksExportMode.pdf", saveOptions);
+doc.close();
 ```
 
 ### See Also

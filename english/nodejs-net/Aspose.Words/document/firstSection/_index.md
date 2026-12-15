@@ -100,6 +100,7 @@ for (let node of section)
     }
   }
 }
+doc.close();
 ```
 
 Shows how to replace text in a document's footer.

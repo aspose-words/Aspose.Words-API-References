@@ -44,6 +44,7 @@ test.skip('ReplaceWithCallback - TODO: WORDSNODEJS-107 - Add support of IReplaci
 
     expect(logger.GetLog().trim()).toEqual("\"New York City\" converted to \"Washington\" 20 characters into a Run node.\r\n" +
                             "\"NYC\" converted to \"Washington\" 42 characters into a Run node.");
+    doc.close();
   });
 
 /*
@@ -99,6 +100,7 @@ test.skip('ConvertNumbersToHexadecimal - TODO: WORDSNODEJS-106 - Add support of 
     expect(doc.getText().trim()).toEqual("Numbers that the find-and-replace operation will convert to hexadecimal and highlight:\r" +
                             "0x7B, 0x1C8, 0x315 and 0x43E3.");
     expect(doc.getChildNodes(aw.NodeType.Run, true).filter(r => r.asRun().font.highlightColor == "#D3D3D3")).toEqual(4);
+    doc.close();
   });
 
 /*

@@ -46,6 +46,7 @@ expect(doc.getText()).toEqual(`Hello world!${aw.ControlChar.cr}` +
 // we can omit some of the control characters with the Trim method.
 expect(doc.getText().trim()).toEqual(`Hello world!${aw.ControlChar.cr}` +
                         "Hello again!");
+doc.close();
 ```
 
 ### See Also

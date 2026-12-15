@@ -127,6 +127,7 @@ for (let i = 0; i < series.yvalues.count; i++)
 }
 
 doc.save(base.artifactsDir + "Charts.DoughnutChartLabelPosition.docx");
+doc.close();
 ```
 
 ### See Also

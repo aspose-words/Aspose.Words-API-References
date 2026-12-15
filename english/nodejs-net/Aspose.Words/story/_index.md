@@ -5,7 +5,7 @@ articleTitle: Story class
 second_title: Aspose.Words for Node.js
 description: "Aspose.Words.Story class. Base class for elements that contain block-level nodes [Paragraph](../paragraph/) and [Table](../table/)"
 type: docs
-weight: 1280
+weight: 1290
 url: /nodejs-net/aspose.words/story/
 ---
 
@@ -145,6 +145,7 @@ expect(doc.firstSection.body.storyType).toEqual(aw.StoryType.MainText);
 doc.firstSection.body.deleteShapes();
 
 expect(doc.getChildNodes(aw.NodeType.Shape, true).count).toEqual(0);
+doc.close();
 ```
 
 ### See Also

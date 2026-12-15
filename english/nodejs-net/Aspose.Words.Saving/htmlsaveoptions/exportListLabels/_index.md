@@ -102,6 +102,7 @@ switch (exportListLabels)
       "</ol>")).toBe(true);
     break;
 }
+doc.close();
 ```
 
 ### See Also

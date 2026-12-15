@@ -46,6 +46,7 @@ saveOptions.textCompression = aw.Saving.PdfTextCompression.None;
 saveOptions.additionalTextPositioning = applyAdditionalTextPositioning;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.additionalTextPositioning.pdf", saveOptions);
+doc.close();
 ```
 
 ### See Also

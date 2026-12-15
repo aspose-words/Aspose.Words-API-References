@@ -33,6 +33,7 @@ let seriesGroups = chart.seriesGroups;
 for (let i = 0; i < seriesGroups.count; i++)
   if (seriesGroups.at(i).axisGroup == aw.Drawing.Charts.AxisGroup.Secondary)
     seriesGroups.removeAt(i);
+doc.close();
 ```
 
 ### See Also

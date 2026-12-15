@@ -40,6 +40,7 @@ expect(tabStops.getIndexByPosition(aw.ConvertUtil.millimeterToPoint(30))).toEqua
 // A "-1" returned by "GetIndexByPosition" confirms that
 // there is no tab stop in this collection with a position of 60mm.
 expect(tabStops.getIndexByPosition(aw.ConvertUtil.millimeterToPoint(60))).toEqual(-1);
+doc.close();
 ```
 
 ### See Also

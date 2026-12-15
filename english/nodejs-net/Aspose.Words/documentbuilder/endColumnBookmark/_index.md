@@ -84,6 +84,7 @@ builder.endRow();
 builder.endTable();
 
 doc.save(base.artifactsDir + "Bookmarks.CreateColumnBookmark.docx");
+doc.close();
 ```
 
 ### See Also

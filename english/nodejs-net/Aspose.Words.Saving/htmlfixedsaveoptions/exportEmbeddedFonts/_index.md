@@ -54,6 +54,7 @@ else
   expect(outDocContents.includes("@font-face { font-family:'Arial'; font-style:normal; font-weight:normal; src:local('☺'), url('font001.woff') format('woff'); }")).toBeTruthy();
   expect(fs.readdirSync(outPath).filter(f => f.endsWith(".woff")).length).toEqual(2);
 }
+doc.close();
 ```
 
 ### See Also

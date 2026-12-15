@@ -39,6 +39,7 @@ loadOptions.ignoreOleData = true;
 let doc = new aw.Document(base.myDir + "OLE objects.docx", loadOptions);
 
 doc.save(base.artifactsDir + "LoadOptions.ignoreOleData.docx");
+doc.close();
 ```
 
 ### See Also

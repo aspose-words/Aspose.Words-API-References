@@ -70,6 +70,7 @@ for (let node of tags)
   expect(sdt.style.styleIdentifier).toEqual(aw.StyleIdentifier.Quote);
   expect(sdt.styleName).toEqual("Quote");
 }
+doc.close();
 ```
 
 Shows how to fill a table with data from in an XML part.
@@ -162,6 +163,7 @@ builder.moveTo(table.nextSibling);
 builder.write("Nulla blandit nisi.");
 
 doc.save(base.artifactsDir + "StructuredDocumentTag.SdtAtRowLevel.docx");
+doc.close();
 ```
 
 Shows how to create a structured document tag of the Citation type.
@@ -183,6 +185,7 @@ while (sdt.nextSibling != null)
   sdt.appendChild(sdt.nextSibling);
 
 doc.save(base.artifactsDir + "StructuredDocumentTag.citation.docx");
+doc.close();
 ```
 
 ### See Also

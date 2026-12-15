@@ -21,6 +21,31 @@ get pageSet(): Aspose.Words.Saving.PageSet
 
 ### Examples
 
+Shows how to extract pages based on exact page indices.
+
+```js
+let doc = new aw.Document();
+let builder = new aw.DocumentBuilder(doc);
+
+// Add five pages to the document.
+for (let i = 1; i < 6; i++)
+{
+  builder.write("Page " + i);
+  builder.insertBreak(aw.BreakType.PageBreak);
+}
+
+// Create an "XpsSaveOptions" object, which we can pass to the document's "Save" method
+// to modify how that method converts the document to .XPS.
+let xpsOptions = new aw.Saving.XpsSaveOptions();
+
+// Use the "PageSet" property to select a set of the document's pages to save to output XPS.
+// In this case, we will choose, via a zero-based index, only three pages: page 1, page 2, and page 4.
+xpsOptions.pageSet = new aw.Saving.PageSet([0, 1, 3]);
+
+doc.save(base.artifactsDir + "XpsSaveOptions.ExportExactPages.xps", xpsOptions);
+doc.close();
+```
+
 Shows how to convert only some of the pages in a document to PDF.
 
 ```js
@@ -44,6 +69,7 @@ options.pageSet = new aw.Saving.PageSet(1);
 // This document will contain one page starting from page two, which will only contain the second page.
 doc.save(stream, options);
 await new Promise(resolve => stream.on("finish", resolve));
+doc.close();
 ```
 
 Shows how to export Odd pages from the document.
@@ -79,30 +105,7 @@ doc.save(base.artifactsDir + "PdfSaveOptions.ExportPageSet.odd.pdf", options);
 options.pageSet = aw.Saving.PageSet.all;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.ExportPageSet.all.pdf", options);
-```
-
-Shows how to extract pages based on exact page indices.
-
-```js
-let doc = new aw.Document();
-let builder = new aw.DocumentBuilder(doc);
-
-// Add five pages to the document.
-for (let i = 1; i < 6; i++)
-{
-  builder.write("Page " + i);
-  builder.insertBreak(aw.BreakType.PageBreak);
-}
-
-// Create an "XpsSaveOptions" object, which we can pass to the document's "Save" method
-// to modify how that method converts the document to .XPS.
-let xpsOptions = new aw.Saving.XpsSaveOptions();
-
-// Use the "PageSet" property to select a set of the document's pages to save to output XPS.
-// In this case, we will choose, via a zero-based index, only three pages: page 1, page 2, and page 4.
-xpsOptions.pageSet = new aw.Saving.PageSet([0, 1, 3]);
-
-doc.save(base.artifactsDir + "XpsSaveOptions.ExportExactPages.xps", xpsOptions);
+doc.close();
 ```
 
 ### See Also

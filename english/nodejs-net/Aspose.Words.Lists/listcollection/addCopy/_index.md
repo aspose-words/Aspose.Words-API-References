@@ -95,6 +95,10 @@ test('PrintOutAllLists', () => {
   }
 
   dstDoc.save(base.artifactsDir + "Lists.PrintOutAllLists.docx");
+  const loadedDocument2 = new aw.Document(base.artifactsDir + "Lists.PrintOutAllLists.docx");
+  loadedDocument2.close();
+  dstDoc.close();
+  srcDoc.close();
 });
 
 function addListSample(builder, list) {

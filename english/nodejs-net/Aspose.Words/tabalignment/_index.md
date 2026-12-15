@@ -5,7 +5,7 @@ articleTitle: TabAlignment enumeration
 second_title: Aspose.Words for Node.js
 description: "Aspose.Words.TabAlignment enumeration. Specifies the alignment/type of a tab stop."
 type: docs
-weight: 1350
+weight: 1360
 url: /nodejs-net/aspose.words/tabalignment/
 ---
 

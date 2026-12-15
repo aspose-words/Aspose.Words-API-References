@@ -59,6 +59,7 @@ let pdfOptions = new aw.Saving.PdfSaveOptions();
 pdfOptions.preserveFormFields = preserveFormFields;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.preserveFormFields.pdf", pdfOptions);
+doc.close();
 ```
 
 ### See Also

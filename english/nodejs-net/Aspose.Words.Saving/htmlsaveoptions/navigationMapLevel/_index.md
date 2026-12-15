@@ -45,6 +45,7 @@ let options = new aw.Saving.HtmlSaveOptions(aw.SaveFormat.Azw3);
 options.navigationMapLevel = 2;
 
 doc.save(base.artifactsDir + "HtmlSaveOptions.CreateAZW3Toc.azw3", options);
+doc.close();
 ```
 
 Shows how to generate table of contents for Mobi documents.
@@ -56,6 +57,7 @@ let options = new aw.Saving.HtmlSaveOptions(aw.SaveFormat.Mobi);
 options.navigationMapLevel = 5;
 
 doc.save(base.artifactsDir + "HtmlSaveOptions.CreateMobiToc.mobi", options);
+doc.close();
 ```
 
 Shows how to filter headings that appear in the navigation panel of a saved Epub document.

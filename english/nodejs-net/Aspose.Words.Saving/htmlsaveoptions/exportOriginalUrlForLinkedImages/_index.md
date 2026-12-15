@@ -56,6 +56,7 @@ options.resourceFolderAlias = "http://example.com/resources";
 options.exportOriginalUrlForLinkedImages = true;
 
 doc.save(base.artifactsDir + "HtmlSaveOptions.FolderAlias.html", options);
+doc.close();
 ```
 
 ### See Also

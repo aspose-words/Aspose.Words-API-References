@@ -94,6 +94,7 @@ series1.insert(2, aw.Drawing.Charts.ChartXValue.fromDouble(3), aw.Drawing.Charts
 series1.insert(3, aw.Drawing.Charts.ChartXValue.fromDouble(3), aw.Drawing.Charts.ChartYValue.fromDouble(10), 10);
 
 doc.save(base.artifactsDir + "Charts.PopulateChartWithData.docx");
+doc.close();
 ```
 
 ## See Also

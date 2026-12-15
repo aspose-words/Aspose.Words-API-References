@@ -5,7 +5,7 @@ articleTitle: updateActualReferenceMarks method
 second_title: Aspose.Words for Node.js
 description: "Document.updateActualReferenceMarks method. Updates the [Footnote.actualReferenceMark](../../../aspose.words.notes/footnote/actualReferenceMark/) property of all footnotes and endnotes in the document."
 type: docs
-weight: 750
+weight: 770
 url: /nodejs-net/aspose.words/document/updateActualReferenceMarks/
 ---
 
@@ -37,6 +37,7 @@ doc.updateFields();
 doc.updateActualReferenceMarks();
 
 expect(footnote.actualReferenceMark).toEqual("1");
+doc.close();
 ```
 
 ### See Also

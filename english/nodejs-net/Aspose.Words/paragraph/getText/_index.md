@@ -87,6 +87,7 @@ paragraph.getChildNodes(aw.NodeType.Run, true).remove(paragraphText);
 
 expect(paragraph.getText().trim()).toEqual("Run 1. Updated run 2. Run 3.");
 expect(paragraph.getChildNodes(aw.NodeType.Any, true).count).toEqual(3);
+doc.close();
 ```
 
 ### See Also

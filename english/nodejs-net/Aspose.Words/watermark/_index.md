@@ -5,7 +5,7 @@ articleTitle: Watermark class
 second_title: Aspose.Words for Node.js
 description: "Aspose.Words.Watermark class. Represents class to work with document watermark"
 type: docs
-weight: 1560
+weight: 1570
 url: /nodejs-net/aspose.words/watermark/
 ---
 

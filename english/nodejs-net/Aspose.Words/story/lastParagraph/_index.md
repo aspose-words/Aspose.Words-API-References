@@ -49,6 +49,8 @@ builder.writeln("Run 3. ");
 
 expect(doc.getText().trim()).toEqual("Run 2. \rRun 1. \rRun 3.");
 expect(builder.currentParagraph).toEqual(doc.firstSection.body.lastParagraph);
+
+doc.close();
 ```
 
 ### See Also

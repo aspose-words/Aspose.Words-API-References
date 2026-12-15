@@ -52,6 +52,7 @@ doc.range.replace("Hello", "Greetings", options);
 
 expect(doc.getText().trim()).toEqual(
   ignoreTextInsideDeleteRevisions ? "Greetings world!\rHello again!" : "Greetings world!\rGreetings again!");
+doc.close();
 ```
 
 ### See Also

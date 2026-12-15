@@ -42,12 +42,15 @@ doc.save(base.artifactsDir + "DocSaveOptions.SaveAsDoc.doc", options);
 
 // To be able to load the document,
 // we will need to apply the password we specified in the DocSaveOptions object in a LoadOptions object.
+doc.close();
 expect(() => doc = new aw.Document(base.artifactsDir + "DocSaveOptions.SaveAsDoc.doc")).toThrow("The document password is incorrect.");
 
 let loadOptions = new aw.Loading.LoadOptions("MyPassword");
+doc.close();
 doc = new aw.Document(base.artifactsDir + "DocSaveOptions.SaveAsDoc.doc", loadOptions);
 
 expect(doc.getText().trim()).toEqual("Hello world!");
+doc.close();
 ```
 
 ### See Also

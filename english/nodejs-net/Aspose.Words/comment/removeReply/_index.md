@@ -54,6 +54,7 @@ expect(comment.replies.count).toEqual(1);
 comment.removeAllReplies();
 
 expect(comment.replies.count).toEqual(0);
+doc.close();
 ```
 
 ### See Also

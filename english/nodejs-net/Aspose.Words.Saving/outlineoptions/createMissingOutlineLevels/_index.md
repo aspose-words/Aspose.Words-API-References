@@ -61,6 +61,7 @@ saveOptions.outlineOptions.headingsOutlineLevels = 5;
 saveOptions.outlineOptions.createMissingOutlineLevels = createMissingOutlineLevels;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.createMissingOutlineLevels.pdf", saveOptions);
+doc.close();
 ```
 
 ### See Also

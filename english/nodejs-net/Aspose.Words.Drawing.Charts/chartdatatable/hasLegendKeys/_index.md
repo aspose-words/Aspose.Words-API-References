@@ -52,6 +52,7 @@ dataTable.format.stroke.dashStyle = aw.Drawing.DashStyle.ShortDot;
 dataTable.format.stroke.color = "#00008B";
 
 doc.save(base.artifactsDir + "Charts.dataTable.docx");
+doc.close();
 ```
 
 ### See Also

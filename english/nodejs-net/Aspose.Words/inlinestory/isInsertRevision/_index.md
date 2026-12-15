@@ -61,6 +61,7 @@ expect(footnotes.at(1).asFootnote().isMoveToRevision).toEqual(true);
 // it will stay in the document as a revision until we either accept the revision,
 // which will delete the text for good, or reject the revision, which will keep the text we deleted where it was.
 expect(footnotes.at(3).asFootnote().isDeleteRevision).toEqual(true);
+doc.close();
 ```
 
 ### See Also

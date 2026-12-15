@@ -57,6 +57,7 @@ test.skip.each([true,
     Assert.AreEqual(useLegacyOrder ?
       new aw.Lists.List<string> { "[tag 1]", "[tag 3]", "[tag 2]" } :
       new aw.Lists.List<string> { "[tag 1]", "[tag 2]", "[tag 3]" }, callback.Matches); */
+    doc.close();
   });
 
 /*

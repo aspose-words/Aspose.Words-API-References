@@ -36,6 +36,7 @@ for (let shape of doc.getChildNodes(aw.NodeType.Shape, true))
     expect(oleRawData.length).toEqual(24576);
   }
 }
+doc.close();
 ```
 
 ### See Also

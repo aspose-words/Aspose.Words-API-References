@@ -87,6 +87,9 @@ testWindows('Content', () => {
   expect(properties.linksUpToDate).toEqual(false);
 
   doc.save(base.artifactsDir + "DocumentProperties.content.docx");
+  const loadedDocument2 = new aw.Document(base.artifactsDir + "DocumentProperties.content.docx");
+  loadedDocument2.close();
+  doc.close();
 });
 ```
 

@@ -32,6 +32,7 @@ test.skip('ImageSavingCallback - TODO: imageSavingCallback not supported', () =>
     options.imageSavingCallback = new ImageShapePrinter();
 
     doc.save(base.artifactsDir + "HtmlSaveOptions.imageSavingCallback.html", options);
+    doc.close();
   });
 
 /*

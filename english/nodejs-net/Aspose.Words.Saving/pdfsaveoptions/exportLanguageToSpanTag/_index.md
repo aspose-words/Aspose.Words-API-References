@@ -47,6 +47,7 @@ saveOptions.exportDocumentStructure = true;
 saveOptions.exportLanguageToSpanTag = true;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.exportLanguageToSpanTag.pdf", saveOptions);
+doc.close();
 ```
 
 ### See Also

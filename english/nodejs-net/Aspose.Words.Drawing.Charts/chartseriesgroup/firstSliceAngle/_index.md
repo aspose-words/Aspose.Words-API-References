@@ -50,6 +50,7 @@ seriesGroup.doughnutHoleSize = 10;
 seriesGroup.firstSliceAngle = 270;
 
 doc.save(base.artifactsDir + "Charts.doughnutChart.docx");
+doc.close();
 ```
 
 ### See Also

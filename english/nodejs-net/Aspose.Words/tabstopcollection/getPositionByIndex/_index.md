@@ -40,6 +40,7 @@ tabStops.add(aw.ConvertUtil.millimeterToPoint(60), aw.TabAlignment.Left, aw.TabL
 
 // Verify the position of the second tab stop in the collection.
 expect(tabStops.getPositionByIndex(1)).toBeCloseTo(aw.ConvertUtil.millimeterToPoint(60), 1);
+doc.close();
 ```
 
 ### See Also

@@ -30,6 +30,7 @@ test.skip('LoadOptionsCallback - TODO: WORDSNODEJS-121 - Add support of loadOpti
     // When we load the document, our callback will handle linked resources such as CSS stylesheets and images.
     let doc = new aw.Document(base.myDir + "Images.html", loadOptions);
     doc.save(base.artifactsDir + "LoadOptions.LoadOptionsCallback.pdf");
+    doc.close();
   });
 
 

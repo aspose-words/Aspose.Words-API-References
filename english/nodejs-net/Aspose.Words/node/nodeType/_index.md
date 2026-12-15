@@ -31,6 +31,7 @@ test('RecurseChildren', () => {
 
   // Invoke the recursive function that will go through and print all the child nodes of a composite node.
   traverseAllNodes(doc, 0);
+  doc.close();
 });
 
 
@@ -83,6 +84,7 @@ while (curNode != null)
 }
 
 expect(doc.getChildNodes(aw.NodeType.Table, true).count).toEqual(0);
+doc.close();
 ```
 
 Shows how to use a node's NextSibling property to enumerate through its immediate children.
@@ -97,6 +99,7 @@ for (let node = doc.firstSection.body.firstChild; node != null; node = node.next
   let contents = node.getText().trim();
   console.log(contents == '' ? "This node contains no text" : `Contents: \"${node.getText().trim()}\"`);
 }
+doc.close();
 ```
 
 ### See Also

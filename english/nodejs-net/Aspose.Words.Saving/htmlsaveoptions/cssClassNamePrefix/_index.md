@@ -58,6 +58,7 @@ outDocContents = fs.readFileSync(base.artifactsDir + "HtmlSaveOptions.cssClassNa
 
 expect(outDocContents.includes(".myprefix-Footer { margin-bottom:0pt; line-height:normal; font-family:Arial; font-size:11pt; -aw-style-name:footer }")).toEqual(true);
 expect(outDocContents.includes(".myprefix-Header { margin-bottom:0pt; line-height:normal; font-family:Arial; font-size:11pt; -aw-style-name:header }")).toEqual(true);
+doc.close();
 ```
 
 ### See Also

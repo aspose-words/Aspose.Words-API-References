@@ -67,6 +67,7 @@ test.skip.each([aw.Replacing.FindReplaceDirection.Backward,
         expect(callback.Matches).toEqual(["Match 4", "Match 3", "Match 2", "Match 1"]);
         break;
     }
+    doc.close();
   });
 
 /*

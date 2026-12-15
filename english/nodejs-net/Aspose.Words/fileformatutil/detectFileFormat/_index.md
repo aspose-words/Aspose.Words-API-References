@@ -92,6 +92,7 @@ let info = aw.FileFormatUtil.detectFileFormat(base.artifactsDir + "File.DetectDo
 
 expect(aw.FileFormatUtil.loadFormatToExtension(info.loadFormat)).toEqual(".odt");
 expect(info.isEncrypted).toEqual(true);
+doc.close();
 ```
 
 Shows how to add a digital signature to a document.
@@ -153,6 +154,7 @@ saveFormat = aw.FileFormatUtil.loadFormatToSaveFormat(loadFormat);
 let doc = new aw.Document(docStream);
 expect(aw.FileFormatUtil.saveFormatToExtension(saveFormat)).toEqual(".doc");
 doc.save(base.artifactsDir + "File.SaveToDetectedFileFormat" + aw.FileFormatUtil.saveFormatToExtension(saveFormat));
+doc.close();
 ```
 
 ## See Also

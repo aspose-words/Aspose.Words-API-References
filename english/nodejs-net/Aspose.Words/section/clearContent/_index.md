@@ -46,6 +46,7 @@ doc.firstSection.clearContent();
 
 expect(doc.getText().trim()).toEqual('');
 expect(doc.firstSection.body.paragraphs.count).toEqual(1);
+doc.close();
 ```
 
 ### See Also

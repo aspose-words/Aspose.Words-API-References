@@ -42,6 +42,7 @@ test.skip('NodeChangingCallback - TODO: WORDSNODEJS-120 - Add support of doc.nod
     builder.insertImage(base.imageDir + "Logo.jpg");            
 
     builder.currentParagraph.parentNode.removeAllChildren();
+    doc.close();
   });
 
 

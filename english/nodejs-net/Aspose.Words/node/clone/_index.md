@@ -59,6 +59,7 @@ let cloneWithoutChildren = para.clone(false).asParagraph();
 
 expect(cloneWithoutChildren.hasChildNodes).toEqual(false);
 expect(cloneWithoutChildren.getText().trim()).toEqual('');
+doc.close();
 ```
 
 ### See Also

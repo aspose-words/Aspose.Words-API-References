@@ -63,6 +63,7 @@ for (let node of section)
     }
   }
 }
+doc.close();
 ```
 
 ### See Also

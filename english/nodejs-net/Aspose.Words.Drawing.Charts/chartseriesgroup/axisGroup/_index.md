@@ -55,6 +55,7 @@ let series3 =
 series3.format.stroke.weight = 3.5;
 
 doc.save(base.artifactsDir + "Charts.SecondaryAxis.docx");
+doc.close();
 ```
 
 ### See Also

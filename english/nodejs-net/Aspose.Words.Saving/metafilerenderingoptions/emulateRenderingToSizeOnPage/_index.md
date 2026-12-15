@@ -56,6 +56,7 @@ saveOptions.metafileRenderingOptions.emulateRenderingToSizeOnPage = renderToSize
 saveOptions.metafileRenderingOptions.emulateRenderingToSizeOnPageResolution = 50;
 
 doc.save(base.artifactsDir + "PdfSaveOptions.emulateRenderingToSizeOnPage.pdf", saveOptions);
+doc.close();
 ```
 
 ### See Also

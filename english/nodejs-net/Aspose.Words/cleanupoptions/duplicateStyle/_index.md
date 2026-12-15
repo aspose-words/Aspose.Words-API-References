@@ -64,6 +64,7 @@ doc.cleanup(cleanupOptions);
 expect(doc.styles.count).toEqual(5);
 expect(paragraphs.at(0).paragraphFormat.style).toEqual(myStyle);
 expect(paragraphs.at(1).paragraphFormat.style).toEqual(myStyle);
+doc.close();
 ```
 
 ### See Also

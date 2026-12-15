@@ -46,6 +46,7 @@ switch (pageHorizontalAlignment)
     expect(outDocContents.includes(".awpage { position:relative; border:solid 1pt black; margin:10pt 10pt 10pt auto; overflow:hidden; }")).toBeTruthy();
     break;
 }
+doc.close();
 ```
 
 ### See Also

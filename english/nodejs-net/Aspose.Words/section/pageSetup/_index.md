@@ -63,6 +63,7 @@ para.appendChild(run);
 expect(doc.getText().trim()).toEqual("Hello World!");
 
 doc.save(base.artifactsDir + "Section.CreateManually.docx");
+doc.close();
 ```
 
 Shows how to create a wide blue band border at the top of the first page.

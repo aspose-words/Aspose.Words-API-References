@@ -36,9 +36,11 @@ so.keepLegacyControlChars = keepLegacyControlChars;
 
 doc.save(base.artifactsDir + "OoxmlSaveOptions.keepLegacyControlChars.docx", so);
 
+doc.close();
 doc = new aw.Document(base.artifactsDir + "OoxmlSaveOptions.keepLegacyControlChars.docx");
 
 expect(doc.firstSection.body.getText()).toEqual(keepLegacyControlChars ? "\u0013date \\@ \"d/MM/yyyy\"\u0014\u0015\f" : "\u001e\f");
+doc.close();
 ```
 
 ### See Also

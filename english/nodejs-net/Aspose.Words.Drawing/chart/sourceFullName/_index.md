@@ -29,6 +29,7 @@ let shape = doc.getShape(0, true);
 
 let sourceFullName = shape.chart.sourceFullName;
 expect(sourceFullName.includes("Examples\\Data\\Spreadsheet.xlsx")).toEqual(true);
+doc.close();
 ```
 
 ### See Also

@@ -44,6 +44,7 @@ console.log(updatedChecksum);
 
 // We changed the XmlPart of the tag, and the checksum was updated at runtime.
 expect(updatedChecksum).not.toEqual(checksum);
+doc.close();
 ```
 
 ### See Also

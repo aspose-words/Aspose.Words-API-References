@@ -39,6 +39,7 @@ let doc = new aw.Document(base.myDir + "Document with WebP image.docx");
 
 let shape = doc.getShape(0, true);
 expect(shape.imageData.imageType).toEqual(aw.Drawing.ImageType.WebP);
+doc.close();
 ```
 
 ### See Also

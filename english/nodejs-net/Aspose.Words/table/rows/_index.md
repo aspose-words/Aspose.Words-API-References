@@ -51,6 +51,7 @@ for (let i = 0; i < tables.count; i++)
 
   console.log(`End of Table ${i}\n`);
 }
+doc.close();
 ```
 
 Shows how to combine the rows from two tables into one.

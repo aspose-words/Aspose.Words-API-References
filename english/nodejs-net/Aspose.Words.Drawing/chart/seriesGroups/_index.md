@@ -34,6 +34,7 @@ seriesGroup.gapWidth = 450;
 seriesGroup.overlap = -75;
 
 doc.save(base.artifactsDir + "Charts.ConfigureGapOverlap.docx");
+doc.close();
 ```
 
 ### See Also

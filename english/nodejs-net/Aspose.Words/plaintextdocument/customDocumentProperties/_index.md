@@ -36,6 +36,7 @@ let plaintext = new aw.PlainTextDocument(base.artifactsDir + "PlainTextDocument.
 
 expect(plaintext.text.trim()).toEqual("Hello world!");
 expect(plaintext.customDocumentProperties.at("Location of writing").toString()).toEqual("123 Main St, London, UK");
+doc.close();
 ```
 
 ### See Also

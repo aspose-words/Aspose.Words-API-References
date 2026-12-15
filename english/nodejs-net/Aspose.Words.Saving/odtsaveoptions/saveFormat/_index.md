@@ -46,10 +46,12 @@ expect(docInfo.isEncrypted).toEqual(true);
 
 // If we wish to open or edit this document again using Aspose.words,
 // we will have to provide a LoadOptions object with the correct password to the loading constructor.
+doc.close();
 doc = new aw.Document(base.artifactsDir + "OdtSaveOptions.encrypt" + extensionString,
   new aw.Loading.LoadOptions("@sposeEncrypted_1145"));
 
 expect(doc.getText().trim()).toEqual("Hello world!");
+doc.close();
 ```
 
 ### See Also
