@@ -186,6 +186,7 @@ The main classes in this module are:
 | [PaperSize](./papersize/) | Specifies paper size. |
 | [ParagraphAlignment](./paragraphalignment/) | Specifies text alignment in a paragraph. |
 | [ProtectionType](./protectiontype/) | Protection type for a document. |
+| [RemoveDocumentInformationType](./removedocumentinformationtype/) | Specifies the kinds of information that can be removed from a document by [Document.remove_document_information()](./document/remove_document_information/#removedocumentinformationtype). |
 | [RevisionType](./revisiontype/) | Specifies the type of change being tracked in [Revision](./revision/). |
 | [RevisionsView](./revisionsview/) | Allows to specify whether to work with the original or revised version of a document. |
 | [SaveFormat](./saveformat/) | Indicates the format in which the document is saved. |

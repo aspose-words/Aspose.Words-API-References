@@ -34,10 +34,12 @@ To learn more, visit the [Specify Save Options](https://docs.aspose.com/words/py
 | [dml_3d_effects_rendering_mode](../saveoptions/dml_3d_effects_rendering_mode/) | Gets or sets a value determining how 3D effects are rendered.<br>(Inherited from [SaveOptions](../saveoptions/)) |
 | [dml_effects_rendering_mode](../saveoptions/dml_effects_rendering_mode/) | Gets or sets a value determining how DrawingML effects are rendered.<br>(Inherited from [SaveOptions](../saveoptions/)) |
 | [dml_rendering_mode](../saveoptions/dml_rendering_mode/) | Gets or sets a value determining how DrawingML shapes are rendered.<br>(Inherited from [SaveOptions](../saveoptions/)) |
-| [export_embedded_images](./export_embedded_images/) | Specifies whether images should be embedded into the SVG document as base64. Be aware that activating this option can lead to a significant increase in the size of the output SVG file. |
+| [export_embedded_fonts](./export_embedded_fonts/) | Specifies whether fonts should be embedded into the SVG document in Base64 encoding. Default is ``False``. |
+| [export_embedded_images](./export_embedded_images/) | Specifies whether images should be embedded into the SVG document in Base64 encoding. Be aware that activating this option can lead to a significant increase in the size of the output SVG file. |
 | [export_generator_name](../saveoptions/export_generator_name/) | When ``True``, causes the name and version of Aspose.Words to be embedded into produced files. Default value is ``True``.<br>(Inherited from [SaveOptions](../saveoptions/)) |
 | [fit_to_view_port](./fit_to_view_port/) | Specifies if the output SVG should fill the available viewport area (browser window or container). When set to ``True`` width and height of output SVG are set to 100%. |
-| [id_prefix](./id_prefix/) | Specifies a prefix that is prepended to all generated element IDs in the output document. Default value is null and no prefix is prepended. |
+| [font_format](./font_format/) | Gets or sets [ExportFontFormat](../exportfontformat/) used for font exporting. Default value is [ExportFontFormat.WOFF](../exportfontformat/#WOFF). |
+| [id_prefix](./id_prefix/) | Specifies a prefix that is prepended to all generated element IDs in the output document. Default value is ``None`` and no prefix is prepended. |
 | [iml_rendering_mode](../saveoptions/iml_rendering_mode/) | Gets or sets a value determining how ink (InkML) objects are rendered.<br>(Inherited from [SaveOptions](../saveoptions/)) |
 | [jpeg_quality](../fixedpagesaveoptions/jpeg_quality/) | Gets or sets a value determining the quality of the JPEG images inside Html document.<br>(Inherited from [FixedPageSaveOptions](../fixedpagesaveoptions/)) |
 | [max_image_resolution](./max_image_resolution/) | Gets or sets a value in pixels per inch that limits resolution of exported raster images. Default value is zero. |
@@ -50,9 +52,9 @@ To learn more, visit the [Specify Save Options](https://docs.aspose.com/words/py
 | [pretty_format](../saveoptions/pretty_format/) | When ``True``, pretty formats output where applicable. Default value is ``False``.<br>(Inherited from [SaveOptions](../saveoptions/)) |
 | [progress_callback](../saveoptions/progress_callback/) | Called during saving a document and accepts data about saving progress.<br>(Inherited from [SaveOptions](../saveoptions/)) |
 | [remove_java_script_from_links](./remove_java_script_from_links/) | Specifies whether JavaScript will be removed from links. Default is ``False``. If this option is enabled, all links containing JavaScript will be replaced with "javascript:void(0)". |
-| [resource_saving_callback](./resource_saving_callback/) | Allows to control how resources (images) are saved when a document is exported to SVG format. |
-| [resources_folder](./resources_folder/) | Specifies the physical folder where resources (images) are saved when exporting a document to Svg format. Default is ``None``. |
-| [resources_folder_alias](./resources_folder_alias/) | Specifies the name of the folder used to construct image URIs written into an SVG document. Default is ``None``. |
+| [resource_saving_callback](./resource_saving_callback/) | Allows to control how resources (images and fonts) are saved when a document is exported to SVG format. |
+| [resources_folder](./resources_folder/) | Specifies the physical folder where resources (images and fonts) are saved when exporting a document to Svg format. Default is ``None``. |
+| [resources_folder_alias](./resources_folder_alias/) | Specifies the name of the folder used to construct resource (image and font) URIs written into an SVG document. Default is ``None``. |
 | [save_format](./save_format/) | Specifies the format in which the document will be saved if this save options object is used. Can only be [SaveFormat.SVG](../../aspose.words/saveformat/#SVG). |
 | [show_page_border](./show_page_border/) | Controls whether a border is added to the outline of the page. Default is ``True``. |
 | [temp_folder](../saveoptions/temp_folder/) | Specifies the folder for temporary files used when saving to a DOC or DOCX file. By default, this property is ``None`` and no temporary files are used.<br>(Inherited from [SaveOptions](../saveoptions/)) |
