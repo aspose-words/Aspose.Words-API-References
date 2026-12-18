@@ -28,7 +28,7 @@ def remove_personal_information(self, value: bool):
 
 ### Examples
 
-Shows how to enable the removal of personal information during a manual save.
+Shows how to clear the author and company when saving a document.
 
 ```python
 doc = aw.Document()
@@ -42,8 +42,8 @@ doc.stop_track_revisions()
 # This flag is equivalent to File -> Options -> Trust Center -> Trust Center Settings... ->
 # Privacy Options -> "Remove personal information from file properties on save" in Microsoft Word.
 doc.remove_personal_information = save_without_personal_info
-# This option will not take effect during a save operation made using Aspose.Words.
-# Personal data will be removed from our document with the flag set when we save it manually using Microsoft Word.
+# When enabled, saving with Aspose.Words clears the author and company properties.
+# The author of a tracked revision is retained.
 doc.save(file_name=ARTIFACTS_DIR + 'Document.RemovePersonalInformation.docx')
 doc = aw.Document(file_name=ARTIFACTS_DIR + 'Document.RemovePersonalInformation.docx')
 self.assertEqual(save_without_personal_info, doc.remove_personal_information)

@@ -18,8 +18,8 @@ Specifies the kinds of information that can be removed from a document by
 This enumeration mirrors a subset of the Word VBA ``WdRemoveDocInfoType`` enumeration that
 corresponds to the "Inspect Document" feature of Microsoft Word.
 
-More than one value can be combined with the bitwise OR operator, for example
-``RemoveDocumentInformationType.Comments | RemoveDocumentInformationType.Revisions``.
+To remove several categories, call the method once per category.
+Use ``RemoveDocumentInformationType.ALL`` to remove all supported categories.
 
 
 
@@ -41,7 +41,7 @@ More than one value can be combined with the bitwise OR operator, for example
 
 ### Examples
 
-Shows how to remove comments and document properties and accept tracked changes in one operation.
+Shows how to remove comments and document properties and accept tracked changes.
 
 ```python
 doc = aw.Document()
@@ -56,7 +56,7 @@ doc.track_revisions = True
 doc.start_track_revisions(author="Reviewer", date_time=datetime.datetime(2026, 12, 1))
 builder.writeln("Reviewed content.")
 doc.stop_track_revisions()
-# Combine the categories to clean up in a single call.
+# Call the method once for each category.
 doc.remove_document_information(aw.RemoveDocumentInformationType.COMMENTS)
 doc.remove_document_information(aw.RemoveDocumentInformationType.REVISIONS)
 doc.remove_document_information(aw.RemoveDocumentInformationType.DOCUMENT_PROPERTIES)
