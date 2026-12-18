@@ -3,7 +3,7 @@ title: SvgSaveOptions.resource_saving_callback property
 linktitle: resource_saving_callback property
 articleTitle: resource_saving_callback property
 second_title: Aspose.Words for Python
-description: "SvgSaveOptions.resource_saving_callback property. Allows to control how resources (images) are saved when a document is exported to SVG format."
+description: "SvgSaveOptions.resource_saving_callback property. Allows to control how resources (images and fonts) are saved when a document is exported to SVG format."
 type: docs
 weight: 2100
 url: /python-net/aspose.words.saving/svgsaveoptions/resource_saving_callback/
@@ -11,7 +11,7 @@ url: /python-net/aspose.words.saving/svgsaveoptions/resource_saving_callback/
 
 ## SvgSaveOptions.resource_saving_callback property
 
-Allows to control how resources (images) are saved when a document is exported to SVG format.
+Allows to control how resources (images and fonts) are saved when a document is exported to SVG format.
 
 
 ```python
