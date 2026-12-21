@@ -4,7 +4,7 @@ linktitle: Forms2OleControl
 second_title: Aspose.Words for Java
 description: Represents Microsoft Forms 2.0 OLE control in Java.
 type: docs
-weight: 352
+weight: 353
 url: /java/com.aspose.words/forms2olecontrol/
 ---
 

@@ -4,7 +4,7 @@ linktitle: HorizontalRuleFormat
 second_title: Aspose.Words for Java
 description: Represents horizontal rule formatting in Java.
 type: docs
-weight: 379
+weight: 380
 url: /java/com.aspose.words/horizontalruleformat/
 ---
 

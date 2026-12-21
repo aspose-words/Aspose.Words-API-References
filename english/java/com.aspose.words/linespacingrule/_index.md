@@ -4,7 +4,7 @@ linktitle: LineSpacingRule
 second_title: Aspose.Words for Java
 description: Specifies line spacing values for a paragraph in Java.
 type: docs
-weight: 426
+weight: 427
 url: /java/com.aspose.words/linespacingrule/
 ---
 

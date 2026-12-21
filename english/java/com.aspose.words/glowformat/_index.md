@@ -4,7 +4,7 @@ linktitle: GlowFormat
 second_title: Aspose.Words for Java
 description: Represents the glow formatting for an object in Java.
 type: docs
-weight: 361
+weight: 362
 url: /java/com.aspose.words/glowformat/
 ---
 

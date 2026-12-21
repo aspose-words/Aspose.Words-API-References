@@ -4,7 +4,7 @@ linktitle: UsageService
 second_title: Aspose.Words for Java
 description:  in Java.
 type: docs
-weight: 701
+weight: 710
 url: /java/com.aspose.words/usageservice/
 ---
 
@@ -18,6 +18,12 @@ public class UsageService
 | Constructor | Description |
 | --- | --- |
 | [UsageService()](#UsageService) | Initializes a new instance of this class. |
+| [UsageService(MeteredTokenSession session)](#UsageService-com.aspose.words.MeteredTokenSession) | Initializes a new instance of this class. |
+## Fields
+
+| Field | Description |
+| --- | --- |
+| [MB_COEFFICIENT](#MB-COEFFICIENT) |  |
 ### UsageService() {#UsageService}
 ```
 public UsageService()
@@ -25,4 +31,23 @@ public UsageService()
 
 
 Initializes a new instance of this class.
+
+### UsageService(MeteredTokenSession session) {#UsageService-com.aspose.words.MeteredTokenSession}
+```
+public UsageService(MeteredTokenSession session)
+```
+
+
+Initializes a new instance of this class.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| session | [MeteredTokenSession](../../com.aspose.words/meteredtokensession/) |  |
+
+### MB_COEFFICIENT {#MB-COEFFICIENT}
+```
+public static int MB_COEFFICIENT
+```
+
 

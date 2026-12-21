@@ -4,7 +4,7 @@ linktitle: JoinStyle
 second_title: Aspose.Words for Java
 description: Line join style in Java.
 type: docs
-weight: 410
+weight: 411
 url: /java/com.aspose.words/joinstyle/
 ---
 

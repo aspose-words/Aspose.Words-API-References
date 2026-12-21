@@ -4,7 +4,7 @@ linktitle: NodeCollection
 second_title: Aspose.Words for Java
 description: Represents a collection of nodes of a specific type in Java.
 type: docs
-weight: 482
+weight: 484
 url: /java/com.aspose.words/nodecollection/
 ---
 

@@ -4,7 +4,7 @@ linktitle: Metered
 second_title: Aspose.Words for Java
 description: Provides methods to set metered key in Java.
 type: docs
-weight: 472
+weight: 473
 url: /java/com.aspose.words/metered/
 ---
 
@@ -52,11 +52,13 @@ Shows how to activate a Metered license and track credit/consumption.
 
 | Method | Description |
 | --- | --- |
+| [getAccessToken()](#getAccessToken) | Returns the validated customer token for explicitly copying or saving it. |
 | [getConsumptionCredit()](#getConsumptionCredit) | Gets consumption credit |
 | [getConsumptionQuantity()](#getConsumptionQuantity) | Gets consumption file size |
 | [getProductName()](#getProductName) | Returns Product name |
 | [isMeteredLicensed()](#isMeteredLicensed) | Check whether metered is licensed |
 | [setMeteredKey(String publicKey, String privateKey)](#setMeteredKey-java.lang.String-java.lang.String) | Sets metered public and private key. |
+| [setMeteredKey(String publicKey, String privateKey, String accessToken)](#setMeteredKey-java.lang.String-java.lang.String-java.lang.String) | Tries online first, using the supplied token only during a service outage. |
 ### Metered() {#Metered}
 ```
 public Metered()
@@ -93,6 +95,16 @@ Shows how to activate a Metered license and track credit/consumption.
  
 ```
 
+### getAccessToken() {#getAccessToken}
+```
+public String getAccessToken()
+```
+
+
+Returns the validated customer token for explicitly copying or saving it.
+
+**Returns:**
+java.lang.String
 ### getConsumptionCredit() {#getConsumptionCredit}
 ```
 public static BigDecimal getConsumptionCredit()
@@ -286,4 +298,19 @@ Shows how to activate a Metered license and track credit/consumption.
 | --- | --- | --- |
 | publicKey | java.lang.String | public key |
 | privateKey | java.lang.String | private key |
+
+### setMeteredKey(String publicKey, String privateKey, String accessToken) {#setMeteredKey-java.lang.String-java.lang.String-java.lang.String}
+```
+public void setMeteredKey(String publicKey, String privateKey, String accessToken)
+```
+
+
+Tries online first, using the supplied token only during a service outage.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| publicKey | java.lang.String |  |
+| privateKey | java.lang.String |  |
+| accessToken | java.lang.String |  |
 

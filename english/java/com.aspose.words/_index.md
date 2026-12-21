@@ -353,6 +353,7 @@ The **MailMerge** object which provides access to the reporting functionality is
 | [FontInfo](../com.aspose.words/fontinfo/) | Specifies information about a font used in the document. |
 | [FontInfoCollection](../com.aspose.words/fontinfocollection/) | Represents a collection of fonts used in a document. |
 | [FontInfoSubstitutionRule](../com.aspose.words/fontinfosubstitutionrule/) | Font info substitution rule. |
+| [FontList](../com.aspose.words/fontlist/) |  |
 | [FontNameSubstitutionRule](../com.aspose.words/fontnamesubstitutionrule/) | Font substitution rule for processing font name. |
 | [FontPitch](../com.aspose.words/fontpitch/) | Represents the font pitch. |
 | [FontSavingArgs](../com.aspose.words/fontsavingargs/) | Provides data for the [IFontSavingCallback.\#fontSaving(com.aspose.words.FontSavingArgs)](../com.aspose.words/ifontsavingcallback/\#fontSaving-com.aspose.words.FontSavingArgs) event. |
@@ -384,7 +385,7 @@ The **MailMerge** object which provides access to the reporting functionality is
 | [GlossaryDocument](../com.aspose.words/glossarydocument/) | Represents the root element for a glossary document within a Word document. |
 | [GlowFormat](../com.aspose.words/glowformat/) | Represents the glow formatting for an object. |
 | [Glyph](../com.aspose.words/glyph/) | Represents a glyph |
-| [GlyphFlags](../com.aspose.words/glyphflags/) |  |
+| [GlyphFlags](../com.aspose.words/glyphflags/) | Glyph flags. |
 | [GoogleAiModel](../com.aspose.words/googleaimodel/) | Class representing Google AI Models (Gemini) integration within Aspose.Words. |
 | [GradientStop](../com.aspose.words/gradientstop/) | Represents one gradient stop. |
 | [GradientStopCollection](../com.aspose.words/gradientstopcollection/) | Contains a collection of [GradientStop](../com.aspose.words/gradientstop/) objects. |
@@ -442,7 +443,7 @@ The **MailMerge** object which provides access to the reporting functionality is
 | [LayoutCollector](../com.aspose.words/layoutcollector/) | This class allows to compute page numbers of document nodes. |
 | [LayoutEntityType](../com.aspose.words/layoutentitytype/) | Types of the layout entities. |
 | [LayoutEnumerator](../com.aspose.words/layoutenumerator/) | Enumerates page layout entities of a document. |
-| [LayoutFlow](../com.aspose.words/layoutflow/) | Determines the flow of the text layout in a textbox. |
+| [LayoutFlow](../com.aspose.words/layoutflow/) | Determines the flow of the text layout in a text box. |
 | [LayoutOptions](../com.aspose.words/layoutoptions/) | Holds the options that allow controlling the document layout process. |
 | [LegendPosition](../com.aspose.words/legendposition/) | Specifies the possible positions for a chart legend. |
 | [License](../com.aspose.words/license/) | Provides methods to license the component. |
@@ -494,6 +495,7 @@ The **MailMerge** object which provides access to the reporting functionality is
 | [MetafileRenderingMode](../com.aspose.words/metafilerenderingmode/) | Specifies how Aspose.Words should render WMF and EMF metafiles. |
 | [MetafileRenderingOptions](../com.aspose.words/metafilerenderingoptions/) | Allows to specify additional metafile rendering options. |
 | [Metered](../com.aspose.words/metered/) | Provides methods to set metered key. |
+| [MeteredTokenSession](../com.aspose.words/meteredtokensession/) | Customer-specific credentials and in-memory token; never writes to disk. |
 | [MorphDataControl](../com.aspose.words/morphdatacontrol/) | The MorphDataControl structure is an aggregate of six controls: CheckBox, ComboBox, ListBox, OptionButton, TextBox, and ToggleButton. |
 | [MsWordVersion](../com.aspose.words/mswordversion/) | Allows Aspose.Wods to mimic MS Word version-specific application behavior. |
 | [MultiPageLayout](../com.aspose.words/multipagelayout/) | Defines a layout for rendering multiple pages into a single output. |
@@ -633,6 +635,7 @@ The **MailMerge** object which provides access to the reporting functionality is
 | [SectionCollection](../com.aspose.words/sectioncollection/) | A collection of [Section](../com.aspose.words/section/) objects in the document. |
 | [SectionLayoutMode](../com.aspose.words/sectionlayoutmode/) | Specifies the layout mode for a section allowing to define the document grid behavior. |
 | [SectionStart](../com.aspose.words/sectionstart/) | The type of break at the beginning of the section. |
+| [SecuritySettings](../com.aspose.words/securitysettings/) |  |
 | [Shading](../com.aspose.words/shading/) | Contains shading attributes for an object. |
 | [ShadowFormat](../com.aspose.words/shadowformat/) | Represents shadow formatting for an object. |
 | [ShadowType](../com.aspose.words/shadowtype/) | Specifies the type of a shape shadow. |
@@ -723,9 +726,12 @@ The **MailMerge** object which provides access to the reporting functionality is
 | [TxtSaveOptionsBase](../com.aspose.words/txtsaveoptionsbase/) | The base class for specifying additional options when saving a document into a text based formats. |
 | [TxtTrailingSpacesOptions](../com.aspose.words/txttrailingspacesoptions/) | Specifies available options for trailing spaces handling during import from [LoadFormat.\#TEXT](../com.aspose.words/loadformat/\#TEXT) file. |
 | [Underline](../com.aspose.words/underline/) | Indicates type of the underline applied to a font. |
+| [UnicodeCodepointCollectionTest](../com.aspose.words/unicodecodepointcollectiontest/) |  |
+| [UnicodePointCollection](../com.aspose.words/unicodepointcollection/) |  |
 | [UnicodeScript](../com.aspose.words/unicodescript/) | Unicode Character Database property: Script (sc). |
 | [UnsupportedEncryptionException](../com.aspose.words/unsupportedencryptionexception/) | Thrown during document load, when the document is encrypted with an unsupported method. |
 | [UnsupportedFileFormatException](../com.aspose.words/unsupportedfileformatexception/) | Thrown during document load, when the document format is not recognized or not supported by Aspose.Words. |
+| [UsageService](../com.aspose.words/usageservice/) |  |
 | [UserInformation](../com.aspose.words/userinformation/) | Specifies information about the user. |
 | [VariableCollection](../com.aspose.words/variablecollection/) | A collection of document variables. |
 | [VariationAxis](../com.aspose.words/variationaxis/) | Represents OpenType Design-Variation Axis Tag. |

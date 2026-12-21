@@ -4,7 +4,7 @@ linktitle: ShapeBase
 second_title: Aspose.Words for Java
 description: Base class for objects in the drawing layer such as an AutoShape freeform OLE object ActiveX control or picture in Java.
 type: docs
-weight: 616
+weight: 619
 url: /java/com.aspose.words/shapebase/
 ---
 
@@ -171,6 +171,9 @@ Shows how to insert a floating image to the center of a page.
 | [getTarget()](#getTarget) | Gets the target frame for the shape hyperlink. |
 | [getText()](#getText) | Gets the text of this node and of all its children. |
 | [getTextureAlignment()](#getTextureAlignment) |  |
+| [getTextureHorizontalScale()](#getTextureHorizontalScale) |  |
+| [getTextureTile()](#getTextureTile) |  |
+| [getTextureVerticalScale()](#getTextureVerticalScale) |  |
 | [getTitle()](#getTitle) | Gets the title (caption) of the current shape object. |
 | [getTop()](#getTop) | Gets the position of the top edge of the containing block of the shape. |
 | [getTopRelative()](#getTopRelative) | Gets the value that represents shape's relative top position in percent. |
@@ -281,6 +284,8 @@ Shows how to insert a floating image to the center of a page.
 | [setShapeAttr(int key, Object value)](#setShapeAttr-int-java.lang.Object) |  |
 | [setTarget(String value)](#setTarget-java.lang.String) | Sets the target frame for the shape hyperlink. |
 | [setTextureAlignment(int value)](#setTextureAlignment-int) |  |
+| [setTextureHorizontalScale(double value)](#setTextureHorizontalScale-double) |  |
+| [setTextureVerticalScale(double value)](#setTextureVerticalScale-double) |  |
 | [setTitle(String value)](#setTitle-java.lang.String) | Sets the title (caption) of the current shape object. |
 | [setTop(double value)](#setTop-double) | Sets the position of the top edge of the containing block of the shape. |
 | [setTopRelative(float value)](#setTopRelative-float) | Sets the value that represents shape's relative top position in percent. |
@@ -4801,6 +4806,36 @@ public int getTextureAlignment()
 
 **Returns:**
 int
+### getTextureHorizontalScale() {#getTextureHorizontalScale}
+```
+public double getTextureHorizontalScale()
+```
+
+
+
+
+**Returns:**
+double
+### getTextureTile() {#getTextureTile}
+```
+public boolean getTextureTile()
+```
+
+
+
+
+**Returns:**
+boolean
+### getTextureVerticalScale() {#getTextureVerticalScale}
+```
+public double getTextureVerticalScale()
+```
+
+
+
+
+**Returns:**
+double
 ### getTitle() {#getTitle}
 ```
 public String getTitle()
@@ -9584,6 +9619,32 @@ public void setTextureAlignment(int value)
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int |  |
+
+### setTextureHorizontalScale(double value) {#setTextureHorizontalScale-double}
+```
+public void setTextureHorizontalScale(double value)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double |  |
+
+### setTextureVerticalScale(double value) {#setTextureVerticalScale-double}
+```
+public void setTextureVerticalScale(double value)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double |  |
 
 ### setTitle(String value) {#setTitle-java.lang.String}
 ```

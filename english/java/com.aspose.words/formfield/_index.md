@@ -4,7 +4,7 @@ linktitle: FormField
 second_title: Aspose.Words for Java
 description: Represents a single form field in Java.
 type: docs
-weight: 350
+weight: 351
 url: /java/com.aspose.words/formfield/
 ---
 
@@ -3987,7 +3987,7 @@ public boolean isComposite()
 ```
 
 
-Returns  true  if this node can contain other nodes. (168685,6)
+Returns  true  if this node can contain other nodes. (33638,6)
 
  **Examples:** 
 

@@ -4,7 +4,7 @@ linktitle: GradientStop
 second_title: Aspose.Words for Java
 description: Represents one gradient stop in Java.
 type: docs
-weight: 365
+weight: 366
 url: /java/com.aspose.words/gradientstop/
 ---
 

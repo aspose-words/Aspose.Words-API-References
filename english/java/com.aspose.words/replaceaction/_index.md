@@ -4,7 +4,7 @@ linktitle: ReplaceAction
 second_title: Aspose.Words for Java
 description: Allows the user to specify what happens to the current match during a replace operation in Java.
 type: docs
-weight: 568
+weight: 570
 url: /java/com.aspose.words/replaceaction/
 ---
 

@@ -108,6 +108,9 @@ Shows how to use chart formating.
 | [getStrokeTransparency()](#getStrokeTransparency) |  |
 | [getStrokeVisible()](#getStrokeVisible) |  |
 | [getTextureAlignment()](#getTextureAlignment) |  |
+| [getTextureHorizontalScale()](#getTextureHorizontalScale) |  |
+| [getTextureTile()](#getTextureTile) |  |
+| [getTextureVerticalScale()](#getTextureVerticalScale) |  |
 | [getWeight()](#getWeight) |  |
 | [isDefined()](#isDefined) | Gets a flag indicating whether any format is defined. |
 | [oneColorGradient(int style, int variant, double degree)](#oneColorGradient-int-int-double) |  |
@@ -147,6 +150,8 @@ Shows how to use chart formating.
 | [setStrokeTransparency(double value)](#setStrokeTransparency-double) |  |
 | [setStrokeVisible(boolean value)](#setStrokeVisible-boolean) |  |
 | [setTextureAlignment(int value)](#setTextureAlignment-int) |  |
+| [setTextureHorizontalScale(double value)](#setTextureHorizontalScale-double) |  |
+| [setTextureVerticalScale(double value)](#setTextureVerticalScale-double) |  |
 | [setWeight(double value)](#setWeight-double) |  |
 | [solid()](#solid) |  |
 | [twoColorGradient(int style, int variant)](#twoColorGradient-int-int) |  |
@@ -698,6 +703,36 @@ public int getTextureAlignment()
 
 **Returns:**
 int
+### getTextureHorizontalScale() {#getTextureHorizontalScale}
+```
+public double getTextureHorizontalScale()
+```
+
+
+
+
+**Returns:**
+double
+### getTextureTile() {#getTextureTile}
+```
+public boolean getTextureTile()
+```
+
+
+
+
+**Returns:**
+boolean
+### getTextureVerticalScale() {#getTextureVerticalScale}
+```
+public double getTextureVerticalScale()
+```
+
+
+
+
+**Returns:**
+double
 ### getWeight() {#getWeight}
 ```
 public double getWeight()
@@ -1279,6 +1314,32 @@ public void setTextureAlignment(int value)
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int |  |
+
+### setTextureHorizontalScale(double value) {#setTextureHorizontalScale-double}
+```
+public void setTextureHorizontalScale(double value)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double |  |
+
+### setTextureVerticalScale(double value) {#setTextureVerticalScale-double}
+```
+public void setTextureVerticalScale(double value)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double |  |
 
 ### setWeight(double value) {#setWeight-double}
 ```

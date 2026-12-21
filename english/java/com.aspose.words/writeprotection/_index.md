@@ -4,7 +4,7 @@ linktitle: WriteProtection
 second_title: Aspose.Words for Java
 description: Specifies write protection settings for a document in Java.
 type: docs
-weight: 741
+weight: 747
 url: /java/com.aspose.words/writeprotection/
 ---
 

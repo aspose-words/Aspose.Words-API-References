@@ -9,9 +9,9 @@ url: /java/com.aspose.words/filecorruptedexception/
 ---
 
 **Inheritance:**
-java.lang.Object, java.lang.Throwable, java.lang.Exception
+java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeException
 ```
-public class FileCorruptedException extends Exception
+public class FileCorruptedException extends RuntimeException
 ```
 
 Thrown during document load, when the document appears to be corrupted and impossible to load.

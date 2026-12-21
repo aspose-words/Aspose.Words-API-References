@@ -1476,7 +1476,7 @@ public boolean isComposite()
 ```
 
 
-Returns  true  if this node can contain other nodes. (168685,6)
+Returns  true  if this node can contain other nodes. (33638,6)
 
  **Examples:** 
 

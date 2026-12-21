@@ -4,7 +4,7 @@ linktitle: FontNameSubstitutionRule
 second_title: Aspose.Words for Java
 description: Font substitution rule for processing font name in Java.
 type: docs
-weight: 332
+weight: 333
 url: /java/com.aspose.words/fontnamesubstitutionrule/
 ---
 

@@ -4,7 +4,7 @@ linktitle: Stroke
 second_title: Aspose.Words for Java
 description: Defines a stroke for a shape in Java.
 type: docs
-weight: 639
+weight: 642
 url: /java/com.aspose.words/stroke/
 ---
 
@@ -105,6 +105,9 @@ Shows how change stroke properties.
 | [getStartArrowType()](#getStartArrowType) | Defines the arrowhead for the start of a stroke. |
 | [getStartArrowWidth()](#getStartArrowWidth) | Defines the arrowhead width for the start of a stroke. |
 | [getTextureAlignment()](#getTextureAlignment) |  |
+| [getTextureHorizontalScale()](#getTextureHorizontalScale) |  |
+| [getTextureTile()](#getTextureTile) |  |
+| [getTextureVerticalScale()](#getTextureVerticalScale) |  |
 | [getTransparency()](#getTransparency) | Gets a value between 0.0 (opaque) and 1.0 (clear) representing the degree of transparency of the stroke. |
 | [getVisible()](#getVisible) | Gets a flag indicating whether the stroke is visible. |
 | [getWeight()](#getWeight) | Defines the brush thickness that strokes the path of a shape in points. |
@@ -146,6 +149,8 @@ Shows how change stroke properties.
 | [setStartArrowType(int value)](#setStartArrowType-int) | Defines the arrowhead for the start of a stroke. |
 | [setStartArrowWidth(int value)](#setStartArrowWidth-int) | Defines the arrowhead width for the start of a stroke. |
 | [setTextureAlignment(int value)](#setTextureAlignment-int) |  |
+| [setTextureHorizontalScale(double value)](#setTextureHorizontalScale-double) |  |
+| [setTextureVerticalScale(double value)](#setTextureVerticalScale-double) |  |
 | [setTransparency(double value)](#setTransparency-double) | Sets a value between 0.0 (opaque) and 1.0 (clear) representing the degree of transparency of the stroke. |
 | [setVisible(boolean value)](#setVisible-boolean) | Sets a flag indicating whether the stroke is visible. |
 | [setWeight(double value)](#setWeight-double) | Defines the brush thickness that strokes the path of a shape in points. |
@@ -1755,6 +1760,36 @@ public int getTextureAlignment()
 
 **Returns:**
 int
+### getTextureHorizontalScale() {#getTextureHorizontalScale}
+```
+public double getTextureHorizontalScale()
+```
+
+
+
+
+**Returns:**
+double
+### getTextureTile() {#getTextureTile}
+```
+public boolean getTextureTile()
+```
+
+
+
+
+**Returns:**
+boolean
+### getTextureVerticalScale() {#getTextureVerticalScale}
+```
+public double getTextureVerticalScale()
+```
+
+
+
+
+**Returns:**
+double
 ### getTransparency() {#getTransparency}
 ```
 public double getTransparency()
@@ -3470,6 +3505,32 @@ public void setTextureAlignment(int value)
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int |  |
+
+### setTextureHorizontalScale(double value) {#setTextureHorizontalScale-double}
+```
+public void setTextureHorizontalScale(double value)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double |  |
+
+### setTextureVerticalScale(double value) {#setTextureVerticalScale-double}
+```
+public void setTextureVerticalScale(double value)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double |  |
 
 ### setTransparency(double value) {#setTransparency-double}
 ```

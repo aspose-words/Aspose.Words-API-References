@@ -4,14 +4,14 @@ linktitle: UnsupportedFileFormatException
 second_title: Aspose.Words for Java
 description: Thrown during document load when the document format is not recognized or not supported by Aspose.Words in Java.
 type: docs
-weight: 704
+weight: 709
 url: /java/com.aspose.words/unsupportedfileformatexception/
 ---
 
 **Inheritance:**
-java.lang.Object, java.lang.Throwable, java.lang.Exception
+java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeException
 ```
-public class UnsupportedFileFormatException extends Exception
+public class UnsupportedFileFormatException extends RuntimeException
 ```
 
 Thrown during document load, when the document format is not recognized or not supported by Aspose.Words.
