@@ -81,6 +81,9 @@ Shows how to fill a shape with a solid color.
 | [getPresetTexture()](#getPresetTexture) | Gets a [PresetTexture](../../com.aspose.words/presettexture/) for the fill. |
 | [getRotateWithObject()](#getRotateWithObject) | Gets whether the fill rotates with the specified object. |
 | [getTextureAlignment()](#getTextureAlignment) | Gets the alignment for tile texture fill. |
+| [getTextureHorizontalScale()](#getTextureHorizontalScale) | Gets the horizontal scale for tile texture fill. |
+| [getTextureTile()](#getTextureTile) | Returns True if the current fill is a tile texture fill. |
+| [getTextureVerticalScale()](#getTextureVerticalScale) | Gets the vertical scale for tile texture fill. |
 | [getTransparency()](#getTransparency) | Gets the degree of transparency of the specified fill as a value between 0.0 (opaque) and 1.0 (clear). |
 | [getVisible()](#getVisible) | Gets value that is  true  if the formatting applied to this instance, is visible. |
 | [oneColorGradient(int style, int variant, double degree)](#oneColorGradient-int-int-double) |  |
@@ -102,6 +105,8 @@ Shows how to fill a shape with a solid color.
 | [setOpacity(double value)](#setOpacity-double) | Sets the degree of opacity of the specified fill as a value between 0.0 (clear) and 1.0 (opaque). |
 | [setRotateWithObject(boolean value)](#setRotateWithObject-boolean) | Sets whether the fill rotates with the specified object. |
 | [setTextureAlignment(int value)](#setTextureAlignment-int) | Sets the alignment for tile texture fill. |
+| [setTextureHorizontalScale(double value)](#setTextureHorizontalScale-double) | Sets the horizontal scale for tile texture fill. |
+| [setTextureVerticalScale(double value)](#setTextureVerticalScale-double) | Sets the vertical scale for tile texture fill. |
 | [setTransparency(double value)](#setTransparency-double) | Sets the degree of transparency of the specified fill as a value between 0.0 (opaque) and 1.0 (clear). |
 | [setVisible(boolean value)](#setVisible-boolean) | Sets value that is  true  if the formatting applied to this instance, is visible. |
 | [solid()](#solid) | Sets the fill to a uniform color. |
@@ -916,6 +921,36 @@ Shows how to fill and tiling the texture inside the shape.
 
 **Returns:**
 int - The alignment for tile texture fill. The returned value is one of [TextureAlignment](../../com.aspose.words/texturealignment/) constants.
+### getTextureHorizontalScale() {#getTextureHorizontalScale}
+```
+public double getTextureHorizontalScale()
+```
+
+
+Gets the horizontal scale for tile texture fill.
+
+**Returns:**
+double - The horizontal scale for tile texture fill.
+### getTextureTile() {#getTextureTile}
+```
+public boolean getTextureTile()
+```
+
+
+Returns True if the current fill is a tile texture fill.
+
+**Returns:**
+boolean - True if the current fill is a tile texture fill.
+### getTextureVerticalScale() {#getTextureVerticalScale}
+```
+public double getTextureVerticalScale()
+```
+
+
+Gets the vertical scale for tile texture fill.
+
+**Returns:**
+double - The vertical scale for tile texture fill.
 ### getTransparency() {#getTransparency}
 ```
 public double getTransparency()
@@ -1656,6 +1691,32 @@ Shows how to fill and tiling the texture inside the shape.
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int | The alignment for tile texture fill. The value must be one of [TextureAlignment](../../com.aspose.words/texturealignment/) constants. |
+
+### setTextureHorizontalScale(double value) {#setTextureHorizontalScale-double}
+```
+public void setTextureHorizontalScale(double value)
+```
+
+
+Sets the horizontal scale for tile texture fill.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The horizontal scale for tile texture fill. |
+
+### setTextureVerticalScale(double value) {#setTextureVerticalScale-double}
+```
+public void setTextureVerticalScale(double value)
+```
+
+
+Sets the vertical scale for tile texture fill.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double | The vertical scale for tile texture fill. |
 
 ### setTransparency(double value) {#setTransparency-double}
 ```

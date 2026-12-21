@@ -4,7 +4,7 @@ linktitle: GroupShape
 second_title: Aspose.Words for Java
 description: Represents a group of shapes in a document in Java.
 type: docs
-weight: 371
+weight: 372
 url: /java/com.aspose.words/groupshape/
 ---
 
@@ -221,6 +221,9 @@ Shows how to create a group of shapes, and print its contents using a document v
 | [getTarget()](#getTarget) | Gets the target frame for the shape hyperlink. |
 | [getText()](#getText) | Gets the text of this node and of all its children. |
 | [getTextureAlignment()](#getTextureAlignment) |  |
+| [getTextureHorizontalScale()](#getTextureHorizontalScale) |  |
+| [getTextureTile()](#getTextureTile) |  |
+| [getTextureVerticalScale()](#getTextureVerticalScale) |  |
 | [getTitle()](#getTitle) | Gets the title (caption) of the current shape object. |
 | [getTop()](#getTop) | Gets the position of the top edge of the containing block of the shape. |
 | [getTopRelative()](#getTopRelative) | Gets the value that represents shape's relative top position in percent. |
@@ -331,6 +334,8 @@ Shows how to create a group of shapes, and print its contents using a document v
 | [setShapeAttr(int key, Object value)](#setShapeAttr-int-java.lang.Object) |  |
 | [setTarget(String value)](#setTarget-java.lang.String) | Sets the target frame for the shape hyperlink. |
 | [setTextureAlignment(int value)](#setTextureAlignment-int) |  |
+| [setTextureHorizontalScale(double value)](#setTextureHorizontalScale-double) |  |
+| [setTextureVerticalScale(double value)](#setTextureVerticalScale-double) |  |
 | [setTitle(String value)](#setTitle-java.lang.String) | Sets the title (caption) of the current shape object. |
 | [setTop(double value)](#setTop-double) | Sets the position of the top edge of the containing block of the shape. |
 | [setTopRelative(float value)](#setTopRelative-float) | Sets the value that represents shape's relative top position in percent. |
@@ -4612,6 +4617,36 @@ public int getTextureAlignment()
 
 **Returns:**
 int
+### getTextureHorizontalScale() {#getTextureHorizontalScale}
+```
+public double getTextureHorizontalScale()
+```
+
+
+
+
+**Returns:**
+double
+### getTextureTile() {#getTextureTile}
+```
+public boolean getTextureTile()
+```
+
+
+
+
+**Returns:**
+boolean
+### getTextureVerticalScale() {#getTextureVerticalScale}
+```
+public double getTextureVerticalScale()
+```
+
+
+
+
+**Returns:**
+double
 ### getTitle() {#getTitle}
 ```
 public String getTitle()
@@ -9395,6 +9430,32 @@ public void setTextureAlignment(int value)
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int |  |
+
+### setTextureHorizontalScale(double value) {#setTextureHorizontalScale-double}
+```
+public void setTextureHorizontalScale(double value)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double |  |
+
+### setTextureVerticalScale(double value) {#setTextureVerticalScale-double}
+```
+public void setTextureVerticalScale(double value)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double |  |
 
 ### setTitle(String value) {#setTitle-java.lang.String}
 ```

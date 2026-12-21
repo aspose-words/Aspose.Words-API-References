@@ -4,7 +4,7 @@ linktitle: TextureIndex
 second_title: Aspose.Words for Java
 description: Specifies shading texture in Java.
 type: docs
-weight: 684
+weight: 687
 url: /java/com.aspose.words/textureindex/
 ---
 

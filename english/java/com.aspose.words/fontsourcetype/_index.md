@@ -4,7 +4,7 @@ linktitle: FontSourceType
 second_title: Aspose.Words for Java
 description: Specifies the type of font source in Java.
 type: docs
-weight: 337
+weight: 338
 url: /java/com.aspose.words/fontsourcetype/
 ---
 

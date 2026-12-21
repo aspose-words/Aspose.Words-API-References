@@ -73,10 +73,12 @@ Shows how to remove all unused custom styles from a document.
 | Method | Description |
 | --- | --- |
 | [getDuplicateStyle()](#getDuplicateStyle) | Gets/sets a flag indicating whether duplicate styles should be removed from document. |
+| [getSymbolicFonts()](#getSymbolicFonts) | Specifies that symbolic fonts (Symbol, Wingdings, etc...) should be replaced using appropriate Unicode fonts. |
 | [getUnusedBuiltinStyles()](#getUnusedBuiltinStyles) | Specifies that unused [Style.getBuiltIn()](../../com.aspose.words/style/\#getBuiltIn) styles should be removed from document. |
 | [getUnusedLists()](#getUnusedLists) | Specifies whether unused list and list definitions should be removed from document. |
 | [getUnusedStyles()](#getUnusedStyles) | Specifies whether unused styles should be removed from document. |
 | [setDuplicateStyle(boolean value)](#setDuplicateStyle-boolean) | Gets/sets a flag indicating whether duplicate styles should be removed from document. |
+| [setSymbolicFonts(boolean value)](#setSymbolicFonts-boolean) | Specifies that symbolic fonts (Symbol, Wingdings, etc...) should be replaced using appropriate Unicode fonts. |
 | [setUnusedBuiltinStyles(boolean value)](#setUnusedBuiltinStyles-boolean) | Specifies that unused [Style.getBuiltIn()](../../com.aspose.words/style/\#getBuiltIn) styles should be removed from document. |
 | [setUnusedLists(boolean value)](#setUnusedLists-boolean) | Specifies whether unused list and list definitions should be removed from document. |
 | [setUnusedStyles(boolean value)](#setUnusedStyles-boolean) | Specifies whether unused styles should be removed from document. |
@@ -138,13 +140,23 @@ Shows how to remove duplicated styles from the document.
 
 **Returns:**
 boolean - The corresponding  boolean  value.
+### getSymbolicFonts() {#getSymbolicFonts}
+```
+public boolean getSymbolicFonts()
+```
+
+
+Specifies that symbolic fonts (Symbol, Wingdings, etc...) should be replaced using appropriate Unicode fonts. Default value is  false .
+
+**Returns:**
+boolean - The corresponding  boolean  value.
 ### getUnusedBuiltinStyles() {#getUnusedBuiltinStyles}
 ```
 public boolean getUnusedBuiltinStyles()
 ```
 
 
-Specifies that unused [Style.getBuiltIn()](../../com.aspose.words/style/\#getBuiltIn) styles should be removed from document.
+Specifies that unused [Style.getBuiltIn()](../../com.aspose.words/style/\#getBuiltIn) styles should be removed from document. Default value is  false .
 
  **Examples:** 
 
@@ -373,13 +385,26 @@ Shows how to remove duplicated styles from the document.
 | --- | --- | --- |
 | value | boolean | The corresponding  boolean  value. |
 
+### setSymbolicFonts(boolean value) {#setSymbolicFonts-boolean}
+```
+public void setSymbolicFonts(boolean value)
+```
+
+
+Specifies that symbolic fonts (Symbol, Wingdings, etc...) should be replaced using appropriate Unicode fonts. Default value is  false .
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | The corresponding  boolean  value. |
+
 ### setUnusedBuiltinStyles(boolean value) {#setUnusedBuiltinStyles-boolean}
 ```
 public void setUnusedBuiltinStyles(boolean value)
 ```
 
 
-Specifies that unused [Style.getBuiltIn()](../../com.aspose.words/style/\#getBuiltIn) styles should be removed from document.
+Specifies that unused [Style.getBuiltIn()](../../com.aspose.words/style/\#getBuiltIn) styles should be removed from document. Default value is  false .
 
  **Examples:** 
 

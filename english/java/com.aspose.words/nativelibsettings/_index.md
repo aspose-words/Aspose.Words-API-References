@@ -4,7 +4,7 @@ linktitle: NativeLibSettings
 second_title: Aspose.Words for Java
 description: This class helps to set various options such as temporary folder for Aspose.Words native libraries and whether native libraries should be loaded and used in Java.
 type: docs
-weight: 478
+weight: 480
 url: /java/com.aspose.words/nativelibsettings/
 ---
 
@@ -22,6 +22,7 @@ This class helps to set various options such as temporary folder for Aspose.Word
 | [clearAsposeNativeTmpDirectory()](#clearAsposeNativeTmpDirectory) | Clears the directory where Aspose temporary libraries are stored. |
 | [getInterruptThreadIfImageExceptionThrown()](#getInterruptThreadIfImageExceptionThrown) | Returns the current value of the property that controls thread interruption on image exceptions. |
 | [getTmpDirectoryPath()](#getTmpDirectoryPath) | Return the path to the temporary directory of native libraries. |
+| [getUseFreeHep()](#getUseFreeHep) | Returns the current value of the property that controls FreeHEP library usage. |
 | [getUseJAIImageRendering()](#getUseJAIImageRendering) | Gets a value that determines whether JAI (Java Advanced Imaging) is employed during the rendering of document images. |
 | [isHarfBuzzNativeLibLoaded()](#isHarfBuzzNativeLibLoaded) | Returns `true` if HarfBuzz libraries is loaded. |
 | [isWinNativeLibLoaded()](#isWinNativeLibLoaded) | Returns `true` if WindowsNativeCall libraries is loaded. |
@@ -29,6 +30,7 @@ This class helps to set various options such as temporary folder for Aspose.Word
 | [loadWinNativeLib()](#loadWinNativeLib) | Sets to load and use WindowsNativeCall\_x86|\_x64.dll libraries. |
 | [setInterruptThreadIfImageExceptionThrown(boolean abortSavingIfImageExceptionThrown)](#setInterruptThreadIfImageExceptionThrown-boolean) | Sets the property that defines behavior when handling image exceptions. |
 | [setTmpDirectoryPath(String path)](#setTmpDirectoryPath-java.lang.String) | Specifies the path to the temporary directory of native libraries. |
+| [setUseFreeHep(boolean useFreeHep)](#setUseFreeHep-boolean) | Sets a value that determines whether FreeHEP is employed during the rendering of document images. |
 | [setUseJAIImageRendering(boolean useJAIImageRendering)](#setUseJAIImageRendering-boolean) | Sets a value that determines whether JAI (Java Advanced Imaging) is employed during the rendering of document images. |
 | [skipHarfBuzzNativeLib()](#skipHarfBuzzNativeLib) | Skip loading and use harfbuzz-shaping-engine-dll.dll libraries. |
 | [skipWinNativeLib()](#skipWinNativeLib) | Skip loading and use WindowsNativeCall\_x86|\_x64.dll libraries. |
@@ -64,6 +66,20 @@ Return the path to the temporary directory of native libraries.
 
 **Returns:**
 java.lang.String
+### getUseFreeHep() {#getUseFreeHep}
+```
+public static boolean getUseFreeHep()
+```
+
+
+Returns the current value of the property that controls FreeHEP library usage.
+
+**Remarks:**
+
+The default value is `false`.
+
+**Returns:**
+boolean - is the FreeHEP library should be used.
 ### getUseJAIImageRendering() {#getUseJAIImageRendering}
 ```
 public static boolean getUseJAIImageRendering()
@@ -148,6 +164,19 @@ Specifies the path to the temporary directory of native libraries.
 | Parameter | Type | Description |
 | --- | --- | --- |
 | path | java.lang.String | the path to the temporary directory of native libraries. |
+
+### setUseFreeHep(boolean useFreeHep) {#setUseFreeHep-boolean}
+```
+public static void setUseFreeHep(boolean useFreeHep)
+```
+
+
+Sets a value that determines whether FreeHEP is employed during the rendering of document images.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| useFreeHep | boolean | is it necessary to use FreeHEP. |
 
 ### setUseJAIImageRendering(boolean useJAIImageRendering) {#setUseJAIImageRendering-boolean}
 ```

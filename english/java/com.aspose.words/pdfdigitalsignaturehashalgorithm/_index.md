@@ -4,7 +4,7 @@ linktitle: PdfDigitalSignatureHashAlgorithm
 second_title: Aspose.Words for Java
 description: Specifies a digital hash algorithm used by a digital signature in Java.
 type: docs
-weight: 535
+weight: 537
 url: /java/com.aspose.words/pdfdigitalsignaturehashalgorithm/
 ---
 
@@ -51,6 +51,7 @@ Shows how to sign a generated PDF document.
 
 | Field | Description |
 | --- | --- |
+| [AUTO](#AUTO) | Automatically selects an appropriate hash algorithm based on the provided private key. |
 | [RIPE_MD_160](#RIPE-MD-160) | RIPEMD-160 hash algorithm. |
 | [SHA_256](#SHA-256) | SHA-256 hash algorithm. |
 | [SHA_384](#SHA-384) | SHA-384 hash algorithm. |
@@ -64,6 +65,14 @@ Shows how to sign a generated PDF document.
 | [getName(int pdfDigitalSignatureHashAlgorithm)](#getName-int) |  |
 | [getValues()](#getValues) |  |
 | [toString(int pdfDigitalSignatureHashAlgorithm)](#toString-int) |  |
+### AUTO {#AUTO}
+```
+public static int AUTO
+```
+
+
+Automatically selects an appropriate hash algorithm based on the provided private key.
+
 ### RIPE_MD_160 {#RIPE-MD-160}
 ```
 public static int RIPE_MD_160

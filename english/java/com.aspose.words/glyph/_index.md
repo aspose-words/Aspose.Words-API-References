@@ -4,7 +4,7 @@ linktitle: Glyph
 second_title: Aspose.Words for Java
 description: Represents a glyph in Java.
 type: docs
-weight: 362
+weight: 363
 url: /java/com.aspose.words/glyph/
 ---
 
@@ -25,7 +25,7 @@ Represents a glyph
 | Method | Description |
 | --- | --- |
 | [deepClone()](#deepClone) | Returns a clone of this instance. |
-| [getAdditionalAdvance()](#getAdditionalAdvance) |  |
+| [getAdditionalAdvance()](#getAdditionalAdvance) | Additional advance width which may be used to adjust placement for the subsequent glyph. |
 | [getAdvance()](#getAdvance) | Advance width indicating placement for the subsequent glyph. |
 | [getAdvanceOffset()](#getAdvanceOffset) | Horizontal (x) offset relative to glyph position. |
 | [getAscenderOffset()](#getAscenderOffset) | Vertical (y) offset relative to glyph position. |
@@ -63,10 +63,10 @@ public short getAdditionalAdvance()
 ```
 
 
-
+Additional advance width which may be used to adjust placement for the subsequent glyph.
 
 **Returns:**
-short
+short - The corresponding  short  value.
 ### getAdvance() {#getAdvance}
 ```
 public short getAdvance()

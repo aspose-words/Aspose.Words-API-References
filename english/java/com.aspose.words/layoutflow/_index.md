@@ -2,9 +2,9 @@
 title: LayoutFlow
 linktitle: LayoutFlow
 second_title: Aspose.Words for Java
-description: Determines the flow of the text layout in a textbox in Java.
+description: Determines the flow of the text layout in a text box in Java.
 type: docs
-weight: 421
+weight: 422
 url: /java/com.aspose.words/layoutflow/
 ---
 
@@ -14,7 +14,7 @@ java.lang.Object
 public class LayoutFlow
 ```
 
-Determines the flow of the text layout in a textbox.
+Determines the flow of the text layout in a text box.
 
  **Examples:** 
 

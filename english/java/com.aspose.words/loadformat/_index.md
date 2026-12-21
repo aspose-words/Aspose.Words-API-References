@@ -4,7 +4,7 @@ linktitle: LoadFormat
 second_title: Aspose.Words for Java
 description: Indicates the format of the document that is to be loaded in Java.
 type: docs
-weight: 437
+weight: 438
 url: /java/com.aspose.words/loadformat/
 ---
 
@@ -122,6 +122,7 @@ Shows how to specify a base URI when opening an html document.
 | [FLAT_OPC_TEMPLATE](#FLAT-OPC-TEMPLATE) | Office Open XML WordprocessingML Template (macro-free) stored in a flat XML file instead of a ZIP package. |
 | [FLAT_OPC_TEMPLATE_MACRO_ENABLED](#FLAT-OPC-TEMPLATE-MACRO-ENABLED) | Office Open XML WordprocessingML Macro-Enabled Template stored in a flat XML file instead of a ZIP package. |
 | [HTML](#HTML) | HTML format. |
+| [HWP](#HWP) | Hancom Hangul (HWP 5.0) binary document. |
 | [MARKDOWN](#MARKDOWN) | Markdown text document. |
 | [MHTML](#MHTML) | MHTML (Web archive) format. |
 | [MOBI](#MOBI) | MOBI format. |
@@ -133,6 +134,7 @@ Shows how to specify a base URI when opening an html document.
 | [TEXT](#TEXT) | Plain Text. |
 | [UNKNOWN](#UNKNOWN) | Unrecognized format, cannot be loaded by Aspose.Words. |
 | [WORD_ML](#WORD-ML) | Microsoft Word 2003 WordprocessingML format. |
+| [WORD_PERFECT](#WORD-PERFECT) | WordPerfect 6.x or later document. |
 | [XML](#XML) | XML document. |
 | [length](#length) |  |
 ## Methods
@@ -271,6 +273,14 @@ public static int HTML
 
 HTML format.
 
+### HWP {#HWP}
+```
+public static int HWP
+```
+
+
+Hancom Hangul (HWP 5.0) binary document. Load only.
+
 ### MARKDOWN {#MARKDOWN}
 ```
 public static int MARKDOWN
@@ -358,6 +368,14 @@ public static int WORD_ML
 
 
 Microsoft Word 2003 WordprocessingML format.
+
+### WORD_PERFECT {#WORD-PERFECT}
+```
+public static int WORD_PERFECT
+```
+
+
+WordPerfect 6.x or later document.
 
 ### XML {#XML}
 ```

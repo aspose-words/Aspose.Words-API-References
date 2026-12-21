@@ -4,7 +4,7 @@ linktitle: MailMergerContext
 second_title: Aspose.Words for Java
 description: Mail merge context in Java.
 type: docs
-weight: 450
+weight: 451
 url: /java/com.aspose.words/mailmergercontext/
 ---
 

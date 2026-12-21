@@ -165,6 +165,9 @@ Shows how to create and use a paragraph style with list formatting.
 | [getSuperscript()](#getSuperscript) | True if the font is formatted as superscript. |
 | [getTextEffect()](#getTextEffect) | Gets the font animation effect. |
 | [getTextureAlignment()](#getTextureAlignment) |  |
+| [getTextureHorizontalScale()](#getTextureHorizontalScale) |  |
+| [getTextureTile()](#getTextureTile) |  |
+| [getTextureVerticalScale()](#getTextureVerticalScale) |  |
 | [getThemeColor()](#getThemeColor) | Gets the theme color in the applied color scheme that is associated with this [Font](../../com.aspose.words/font/) object. |
 | [getThemeFont()](#getThemeFont) | Gets the theme font in the applied font scheme that is associated with this [Font](../../com.aspose.words/font/) object. |
 | [getThemeFontAscii()](#getThemeFontAscii) | Gets the theme font used for Latin text (characters with character codes from 0 (zero) through 127) in the applied font scheme that is associated with this [Font](../../com.aspose.words/font/) object. |
@@ -235,6 +238,8 @@ Shows how to create and use a paragraph style with list formatting.
 | [setSuperscript(boolean value)](#setSuperscript-boolean) | True if the font is formatted as superscript. |
 | [setTextEffect(int value)](#setTextEffect-int) | Sets the font animation effect. |
 | [setTextureAlignment(int value)](#setTextureAlignment-int) |  |
+| [setTextureHorizontalScale(double value)](#setTextureHorizontalScale-double) |  |
+| [setTextureVerticalScale(double value)](#setTextureVerticalScale-double) |  |
 | [setThemeColor(int value)](#setThemeColor-int) | Sets the theme color in the applied color scheme that is associated with this [Font](../../com.aspose.words/font/) object. |
 | [setThemeFont(int value)](#setThemeFont-int) | Sets the theme font in the applied font scheme that is associated with this [Font](../../com.aspose.words/font/) object. |
 | [setThemeFontAscii(int value)](#setThemeFontAscii-int) | Sets the theme font used for Latin text (characters with character codes from 0 (zero) through 127) in the applied font scheme that is associated with this [Font](../../com.aspose.words/font/) object. |
@@ -2485,6 +2490,36 @@ public int getTextureAlignment()
 
 **Returns:**
 int
+### getTextureHorizontalScale() {#getTextureHorizontalScale}
+```
+public double getTextureHorizontalScale()
+```
+
+
+
+
+**Returns:**
+double
+### getTextureTile() {#getTextureTile}
+```
+public boolean getTextureTile()
+```
+
+
+
+
+**Returns:**
+boolean
+### getTextureVerticalScale() {#getTextureVerticalScale}
+```
+public double getTextureVerticalScale()
+```
+
+
+
+
+**Returns:**
+double
 ### getThemeColor() {#getThemeColor}
 ```
 public int getThemeColor()
@@ -5352,6 +5387,32 @@ public void setTextureAlignment(int value)
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int |  |
+
+### setTextureHorizontalScale(double value) {#setTextureHorizontalScale-double}
+```
+public void setTextureHorizontalScale(double value)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double |  |
+
+### setTextureVerticalScale(double value) {#setTextureVerticalScale-double}
+```
+public void setTextureVerticalScale(double value)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double |  |
 
 ### setThemeColor(int value) {#setThemeColor-int}
 ```

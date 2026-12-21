@@ -4,7 +4,7 @@ linktitle: SplitterContext
 second_title: Aspose.Words for Java
 description: Document splitter context in Java.
 type: docs
-weight: 635
+weight: 638
 url: /java/com.aspose.words/splittercontext/
 ---
 

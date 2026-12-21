@@ -4,7 +4,7 @@ linktitle: RevisionOptions
 second_title: Aspose.Words for Java
 description: Allows to control how document revisions are handled during layout process in Java.
 type: docs
-weight: 587
+weight: 589
 url: /java/com.aspose.words/revisionoptions/
 ---
 
@@ -104,7 +104,7 @@ Allows to specify the color to be used for comments. Default value is [RevisionC
 
  **Remarks:** 
 
-If set this property to [RevisionColor.BY\_AUTHOR](../../com.aspose.words/revisioncolor/\#BY-AUTHOR) or [RevisionColor.NO\_HIGHLIGHT](../../com.aspose.words/revisioncolor/\#NO-HIGHLIGHT) values, as the result this property will be set to default color.
+If this property is set to [RevisionColor.NO\_HIGHLIGHT](../../com.aspose.words/revisioncolor/\#NO-HIGHLIGHT), the default color will be used for comments.
 
  **Examples:** 
 
@@ -1019,7 +1019,7 @@ Allows to specify the color to be used for comments. Default value is [RevisionC
 
  **Remarks:** 
 
-If set this property to [RevisionColor.BY\_AUTHOR](../../com.aspose.words/revisioncolor/\#BY-AUTHOR) or [RevisionColor.NO\_HIGHLIGHT](../../com.aspose.words/revisioncolor/\#NO-HIGHLIGHT) values, as the result this property will be set to default color.
+If this property is set to [RevisionColor.NO\_HIGHLIGHT](../../com.aspose.words/revisioncolor/\#NO-HIGHLIGHT), the default color will be used for comments.
 
  **Examples:** 
 
