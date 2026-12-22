@@ -13,7 +13,7 @@ url: /cpp/aspose.words.drawing/fill/get_texturetile/
 Returns True if the current fill is a tile texture fill.
 
 ```cpp
-_Bool Aspose::Words::Drawing::Fill::get_TextureTile()
+bool Aspose::Words::Drawing::Fill::get_TextureTile()
 ```
 
 ## Examples

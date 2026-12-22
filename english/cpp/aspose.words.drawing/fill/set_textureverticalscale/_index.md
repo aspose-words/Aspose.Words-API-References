@@ -46,6 +46,8 @@ doc->Save(get_ArtifactsDir() + u"Shape.TextureTile.docx", saveOptions);
 ```
 ## See Also
 
+* [get_TextureVerticalScale](../get_textureverticalscale/)
+
 * Class [Fill](../)
 * Namespace [Aspose::Words::Drawing](../../)
 * Library [Aspose.Words for C++](../../../)

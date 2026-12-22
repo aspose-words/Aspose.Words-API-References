@@ -74,6 +74,8 @@ doc->Save(get_ArtifactsDir() + u"CleanupOptions.SymbolicFonts.docx");
 ```
 ## See Also
 
+* [get_SymbolicFonts](../get_symbolicfonts/)
+
 * Class [CleanupOptions](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

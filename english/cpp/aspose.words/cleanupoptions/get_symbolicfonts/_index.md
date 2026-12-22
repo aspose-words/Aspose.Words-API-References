@@ -13,7 +13,7 @@ url: /cpp/aspose.words/cleanupoptions/get_symbolicfonts/
 Specifies that symbolic fonts (Symbol, Wingdings, etc...) should be replaced using appropriate Unicode fonts. Default value is **false**.
 
 ```cpp
-_Bool Aspose::Words::CleanupOptions::get_SymbolicFonts() const
+bool Aspose::Words::CleanupOptions::get_SymbolicFonts() const
 ```
 
 ## Examples
