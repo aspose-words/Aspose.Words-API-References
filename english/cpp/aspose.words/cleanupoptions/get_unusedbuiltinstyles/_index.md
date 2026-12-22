@@ -2,7 +2,7 @@
 title: Aspose::Words::CleanupOptions::get_UnusedBuiltinStyles method
 linktitle: get_UnusedBuiltinStyles
 second_title: Aspose.Words for C++ API Reference
-description: 'Aspose::Words::CleanupOptions::get_UnusedBuiltinStyles method. Specifies that unused BuiltIn styles should be removed from document in C++.'
+description: 'Aspose::Words::CleanupOptions::get_UnusedBuiltinStyles method. Specifies that unused BuiltIn styles should be removed from document. Default value is false in C++.'
 type: docs
 weight: 4000
 url: /cpp/aspose.words/cleanupoptions/get_unusedbuiltinstyles/
@@ -10,7 +10,7 @@ url: /cpp/aspose.words/cleanupoptions/get_unusedbuiltinstyles/
 ## CleanupOptions::get_UnusedBuiltinStyles method
 
 
-Specifies that unused [BuiltIn](../../style/get_builtin/) styles should be removed from document.
+Specifies that unused [BuiltIn](../../style/get_builtin/) styles should be removed from document. Default value is **false**.
 
 ```cpp
 bool Aspose::Words::CleanupOptions::get_UnusedBuiltinStyles() const
