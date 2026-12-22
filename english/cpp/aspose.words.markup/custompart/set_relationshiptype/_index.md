@@ -64,8 +64,6 @@ ASSERT_EQ(doc->get_PackageCustomParts()->get_Count(), 0);
 ```
 ## See Also
 
-* [get_RelationshipType](../get_relationshiptype/)
-
 * Class [CustomPart](../)
 * Namespace [Aspose::Words::Markup](../../)
 * Library [Aspose.Words for C++](../../../)

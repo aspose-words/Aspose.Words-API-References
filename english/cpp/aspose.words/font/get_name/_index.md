@@ -25,7 +25,7 @@ When setting, sets [NameAscii](../get_nameascii/), [NameBi](../get_namebi/), [Na
 ## Examples
 
 
-Shows how to insert formatted text using [DocumentBuilder](../../documentbuilder/).
+Shows how to insert formatted text using DocumentBuilder.
 
 ```cpp
 auto doc = System::MakeObject<Aspose::Words::Document>();

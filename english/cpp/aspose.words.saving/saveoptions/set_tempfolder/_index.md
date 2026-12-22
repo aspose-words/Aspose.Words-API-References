@@ -54,8 +54,6 @@ ASSERT_EQ(System::IO::Directory::GetFiles(options->get_TempFolder())->get_Length
 
 ## See Also
 
-* [get_TempFolder](../get_tempfolder/)
-
 * Class [SaveOptions](../)
 * Namespace [Aspose::Words::Saving](../../)
 * Library [Aspose.Words for C++](../../../)

@@ -58,8 +58,6 @@ if (doc->get_Watermark()->get_Type() == WatermarkType::Text)
 
 ## See Also
 
-* [get_FontSize](../get_fontsize/)
-
 * Class [TextWatermarkOptions](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

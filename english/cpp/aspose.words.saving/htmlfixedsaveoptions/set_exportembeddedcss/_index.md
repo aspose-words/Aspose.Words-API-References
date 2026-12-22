@@ -49,8 +49,6 @@ else
 ```
 ## See Also
 
-* [get_ExportEmbeddedCss](../get_exportembeddedcss/)
-
 * Class [HtmlFixedSaveOptions](../)
 * Namespace [Aspose::Words::Saving](../../)
 * Library [Aspose.Words for C++](../../../)

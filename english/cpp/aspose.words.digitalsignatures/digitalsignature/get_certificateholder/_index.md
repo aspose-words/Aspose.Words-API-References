@@ -59,7 +59,6 @@ ASSERT_EQ(signedDoc->get_DigitalSignatures()->idx_get(0)->get_SubjectName(), u"C
 ```
 ## See Also
 
-* Class [CertificateHolder](../../certificateholder/)
 * Class [DigitalSignature](../)
 * Namespace [Aspose::Words::DigitalSignatures](../../)
 * Library [Aspose.Words for C++](../../../)

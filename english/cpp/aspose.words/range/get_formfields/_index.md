@@ -18,7 +18,6 @@ System::SharedPtr<Aspose::Words::Fields::FormFieldCollection> Aspose::Words::Ran
 
 ## See Also
 
-* Class [FormFieldCollection](../../../aspose.words.fields/formfieldcollection/)
 * Class [Range](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

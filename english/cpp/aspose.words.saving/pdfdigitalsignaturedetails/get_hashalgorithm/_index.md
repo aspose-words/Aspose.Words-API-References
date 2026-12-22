@@ -18,10 +18,9 @@ Aspose::Words::Saving::PdfDigitalSignatureHashAlgorithm Aspose::Words::Saving::P
 
 ## Remarks
 
-The default value is the SHA-256 algorithm.
+The default value is [Auto](../../pdfdigitalsignaturehashalgorithm/).
 ## See Also
 
-* Enum [PdfDigitalSignatureHashAlgorithm](../../pdfdigitalsignaturehashalgorithm/)
 * Class [PdfDigitalSignatureDetails](../)
 * Namespace [Aspose::Words::Saving](../../)
 * Library [Aspose.Words for C++](../../../)

@@ -23,7 +23,7 @@ Use this property to access and modify formatting individual to each level of th
 ## Examples
 
 
-Shows how to apply custom list formatting to paragraphs when using [DocumentBuilder](../../../aspose.words/documentbuilder/).
+Shows how to apply custom list formatting to paragraphs when using DocumentBuilder.
 
 ```cpp
 auto doc = System::MakeObject<Aspose::Words::Document>();
@@ -78,7 +78,6 @@ builder->get_Document()->Save(get_ArtifactsDir() + u"Lists.CreateCustomList.docx
 ```
 ## See Also
 
-* Class [ListLevelCollection](../../listlevelcollection/)
 * Class [List](../)
 * Namespace [Aspose::Words::Lists](../../)
 * Library [Aspose.Words for C++](../../../)

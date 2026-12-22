@@ -13,7 +13,7 @@ url: /cpp/aspose.words/pagesetup/get_bordersurroundsfooter/
 Specifies whether the page border includes or excludes the footer.
 
 ```cpp
-bool Aspose::Words::PageSetup::get_BorderSurroundsFooter()
+_Bool Aspose::Words::PageSetup::get_BorderSurroundsFooter()
 ```
 
 ## Remarks

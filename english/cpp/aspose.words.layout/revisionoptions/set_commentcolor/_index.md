@@ -18,7 +18,7 @@ void Aspose::Words::Layout::RevisionOptions::set_CommentColor(Aspose::Words::Lay
 
 ## Remarks
 
- If set this property to [ByAuthor](../../revisioncolor/) or [NoHighlight](../../revisioncolor/) values, as the result this property will be set to default color.
+ If this property is set to [NoHighlight](../../revisioncolor/), the default color will be used for comments.
 ## Examples
 
 
@@ -67,11 +67,33 @@ revisionOptions->set_CommentColor(RevisionColor::BrightGreen);
 // These features are only applicable to formats such as .pdf or .jpg.
 doc->Save(get_ArtifactsDir() + u"Revision.RevisionOptions.pdf");
 ```
+
+Shows how to render comments of each author in a different color.
+
+```cpp
+auto doc = System::MakeObject<Aspose::Words::Document>();
+auto builder = System::MakeObject<Aspose::Words::DocumentBuilder>(doc);
+
+builder->Write(u"Hello world!");
+auto comment = System::MakeObject<Aspose::Words::Comment>(doc, u"John Doe", u"J.D.", System::DateTime::get_Now());
+comment->SetText(u"Comment from John.");
+builder->get_CurrentParagraph()->AppendChild<System::SharedPtr<Aspose::Words::Comment>>(comment);
+
+builder->Writeln();
+builder->Write(u"Hello again!");
+comment = System::MakeObject<Aspose::Words::Comment>(doc, u"Jane Doe", u"J.D.", System::DateTime::get_Now());
+comment->SetText(u"Comment from Jane.");
+builder->get_CurrentParagraph()->AppendChild<System::SharedPtr<Aspose::Words::Comment>>(comment);
+
+// Similar to Microsoft Word, the "ByAuthor" color affects regular comments as well as revision comments.
+// Comment balloons of different authors are rendered in different colors.
+doc->get_LayoutOptions()->get_RevisionOptions()->set_CommentColor(RevisionColor::ByAuthor);
+
+// This option is only applicable to formats such as .pdf or .jpg.
+doc->Save(get_ArtifactsDir() + u"Revision.CommentColorByAuthor.pdf");
+```
 ## See Also
 
-* [get_CommentColor](../get_commentcolor/)
-
-* Enum [RevisionColor](../../revisioncolor/)
 * Class [RevisionOptions](../)
 * Namespace [Aspose::Words::Layout](../../)
 * Library [Aspose.Words for C++](../../../)

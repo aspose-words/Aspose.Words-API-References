@@ -33,8 +33,6 @@ doc->Save(get_ArtifactsDir() + u"ParagraphFormat.AsianTypographyProperties.docx"
 ```
 ## See Also
 
-* [get_HangingPunctuation](../get_hangingpunctuation/)
-
 * Class [ParagraphFormat](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

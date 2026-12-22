@@ -51,8 +51,6 @@ doc->Save(get_ArtifactsDir() + u"DocumentProperties.Origin.docx");
 ```
 ## See Also
 
-* [get_NameOfApplication](../get_nameofapplication/)
-
 * Class [BuiltInDocumentProperties](../)
 * Namespace [Aspose::Words::Properties](../../)
 * Library [Aspose.Words for C++](../../../)

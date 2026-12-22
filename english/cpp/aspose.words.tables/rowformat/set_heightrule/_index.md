@@ -19,7 +19,7 @@ void Aspose::Words::Tables::RowFormat::set_HeightRule(Aspose::Words::HeightRule 
 ## Examples
 
 
-Shows how to create a formatted table using [DocumentBuilder](../../../aspose.words/documentbuilder/).
+Shows how to create a formatted table using DocumentBuilder.
 
 ```cpp
 auto doc = System::MakeObject<Aspose::Words::Document>();
@@ -110,9 +110,6 @@ doc->Save(get_ArtifactsDir() + u"DocumentBuilder.SetRowFormatting.docx");
 ```
 ## See Also
 
-* [get_HeightRule](../get_heightrule/)
-
-* Enum [HeightRule](../../../aspose.words/heightrule/)
 * Class [RowFormat](../)
 * Namespace [Aspose::Words::Tables](../../)
 * Library [Aspose.Words for C++](../../../)

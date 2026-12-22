@@ -49,7 +49,6 @@ doc->Save(get_ArtifactsDir() + u"PageSetup.ClearFormatting.docx");
 ```
 ## See Also
 
-* Enum [PageVerticalAlignment](../../pageverticalalignment/)
 * Class [PageSetup](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

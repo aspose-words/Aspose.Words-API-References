@@ -13,7 +13,7 @@ url: /cpp/aspose.words/subdocument/accept/
 Accepts a visitor.
 
 ```cpp
-bool Aspose::Words::SubDocument::Accept(System::SharedPtr<Aspose::Words::DocumentVisitor> visitor) override
+_Bool Aspose::Words::SubDocument::Accept(System::SharedPtr<Aspose::Words::DocumentVisitor> visitor) override
 ```
 
 
@@ -32,7 +32,6 @@ Enumerates over this node and all of its children. Each node calls a correspondi
 For more info see the Visitor design pattern.
 ## See Also
 
-* Class [DocumentVisitor](../../documentvisitor/)
 * Class [SubDocument](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

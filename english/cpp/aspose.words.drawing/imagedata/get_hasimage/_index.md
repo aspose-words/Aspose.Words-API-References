@@ -13,7 +13,7 @@ url: /cpp/aspose.words.drawing/imagedata/get_hasimage/
 Returns **true** if the shape has image bytes or links an image.
 
 ```cpp
-bool Aspose::Words::Drawing::ImageData::get_HasImage()
+_Bool Aspose::Words::Drawing::ImageData::get_HasImage()
 ```
 
 ## See Also

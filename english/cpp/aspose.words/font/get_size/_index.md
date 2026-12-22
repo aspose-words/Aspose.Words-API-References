@@ -19,7 +19,7 @@ double Aspose::Words::Font::get_Size()
 ## Examples
 
 
-Shows how to insert formatted text using [DocumentBuilder](../../documentbuilder/).
+Shows how to insert formatted text using DocumentBuilder.
 
 ```cpp
 auto doc = System::MakeObject<Aspose::Words::Document>();

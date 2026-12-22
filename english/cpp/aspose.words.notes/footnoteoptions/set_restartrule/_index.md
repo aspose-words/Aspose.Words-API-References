@@ -70,9 +70,6 @@ doc->Save(get_ArtifactsDir() + u"InlineStory.NumberingRule.docx");
 ```
 ## See Also
 
-* [get_RestartRule](../get_restartrule/)
-
-* Enum [FootnoteNumberingRule](../../footnotenumberingrule/)
 * Class [FootnoteOptions](../)
 * Namespace [Aspose::Words::Notes](../../)
 * Library [Aspose.Words for C++](../../../)

@@ -56,7 +56,6 @@ doc->Save(get_ArtifactsDir() + u"Charts.SecondaryAxis.docx");
 ```
 ## See Also
 
-* Enum [AxisGroup](../../axisgroup/)
 * Class [ChartSeriesGroup](../)
 * Namespace [Aspose::Words::Drawing::Charts](../../)
 * Library [Aspose.Words for C++](../../../)

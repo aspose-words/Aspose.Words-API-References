@@ -13,7 +13,7 @@ url: /cpp/aspose.words.markup/structureddocumenttag/get_multiline/
 Specifies whether this SDT allows multiple lines of text.
 
 ```cpp
-bool Aspose::Words::Markup::StructuredDocumentTag::get_Multiline()
+_Bool Aspose::Words::Markup::StructuredDocumentTag::get_Multiline()
 ```
 
 ## Remarks

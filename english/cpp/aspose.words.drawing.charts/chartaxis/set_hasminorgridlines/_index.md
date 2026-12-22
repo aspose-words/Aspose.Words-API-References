@@ -67,8 +67,6 @@ doc->Save(get_ArtifactsDir() + u"Charts.DateTimeValues.docx");
 ```
 ## See Also
 
-* [get_HasMinorGridlines](../get_hasminorgridlines/)
-
 * Class [ChartAxis](../)
 * Namespace [Aspose::Words::Drawing::Charts](../../)
 * Library [Aspose.Words for C++](../../../)

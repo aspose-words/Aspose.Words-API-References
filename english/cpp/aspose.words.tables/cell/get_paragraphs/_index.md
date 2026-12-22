@@ -44,7 +44,6 @@ doc->Save(get_ArtifactsDir() + u"Table.KeepTableTogether.docx");
 ```
 ## See Also
 
-* Class [ParagraphCollection](../../../aspose.words/paragraphcollection/)
 * Class [Cell](../)
 * Namespace [Aspose::Words::Tables](../../)
 * Library [Aspose.Words for C++](../../../)

@@ -53,7 +53,6 @@ doc->Save(get_ArtifactsDir() + u"Charts.MarkerFormatting.docx");
 ```
 ## See Also
 
-* Class [Stroke](../../../aspose.words.drawing/stroke/)
 * Class [ChartFormat](../)
 * Namespace [Aspose::Words::Drawing::Charts](../../)
 * Library [Aspose.Words for C++](../../../)

@@ -73,7 +73,6 @@ doc->Save(get_ArtifactsDir() + u"DocumentBuilder.InsertTableWithStyle.docx");
 ```
 ## See Also
 
-* Enum [AutoFitBehavior](../../autofitbehavior/)
 * Class [Table](../)
 * Namespace [Aspose::Words::Tables](../../)
 * Library [Aspose.Words for C++](../../../)

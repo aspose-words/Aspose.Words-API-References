@@ -69,8 +69,6 @@ doc->Save(get_ArtifactsDir() + u"InlineStory.StartNumber.docx");
 ```
 ## See Also
 
-* [get_StartNumber](../get_startnumber/)
-
 * Class [EndnoteOptions](../)
 * Namespace [Aspose::Words::Notes](../../)
 * Library [Aspose.Words for C++](../../../)

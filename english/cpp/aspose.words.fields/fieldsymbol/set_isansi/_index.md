@@ -71,8 +71,6 @@ doc->Save(get_ArtifactsDir() + u"Field.SYMBOL.docx");
 ```
 ## See Also
 
-* [get_IsAnsi](../get_isansi/)
-
 * Class [FieldSymbol](../)
 * Namespace [Aspose::Words::Fields](../../)
 * Library [Aspose.Words for C++](../../../)

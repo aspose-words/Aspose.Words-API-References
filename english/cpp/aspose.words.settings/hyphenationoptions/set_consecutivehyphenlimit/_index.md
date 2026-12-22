@@ -43,8 +43,6 @@ doc->Save(get_ArtifactsDir() + u"Document.HyphenationOptions.docx");
 ```
 ## See Also
 
-* [get_ConsecutiveHyphenLimit](../get_consecutivehyphenlimit/)
-
 * Class [HyphenationOptions](../)
 * Namespace [Aspose::Words::Settings](../../)
 * Library [Aspose.Words for C++](../../../)

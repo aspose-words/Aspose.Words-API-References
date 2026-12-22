@@ -13,7 +13,7 @@ url: /cpp/aspose.words.settings/compatibilityoptions/get_suppressbottomspacing/
 Ignore Exact Line Height for Last Line on Page.
 
 ```cpp
-bool Aspose::Words::Settings::CompatibilityOptions::get_SuppressBottomSpacing()
+_Bool Aspose::Words::Settings::CompatibilityOptions::get_SuppressBottomSpacing()
 ```
 
 ## See Also

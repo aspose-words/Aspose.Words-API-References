@@ -13,7 +13,7 @@ url: /cpp/aspose.words/compositenode/get_haschildnodes/
 Returns **true** if this node has any child nodes.
 
 ```cpp
-bool Aspose::Words::CompositeNode::get_HasChildNodes()
+_Bool Aspose::Words::CompositeNode::get_HasChildNodes()
 ```
 
 ## Examples

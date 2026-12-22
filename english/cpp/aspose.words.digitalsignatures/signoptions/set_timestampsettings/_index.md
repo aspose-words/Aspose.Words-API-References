@@ -22,7 +22,7 @@ void Aspose::Words::DigitalSignatures::SignOptions::set_TimestampSettings(const 
 ## Examples
 
 
-Shows how to sign a document with timestamping using [DigitalSignatureUtil](../../digitalsignatureutil/).
+Shows how to sign a document with timestamping using DigitalSignatureUtil.
 
 ```cpp
 auto signOptions = System::MakeObject<Aspose::Words::DigitalSignatures::SignOptions>();
@@ -51,9 +51,6 @@ ASPOSE_ASSERT_EQ(signOptions->get_TimestampSettings()->get_Timeout().get_TotalSe
 ```
 ## See Also
 
-* [get_TimestampSettings](../get_timestampsettings/)
-
-* Class [DigitalSignatureTimestampSettings](../../digitalsignaturetimestampsettings/)
 * Class [SignOptions](../)
 * Namespace [Aspose::Words::DigitalSignatures](../../)
 * Library [Aspose.Words for C++](../../../)

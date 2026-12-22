@@ -35,7 +35,6 @@ doc->Save(get_ArtifactsDir() + u"Font.SparklingText.doc");
 ```
 ## See Also
 
-* Enum [TextEffect](../../texteffect/)
 * Class [Font](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

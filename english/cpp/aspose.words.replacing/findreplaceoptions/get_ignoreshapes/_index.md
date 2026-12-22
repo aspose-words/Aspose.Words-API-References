@@ -15,7 +15,7 @@ Gets or sets a boolean value indicating either to ignore shapes within a text.
 The default value is **false**.
 
 ```cpp
-bool Aspose::Words::Replacing::FindReplaceOptions::get_IgnoreShapes() const
+_Bool Aspose::Words::Replacing::FindReplaceOptions::get_IgnoreShapes() const
 ```
 
 ## Examples

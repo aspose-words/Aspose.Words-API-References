@@ -23,11 +23,13 @@ class CleanupOptions : public System::Object
 | --- | --- |
 | [CleanupOptions](./cleanupoptions/)() |  |
 | [get_DuplicateStyle](./get_duplicatestyle/)() const | Gets/sets a flag indicating whether duplicate styles should be removed from document. Default value is **false**. |
-| [get_UnusedBuiltinStyles](./get_unusedbuiltinstyles/)() const | Specifies that unused [BuiltIn](../style/get_builtin/) styles should be removed from document. |
+| [get_SymbolicFonts](./get_symbolicfonts/)() const | Specifies that symbolic fonts (Symbol, Wingdings, etc...) should be replaced using appropriate Unicode fonts. Default value is **false**. |
+| [get_UnusedBuiltinStyles](./get_unusedbuiltinstyles/)() const | Specifies that unused [BuiltIn](../style/get_builtin/) styles should be removed from document. Default value is **false**. |
 | [get_UnusedLists](./get_unusedlists/)() const | Specifies whether unused list and list definitions should be removed from document. Default value is **true**. |
 | [get_UnusedStyles](./get_unusedstyles/)() const | Specifies whether unused styles should be removed from document. Default value is **true**. |
 | [set_DuplicateStyle](./set_duplicatestyle/)(bool) | Gets/sets a flag indicating whether duplicate styles should be removed from document. Default value is **false**. |
-| [set_UnusedBuiltinStyles](./set_unusedbuiltinstyles/)(bool) | Specifies that unused [BuiltIn](../style/get_builtin/) styles should be removed from document. |
+| [set_SymbolicFonts](./set_symbolicfonts/)(bool) | Specifies that symbolic fonts (Symbol, Wingdings, etc...) should be replaced using appropriate Unicode fonts. Default value is **false**. |
+| [set_UnusedBuiltinStyles](./set_unusedbuiltinstyles/)(bool) | Specifies that unused [BuiltIn](../style/get_builtin/) styles should be removed from document. Default value is **false**. |
 | [set_UnusedLists](./set_unusedlists/)(bool) | Specifies whether unused list and list definitions should be removed from document. Default value is **true**. |
 | [set_UnusedStyles](./set_unusedstyles/)(bool) | Specifies whether unused styles should be removed from document. Default value is **true**. |
 ## Examples

@@ -13,7 +13,7 @@ url: /cpp/aspose.words.settings/compatibilityoptions/get_layoutrawtablewidth/
 Ignore Space Before Table When Deciding If Table Should Wrap Floating Object.
 
 ```cpp
-bool Aspose::Words::Settings::CompatibilityOptions::get_LayoutRawTableWidth()
+_Bool Aspose::Words::Settings::CompatibilityOptions::get_LayoutRawTableWidth()
 ```
 
 ## See Also

@@ -51,7 +51,6 @@ doc->Save(get_ArtifactsDir() + u"Table.SetOutlineBorders.docx");
 ```
 ## See Also
 
-* Enum [TextureIndex](../../../aspose.words/textureindex/)
 * Class [Table](../)
 * Namespace [Aspose::Words::Tables](../../)
 * Library [Aspose.Words for C++](../../../)

@@ -45,8 +45,6 @@ doc->Save(get_ArtifactsDir() + u"Font.Caps.docx");
 ```
 ## See Also
 
-* [get_AllCaps](../get_allcaps/)
-
 * Class [Font](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

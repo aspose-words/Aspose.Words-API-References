@@ -13,7 +13,7 @@ url: /cpp/aspose.words.settings/compatibilityoptions/get_donotusehtmlparagraphau
 Use Fixed Paragraph Spacing for HTML Auto Setting.
 
 ```cpp
-bool Aspose::Words::Settings::CompatibilityOptions::get_DoNotUseHTMLParagraphAutoSpacing()
+_Bool Aspose::Words::Settings::CompatibilityOptions::get_DoNotUseHTMLParagraphAutoSpacing()
 ```
 
 ## See Also

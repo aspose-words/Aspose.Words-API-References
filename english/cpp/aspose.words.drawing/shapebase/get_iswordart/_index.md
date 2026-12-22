@@ -13,12 +13,12 @@ url: /cpp/aspose.words.drawing/shapebase/get_iswordart/
 Returns **true** if this shape is a WordArt object.
 
 ```cpp
-bool Aspose::Words::Drawing::ShapeBase::get_IsWordArt()
+_Bool Aspose::Words::Drawing::ShapeBase::get_IsWordArt()
 ```
 
 ## Remarks
 
- Works till 2007 compatibility mode. In 2010 and higher compatibility mode WordArt is just a [TextBox](../../textbox/) with fancy fonts. 
+ Works till 2007 compatibility mode. In 2010 and higher compatibility mode WordArt is just a TextBox with fancy fonts. 
 ## See Also
 
 * Class [ShapeBase](../)

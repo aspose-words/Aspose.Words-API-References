@@ -46,8 +46,6 @@ doc->Save(get_ArtifactsDir() + u"Field.SET.REF.docx");
 ```
 ## See Also
 
-* [get_BookmarkName](../get_bookmarkname/)
-
 * Class [FieldRef](../)
 * Namespace [Aspose::Words::Fields](../../)
 * Library [Aspose.Words for C++](../../../)

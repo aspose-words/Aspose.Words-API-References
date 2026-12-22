@@ -60,7 +60,6 @@ editableRange->Remove();
 ```
 ## See Also
 
-* Class [EditableRangeStart](../../editablerangestart/)
 * Class [EditableRange](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

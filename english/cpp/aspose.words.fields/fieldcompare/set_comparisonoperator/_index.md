@@ -53,8 +53,6 @@ doc->Save(get_ArtifactsDir() + u"Field.COMPARE.docx");
 ```
 ## See Also
 
-* [get_ComparisonOperator](../get_comparisonoperator/)
-
 * Class [FieldCompare](../)
 * Namespace [Aspose::Words::Fields](../../)
 * Library [Aspose.Words for C++](../../../)

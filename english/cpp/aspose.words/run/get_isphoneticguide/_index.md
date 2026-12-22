@@ -13,7 +13,7 @@ url: /cpp/aspose.words/run/get_isphoneticguide/
 Gets a boolean value indicating either the run is a phonetic guide.
 
 ```cpp
-bool Aspose::Words::Run::get_IsPhoneticGuide()
+_Bool Aspose::Words::Run::get_IsPhoneticGuide()
 ```
 
 ## Examples

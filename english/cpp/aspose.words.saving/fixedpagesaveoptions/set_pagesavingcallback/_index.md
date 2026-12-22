@@ -18,9 +18,6 @@ void Aspose::Words::Saving::FixedPageSaveOptions::set_PageSavingCallback(const S
 
 ## See Also
 
-* [get_PageSavingCallback](../get_pagesavingcallback/)
-
-* Interface [IPageSavingCallback](../../ipagesavingcallback/)
 * Class [FixedPageSaveOptions](../)
 * Namespace [Aspose::Words::Saving](../../)
 * Library [Aspose.Words for C++](../../../)

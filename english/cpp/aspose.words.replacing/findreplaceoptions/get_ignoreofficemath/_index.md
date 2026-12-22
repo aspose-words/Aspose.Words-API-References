@@ -10,16 +10,16 @@ url: /cpp/aspose.words.replacing/findreplaceoptions/get_ignoreofficemath/
 ## FindReplaceOptions::get_IgnoreOfficeMath method
 
 
-Gets or sets a boolean value indicating either to ignore text inside [OfficeMath](../../../aspose.words.math/officemath/)/>. The default value is **true**.
+Gets or sets a boolean value indicating either to ignore text inside OfficeMath/>. The default value is **true**.
 
 ```cpp
-bool Aspose::Words::Replacing::FindReplaceOptions::get_IgnoreOfficeMath() const
+_Bool Aspose::Words::Replacing::FindReplaceOptions::get_IgnoreOfficeMath() const
 ```
 
 ## Examples
 
 
-Shows how to find and replace text within [OfficeMath](../../../aspose.words.math/officemath/).
+Shows how to find and replace text within OfficeMath.
 
 ```cpp
 auto doc = System::MakeObject<Aspose::Words::Document>(System::String(get_MyDir() + u"Office math.docx"));

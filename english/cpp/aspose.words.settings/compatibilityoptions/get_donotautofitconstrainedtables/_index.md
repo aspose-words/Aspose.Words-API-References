@@ -13,7 +13,7 @@ url: /cpp/aspose.words.settings/compatibilityoptions/get_donotautofitconstrained
 Do Not AutoFit Tables To Fit Next To Wrapped Objects.
 
 ```cpp
-bool Aspose::Words::Settings::CompatibilityOptions::get_DoNotAutofitConstrainedTables()
+_Bool Aspose::Words::Settings::CompatibilityOptions::get_DoNotAutofitConstrainedTables()
 ```
 
 ## See Also

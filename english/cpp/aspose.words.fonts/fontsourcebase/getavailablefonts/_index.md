@@ -36,7 +36,6 @@ for (auto&& fontInfo : System::IterateOver(folderFontSource[0]->GetAvailableFont
 ```
 ## See Also
 
-* Class [PhysicalFontInfo](../../physicalfontinfo/)
 * Class [FontSourceBase](../)
 * Namespace [Aspose::Words::Fonts](../../)
 * Library [Aspose.Words for C++](../../../)

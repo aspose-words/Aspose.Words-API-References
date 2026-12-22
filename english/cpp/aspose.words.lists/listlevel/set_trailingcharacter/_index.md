@@ -19,7 +19,7 @@ void Aspose::Words::Lists::ListLevel::set_TrailingCharacter(Aspose::Words::Lists
 ## Examples
 
 
-Shows how to apply custom list formatting to paragraphs when using [DocumentBuilder](../../../aspose.words/documentbuilder/).
+Shows how to apply custom list formatting to paragraphs when using DocumentBuilder.
 
 ```cpp
 auto doc = System::MakeObject<Aspose::Words::Document>();
@@ -74,9 +74,6 @@ builder->get_Document()->Save(get_ArtifactsDir() + u"Lists.CreateCustomList.docx
 ```
 ## See Also
 
-* [get_TrailingCharacter](../get_trailingcharacter/)
-
-* Enum [ListTrailingCharacter](../../listtrailingcharacter/)
 * Class [ListLevel](../)
 * Namespace [Aspose::Words::Lists](../../)
 * Library [Aspose.Words for C++](../../../)

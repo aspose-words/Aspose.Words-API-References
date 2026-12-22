@@ -13,7 +13,7 @@ url: /cpp/aspose.words.fonts/streamfontsource/get_isembedded/
 
 
 ```cpp
-bool Aspose::Words::Fonts::StreamFontSource::get_IsEmbedded() override
+_Bool Aspose::Words::Fonts::StreamFontSource::get_IsEmbedded() override
 ```
 
 ## See Also

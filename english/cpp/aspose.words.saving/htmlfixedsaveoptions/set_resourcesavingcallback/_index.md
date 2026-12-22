@@ -18,9 +18,6 @@ void Aspose::Words::Saving::HtmlFixedSaveOptions::set_ResourceSavingCallback(con
 
 ## See Also
 
-* [get_ResourceSavingCallback](../get_resourcesavingcallback/)
-
-* Interface [IResourceSavingCallback](../../iresourcesavingcallback/)
 * Class [HtmlFixedSaveOptions](../)
 * Namespace [Aspose::Words::Saving](../../)
 * Library [Aspose.Words for C++](../../../)

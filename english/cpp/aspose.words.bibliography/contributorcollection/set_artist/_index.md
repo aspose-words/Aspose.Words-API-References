@@ -115,9 +115,6 @@ ASSERT_EQ(person->get_Last(), u"Tejeda");
 ```
 ## See Also
 
-* [get_Artist](../get_artist/)
-
-* Class [Contributor](../../contributor/)
 * Class [ContributorCollection](../)
 * Namespace [Aspose::Words::Bibliography](../../)
 * Library [Aspose.Words for C++](../../../)

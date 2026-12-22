@@ -19,7 +19,7 @@ System::Drawing::Color Aspose::Words::Font::get_Color()
 ## Examples
 
 
-Shows how to insert formatted text using [DocumentBuilder](../../documentbuilder/).
+Shows how to insert formatted text using DocumentBuilder.
 
 ```cpp
 auto doc = System::MakeObject<Aspose::Words::Document>();

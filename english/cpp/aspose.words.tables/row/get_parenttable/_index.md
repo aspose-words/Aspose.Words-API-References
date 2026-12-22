@@ -18,7 +18,6 @@ System::SharedPtr<Aspose::Words::Tables::Table> Aspose::Words::Tables::Row::get_
 
 ## See Also
 
-* Class [Table](../../table/)
 * Class [Row](../)
 * Namespace [Aspose::Words::Tables](../../)
 * Library [Aspose.Words for C++](../../../)

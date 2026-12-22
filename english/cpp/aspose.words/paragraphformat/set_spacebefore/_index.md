@@ -83,8 +83,6 @@ doc->Save(get_ArtifactsDir() + u"ParagraphFormat.ParagraphSpacingSameStyle.docx"
 
 ## See Also
 
-* [get_SpaceBefore](../get_spacebefore/)
-
 * Class [ParagraphFormat](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

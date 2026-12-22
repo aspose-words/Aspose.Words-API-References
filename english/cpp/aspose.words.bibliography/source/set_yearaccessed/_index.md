@@ -115,8 +115,6 @@ ASSERT_EQ(person->get_Last(), u"Tejeda");
 ```
 ## See Also
 
-* [get_YearAccessed](../get_yearaccessed/)
-
 * Class [Source](../)
 * Namespace [Aspose::Words::Bibliography](../../)
 * Library [Aspose.Words for C++](../../../)

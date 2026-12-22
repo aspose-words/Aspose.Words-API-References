@@ -50,7 +50,6 @@ doc->Save(get_ArtifactsDir() + u"Charts.SeriesColor.docx");
 ```
 ## See Also
 
-* Class [ChartFormat](../../chartformat/)
 * Class [ChartSeries](../)
 * Namespace [Aspose::Words::Drawing::Charts](../../)
 * Library [Aspose.Words for C++](../../../)

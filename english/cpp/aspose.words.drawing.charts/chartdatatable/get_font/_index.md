@@ -52,7 +52,6 @@ doc->Save(get_ArtifactsDir() + u"Charts.DataTable.docx");
 ```
 ## See Also
 
-* Class [Font](../../../aspose.words/font/)
 * Class [ChartDataTable](../)
 * Namespace [Aspose::Words::Drawing::Charts](../../)
 * Library [Aspose.Words for C++](../../../)

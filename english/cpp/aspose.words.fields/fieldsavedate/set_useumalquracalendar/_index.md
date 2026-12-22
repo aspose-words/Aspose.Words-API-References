@@ -61,8 +61,6 @@ doc->Save(get_ArtifactsDir() + u"Field.SAVEDATE.docx");
 ```
 ## See Also
 
-* [get_UseUmAlQuraCalendar](../get_useumalquracalendar/)
-
 * Class [FieldSaveDate](../)
 * Namespace [Aspose::Words::Fields](../../)
 * Library [Aspose.Words for C++](../../../)

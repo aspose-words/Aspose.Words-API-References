@@ -57,8 +57,6 @@ doc->Save(get_ArtifactsDir() + u"Shape.SignatureLine.docx");
 ```
 ## See Also
 
-* [get_SignerTitle](../get_signertitle/)
-
 * Class [SignatureLine](../)
 * Namespace [Aspose::Words::Drawing](../../)
 * Library [Aspose.Words for C++](../../../)

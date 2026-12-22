@@ -77,8 +77,6 @@ doc->Save(get_ArtifactsDir() + u"Charts.DataLabelsPieChart.docx");
 ```
 ## See Also
 
-* [get_Separator](../get_separator/)
-
 * Class [ChartDataLabelCollection](../)
 * Namespace [Aspose::Words::Drawing::Charts](../../)
 * Library [Aspose.Words for C++](../../../)

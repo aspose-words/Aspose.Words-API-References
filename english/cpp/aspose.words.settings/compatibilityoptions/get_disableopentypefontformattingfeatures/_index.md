@@ -13,7 +13,7 @@ url: /cpp/aspose.words.settings/compatibilityoptions/get_disableopentypefontform
 Specifies to disable OpenType font formatting features.
 
 ```cpp
-bool Aspose::Words::Settings::CompatibilityOptions::get_DisableOpenTypeFontFormattingFeatures()
+_Bool Aspose::Words::Settings::CompatibilityOptions::get_DisableOpenTypeFontFormattingFeatures()
 ```
 
 ## See Also

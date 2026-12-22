@@ -19,7 +19,7 @@ double Aspose::Words::Tables::RowFormat::get_Height()
 ## Examples
 
 
-Shows how to create a formatted table using [DocumentBuilder](../../../aspose.words/documentbuilder/).
+Shows how to create a formatted table using DocumentBuilder.
 
 ```cpp
 auto doc = System::MakeObject<Aspose::Words::Document>();

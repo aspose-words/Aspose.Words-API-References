@@ -47,7 +47,6 @@ doc->Save(get_ArtifactsDir() + u"Shape.Stroke.docx");
 ```
 ## See Also
 
-* Class [Fill](../../fill/)
 * Class [Stroke](../)
 * Namespace [Aspose::Words::Drawing](../../)
 * Library [Aspose.Words for C++](../../../)

@@ -54,8 +54,6 @@ doc->Save(get_ArtifactsDir() + u"Shape.Coordinates.docx");
 ```
 ## See Also
 
-* [get_DistanceLeft](../get_distanceleft/)
-
 * Class [ShapeBase](../)
 * Namespace [Aspose::Words::Drawing](../../)
 * Library [Aspose.Words for C++](../../../)

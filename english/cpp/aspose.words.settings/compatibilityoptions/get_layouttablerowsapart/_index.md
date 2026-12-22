@@ -13,7 +13,7 @@ url: /cpp/aspose.words.settings/compatibilityoptions/get_layouttablerowsapart/
 Allow Table Rows to Wrap Inline Objects Independently.
 
 ```cpp
-bool Aspose::Words::Settings::CompatibilityOptions::get_LayoutTableRowsApart()
+_Bool Aspose::Words::Settings::CompatibilityOptions::get_LayoutTableRowsApart()
 ```
 
 ## See Also

@@ -86,7 +86,7 @@ enum class NumberStyle : int
 ## Examples
 
 
-Shows how to apply custom list formatting to paragraphs when using [DocumentBuilder](../documentbuilder/).
+Shows how to apply custom list formatting to paragraphs when using DocumentBuilder.
 
 ```cpp
 auto doc = System::MakeObject<Aspose::Words::Document>();

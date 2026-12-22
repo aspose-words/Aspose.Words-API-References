@@ -56,8 +56,6 @@ doc->Save(get_ArtifactsDir() + u"Charts.MarkerFormatting.docx");
 ```
 ## See Also
 
-* [get_BackColor](../get_backcolor/)
-
 * Class [Stroke](../)
 * Namespace [Aspose::Words::Drawing](../../)
 * Library [Aspose.Words for C++](../../../)

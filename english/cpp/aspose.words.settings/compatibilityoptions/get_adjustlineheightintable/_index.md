@@ -13,7 +13,7 @@ url: /cpp/aspose.words.settings/compatibilityoptions/get_adjustlineheightintable
 Add Document Grid Line Pitch To Lines in Table Cells.
 
 ```cpp
-bool Aspose::Words::Settings::CompatibilityOptions::get_AdjustLineHeightInTable()
+_Bool Aspose::Words::Settings::CompatibilityOptions::get_AdjustLineHeightInTable()
 ```
 
 ## See Also

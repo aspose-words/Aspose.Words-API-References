@@ -68,7 +68,6 @@ doc->Save(get_ArtifactsDir() + u"HeaderFooter.ReplaceText.docx");
 ```
 ## See Also
 
-* Class [HeaderFooterCollection](../../headerfootercollection/)
 * Class [Section](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

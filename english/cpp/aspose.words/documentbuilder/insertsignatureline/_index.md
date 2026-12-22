@@ -71,8 +71,6 @@ ASSERT_TRUE(signatureLine->get_IsValid());
 ```
 ## See Also
 
-* Class [Shape](../../../aspose.words.drawing/shape/)
-* Class [SignatureLineOptions](../../signaturelineoptions/)
 * Class [DocumentBuilder](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)
@@ -127,11 +125,6 @@ doc->Save(get_ArtifactsDir() + u"DocumentBuilder.SignatureLineInline.docx");
 ```
 ## See Also
 
-* Class [Shape](../../../aspose.words.drawing/shape/)
-* Class [SignatureLineOptions](../../signaturelineoptions/)
-* Enum [RelativeHorizontalPosition](../../../aspose.words.drawing/relativehorizontalposition/)
-* Enum [RelativeVerticalPosition](../../../aspose.words.drawing/relativeverticalposition/)
-* Enum [WrapType](../../../aspose.words.drawing/wraptype/)
 * Class [DocumentBuilder](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

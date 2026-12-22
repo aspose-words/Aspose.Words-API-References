@@ -13,13 +13,13 @@ url: /cpp/aspose.words.fields/fieldchar/get_islocked/
 Gets or sets whether the parent field is locked (should not recalculate its result).
 
 ```cpp
-bool Aspose::Words::Fields::FieldChar::get_IsLocked() const
+_Bool Aspose::Words::Fields::FieldChar::get_IsLocked() const
 ```
 
 ## Examples
 
 
-Shows how to work with a [FieldStart](../../fieldstart/) node.
+Shows how to work with a FieldStart node.
 
 ```cpp
 auto doc = System::MakeObject<Aspose::Words::Document>();

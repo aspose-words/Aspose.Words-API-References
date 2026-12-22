@@ -48,8 +48,6 @@ doc->Save(get_ArtifactsDir() + u"Charts.DoughnutChart.docx");
 ```
 ## See Also
 
-* [get_FirstSliceAngle](../get_firstsliceangle/)
-
 * Class [ChartSeriesGroup](../)
 * Namespace [Aspose::Words::Drawing::Charts](../../)
 * Library [Aspose.Words for C++](../../../)

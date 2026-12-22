@@ -13,7 +13,7 @@ url: /cpp/aspose.words.settings/compatibilityoptions/get_usesingleborderforconti
 Use Simplified Rules For Table Border Conflicts.
 
 ```cpp
-bool Aspose::Words::Settings::CompatibilityOptions::get_UseSingleBorderforContiguousCells()
+_Bool Aspose::Words::Settings::CompatibilityOptions::get_UseSingleBorderforContiguousCells()
 ```
 
 ## See Also

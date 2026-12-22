@@ -42,7 +42,6 @@ doc->Save(get_ArtifactsDir() + u"Styles.ChangeTocsTabStops.docx");
 ```
 ## See Also
 
-* Enum [TabLeader](../../tableader/)
 * Class [TabStop](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

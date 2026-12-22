@@ -15,7 +15,7 @@ Specifies whether the content of this SDT shall be interpreted to contain placeh
  if set to **true**, this state shall be resumed (showing placeholder text) upon opening this document.
 
 ```cpp
-bool Aspose::Words::Markup::StructuredDocumentTag::get_IsShowingPlaceholderText() override
+_Bool Aspose::Words::Markup::StructuredDocumentTag::get_IsShowingPlaceholderText() override
 ```
 
 ## Examples

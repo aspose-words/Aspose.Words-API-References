@@ -54,9 +54,6 @@ doc->Save(get_ArtifactsDir() + u"ViewOptions.SetZoomType.doc");
 ```
 ## See Also
 
-* [get_ZoomType](../get_zoomtype/)
-
-* Enum [ZoomType](../../zoomtype/)
 * Class [ViewOptions](../)
 * Namespace [Aspose::Words::Settings](../../)
 * Library [Aspose.Words for C++](../../../)

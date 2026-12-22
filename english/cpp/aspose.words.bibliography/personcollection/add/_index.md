@@ -51,7 +51,6 @@ ASSERT_EQ(persons->get_Count(), 0);
 ```
 ## See Also
 
-* Class [Person](../../person/)
 * Class [PersonCollection](../)
 * Namespace [Aspose::Words::Bibliography](../../)
 * Library [Aspose.Words for C++](../../../)

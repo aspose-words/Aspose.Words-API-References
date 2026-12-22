@@ -29,7 +29,7 @@ class FontEmbeddingLicensingRights : public System::Object
 ## Examples
 
 
-Shows how to get license rights information for embedded fonts ([FontInfo](../fontinfo/)).
+Shows how to get license rights information for embedded fonts (FontInfo).
 
 ```cpp
 auto doc = System::MakeObject<Aspose::Words::Document>(System::String(get_MyDir() + u"Embedded font rights.docx"));

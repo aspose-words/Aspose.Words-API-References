@@ -20,6 +20,7 @@ enum class PdfDigitalSignatureHashAlgorithm : int
 
 | Name | Value | Description |
 | --- | --- | --- |
+| Auto | 4 | Automatically selects an appropriate hash algorithm based on the provided private key. |
 | RipeMD160 | 3 | RIPEMD-160 hash algorithm. |
 | Sha256 | 0 | SHA-256 hash algorithm. |
 | Sha384 | 1 | SHA-384 hash algorithm. |

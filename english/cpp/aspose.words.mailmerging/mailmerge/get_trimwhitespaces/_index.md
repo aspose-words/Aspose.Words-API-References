@@ -13,7 +13,7 @@ url: /cpp/aspose.words.mailmerging/mailmerge/get_trimwhitespaces/
 Gets or sets a value indicating whether trailing and leading whitespaces are trimmed from mail merge values.
 
 ```cpp
-bool Aspose::Words::MailMerging::MailMerge::get_TrimWhitespaces() const
+_Bool Aspose::Words::MailMerging::MailMerge::get_TrimWhitespaces() const
 ```
 
 ## Remarks

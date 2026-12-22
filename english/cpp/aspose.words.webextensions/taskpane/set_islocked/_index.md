@@ -87,8 +87,6 @@ ASSERT_FALSE(webExtension->get_IsFrozen());
 ```
 ## See Also
 
-* [get_IsLocked](../get_islocked/)
-
 * Class [TaskPane](../)
 * Namespace [Aspose::Words::WebExtensions](../../)
 * Library [Aspose.Words for C++](../../../)

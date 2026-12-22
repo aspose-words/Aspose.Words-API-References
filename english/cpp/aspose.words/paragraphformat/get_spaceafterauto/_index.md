@@ -13,7 +13,7 @@ url: /cpp/aspose.words/paragraphformat/get_spaceafterauto/
 True if the amount of spacing after the paragraph is set automatically.
 
 ```cpp
-bool Aspose::Words::ParagraphFormat::get_SpaceAfterAuto()
+_Bool Aspose::Words::ParagraphFormat::get_SpaceAfterAuto()
 ```
 
 ## Remarks

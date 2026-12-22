@@ -13,7 +13,7 @@ url: /cpp/aspose.words.loading/htmlloadoptions/get_ignorenoscriptelements/
 Gets or sets a value indicating whether to ignore <noscript> HTML elements. Default value is **false**.
 
 ```cpp
-bool Aspose::Words::Loading::HtmlLoadOptions::get_IgnoreNoscriptElements() const
+_Bool Aspose::Words::Loading::HtmlLoadOptions::get_IgnoreNoscriptElements() const
 ```
 
 ## Remarks

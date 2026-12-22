@@ -21,7 +21,6 @@ Aspose::Words::Saving::Dml3DEffectsRenderingMode Aspose::Words::Saving::SaveOpti
  The default value is [Basic](../../dml3deffectsrenderingmode/). 
 ## See Also
 
-* Enum [Dml3DEffectsRenderingMode](../../dml3deffectsrenderingmode/)
 * Class [SaveOptions](../)
 * Namespace [Aspose::Words::Saving](../../)
 * Library [Aspose.Words for C++](../../../)

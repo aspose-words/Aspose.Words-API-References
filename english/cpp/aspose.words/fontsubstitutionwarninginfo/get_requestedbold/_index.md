@@ -13,7 +13,7 @@ url: /cpp/aspose.words/fontsubstitutionwarninginfo/get_requestedbold/
 Indicates whether bold style was requested.
 
 ```cpp
-bool Aspose::Words::FontSubstitutionWarningInfo::get_RequestedBold() const
+_Bool Aspose::Words::FontSubstitutionWarningInfo::get_RequestedBold() const
 ```
 
 ## Examples

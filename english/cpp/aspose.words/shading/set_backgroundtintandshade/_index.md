@@ -54,8 +54,6 @@ doc->Save(get_ArtifactsDir() + u"Font.ForegroundAndBackground.docx");
 
 ## See Also
 
-* [get_BackgroundTintAndShade](../get_backgroundtintandshade/)
-
 * Class [Shading](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

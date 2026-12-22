@@ -13,7 +13,7 @@ url: /cpp/aspose.words.settings/compatibilityoptions/get_nocolumnbalance/
 Do Not Balance Text Columns within a Section.
 
 ```cpp
-bool Aspose::Words::Settings::CompatibilityOptions::get_NoColumnBalance()
+_Bool Aspose::Words::Settings::CompatibilityOptions::get_NoColumnBalance()
 ```
 
 ## See Also

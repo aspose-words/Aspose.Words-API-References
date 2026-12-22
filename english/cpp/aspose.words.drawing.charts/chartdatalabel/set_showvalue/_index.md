@@ -18,8 +18,6 @@ void Aspose::Words::Drawing::Charts::ChartDataLabel::set_ShowValue(bool value)
 
 ## See Also
 
-* [get_ShowValue](../get_showvalue/)
-
 * Class [ChartDataLabel](../)
 * Namespace [Aspose::Words::Drawing::Charts](../../)
 * Library [Aspose.Words for C++](../../../)

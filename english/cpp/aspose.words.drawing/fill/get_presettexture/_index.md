@@ -46,7 +46,6 @@ ASSERT_EQ(shape->get_Fill()->get_PresetTexture(), PresetTexture::Canvas);
 ```
 ## See Also
 
-* Enum [PresetTexture](../../presettexture/)
 * Class [Fill](../)
 * Namespace [Aspose::Words::Drawing](../../)
 * Library [Aspose.Words for C++](../../../)

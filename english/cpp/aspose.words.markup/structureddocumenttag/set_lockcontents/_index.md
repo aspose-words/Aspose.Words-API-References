@@ -47,8 +47,6 @@ doc->Save(get_ArtifactsDir() + u"StructuredDocumentTag.Lock.docx");
 ```
 ## See Also
 
-* [get_LockContents](../get_lockcontents/)
-
 * Class [StructuredDocumentTag](../)
 * Namespace [Aspose::Words::Markup](../../)
 * Library [Aspose.Words for C++](../../../)

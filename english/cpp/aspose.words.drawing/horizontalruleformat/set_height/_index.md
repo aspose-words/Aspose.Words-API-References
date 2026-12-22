@@ -50,8 +50,6 @@ ASSERT_TRUE(shape->get_HorizontalRuleFormat()->get_NoShade());
 
 ## See Also
 
-* [get_Height](../get_height/)
-
 * Class [HorizontalRuleFormat](../)
 * Namespace [Aspose::Words::Drawing](../../)
 * Library [Aspose.Words for C++](../../../)

@@ -49,9 +49,6 @@ doc->Save(get_ArtifactsDir() + u"Document.ShowCommentsInBalloons.pdf");
 ```
 ## See Also
 
-* [get_CommentDisplayMode](../get_commentdisplaymode/)
-
-* Enum [CommentDisplayMode](../../commentdisplaymode/)
 * Class [LayoutOptions](../)
 * Namespace [Aspose::Words::Layout](../../)
 * Library [Aspose.Words for C++](../../../)

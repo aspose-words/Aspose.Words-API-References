@@ -44,8 +44,6 @@ doc->Save(get_ArtifactsDir() + u"DocumentBuilder.SetRowFormatting.docx");
 ```
 ## See Also
 
-* [get_TopPadding](../get_toppadding/)
-
 * Class [Table](../)
 * Namespace [Aspose::Words::Tables](../../)
 * Library [Aspose.Words for C++](../../../)

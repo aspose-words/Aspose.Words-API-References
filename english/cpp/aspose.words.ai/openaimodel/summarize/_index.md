@@ -27,8 +27,6 @@ System::SharedPtr<Aspose::Words::Document> Aspose::Words::AI::OpenAiModel::Summa
 A summarized version of the document's content.
 ## See Also
 
-* Class [Document](../../../aspose.words/document/)
-* Class [SummarizeOptions](../../summarizeoptions/)
 * Class [OpenAiModel](../)
 * Namespace [Aspose::Words::AI](../../)
 * Library [Aspose.Words for C++](../../../)
@@ -52,8 +50,6 @@ System::SharedPtr<Aspose::Words::Document> Aspose::Words::AI::OpenAiModel::Summa
 A summarized version of the document's content.
 ## See Also
 
-* Class [Document](../../../aspose.words/document/)
-* Class [SummarizeOptions](../../summarizeoptions/)
 * Class [OpenAiModel](../)
 * Namespace [Aspose::Words::AI](../../)
 * Library [Aspose.Words for C++](../../../)

@@ -13,7 +13,7 @@ url: /cpp/aspose.words.tables/row/get_hidden/
 Gets or sets a flag indicating whether this row is hidden or not.
 
 ```cpp
-bool Aspose::Words::Tables::Row::get_Hidden()
+_Bool Aspose::Words::Tables::Row::get_Hidden()
 ```
 
 ## Remarks

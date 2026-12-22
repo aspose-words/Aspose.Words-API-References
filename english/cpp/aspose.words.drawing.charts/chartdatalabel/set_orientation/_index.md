@@ -53,9 +53,6 @@ doc->Save(get_ArtifactsDir() + u"Charts.LabelOrientationRotation.docx");
 ```
 ## See Also
 
-* [get_Orientation](../get_orientation/)
-
-* Enum [ShapeTextOrientation](../../../aspose.words.drawing/shapetextorientation/)
 * Class [ChartDataLabel](../)
 * Namespace [Aspose::Words::Drawing::Charts](../../)
 * Library [Aspose.Words for C++](../../../)

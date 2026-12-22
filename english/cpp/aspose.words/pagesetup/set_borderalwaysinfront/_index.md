@@ -39,8 +39,6 @@ doc->Save(get_ArtifactsDir() + u"PageSetup.PageBorderProperties.docx");
 ```
 ## See Also
 
-* [get_BorderAlwaysInFront](../get_borderalwaysinfront/)
-
 * Class [PageSetup](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

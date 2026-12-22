@@ -26,22 +26,22 @@ Shows how to find the corresponding Aspose load/save format from each media type
 // All valid media types are listed here: https://www.iana.org/assignments/media-types/media-types.xhtml.
 
 // Trying to associate a SaveFormat with a partial media type string will not work.
-ASSERT_THROW(System::Action<>(static_cast<std::function<void()>>([]() -> void
+ASSERT_THROW(static_cast<std::function<void()>>([]() -> void
 {
     FileFormatUtil::ContentTypeToSaveFormat(u"jpeg");
-}))(), System::ArgumentException);
+})(), System::ArgumentException);
 
 // If Aspose.Words does not have a corresponding save/load format for a content type, an exception will also be thrown.
-ASSERT_THROW(System::Action<>(static_cast<std::function<void()>>([]() -> void
+ASSERT_THROW(static_cast<std::function<void()>>([]() -> void
 {
     FileFormatUtil::ContentTypeToSaveFormat(u"application/zip");
-}))(), System::ArgumentException);
+})(), System::ArgumentException);
 
 // Files of the types listed below can be saved, but not loaded using Aspose.Words.
-ASSERT_THROW(System::Action<>(static_cast<std::function<void()>>([]() -> void
+ASSERT_THROW(static_cast<std::function<void()>>([]() -> void
 {
     FileFormatUtil::ContentTypeToLoadFormat(u"image/jpeg");
-}))(), System::ArgumentException);
+})(), System::ArgumentException);
 
 ASSERT_EQ(FileFormatUtil::ContentTypeToSaveFormat(u"image/jpeg"), SaveFormat::Jpeg);
 ASSERT_EQ(FileFormatUtil::ContentTypeToSaveFormat(u"image/png"), SaveFormat::Png);
@@ -78,7 +78,6 @@ ASSERT_EQ(FileFormatUtil::ContentTypeToSaveFormat(u"multipart/related"), SaveFor
 
 ## See Also
 
-* Enum [SaveFormat](../../saveformat/)
 * Class [FileFormatUtil](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

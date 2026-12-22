@@ -77,7 +77,6 @@ switch (txtExportHeadersFootersMode)
 ```
 ## See Also
 
-* Enum [TxtExportHeadersFootersMode](../../txtexportheadersfootersmode/)
 * Class [TxtSaveOptionsBase](../)
 * Namespace [Aspose::Words::Saving](../../)
 * Library [Aspose.Words for C++](../../../)

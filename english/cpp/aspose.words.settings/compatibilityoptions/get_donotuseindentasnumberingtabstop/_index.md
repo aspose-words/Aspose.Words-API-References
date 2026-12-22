@@ -13,7 +13,7 @@ url: /cpp/aspose.words.settings/compatibilityoptions/get_donotuseindentasnumberi
 Ignore Hanging Indent When Creating Tab Stop After Numbering.
 
 ```cpp
-bool Aspose::Words::Settings::CompatibilityOptions::get_DoNotUseIndentAsNumberingTabStop()
+_Bool Aspose::Words::Settings::CompatibilityOptions::get_DoNotUseIndentAsNumberingTabStop()
 ```
 
 ## See Also

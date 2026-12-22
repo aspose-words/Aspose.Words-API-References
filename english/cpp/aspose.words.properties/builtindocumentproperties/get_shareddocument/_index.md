@@ -13,7 +13,7 @@ url: /cpp/aspose.words.properties/builtindocumentproperties/get_shareddocument/
 Indicates whether the document is a shared document.
 
 ```cpp
-bool Aspose::Words::Properties::BuiltInDocumentProperties::get_SharedDocument()
+_Bool Aspose::Words::Properties::BuiltInDocumentProperties::get_SharedDocument()
 ```
 
 ## Remarks

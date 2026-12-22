@@ -19,7 +19,7 @@ Aspose::Words::StoryType Aspose::Words::Notes::Footnote::get_StoryType() overrid
 ## Examples
 
 
-Shows how to insert [InlineStory](../../../aspose.words/inlinestory/) nodes.
+Shows how to insert InlineStory nodes.
 
 ```cpp
 auto doc = System::MakeObject<Aspose::Words::Document>();
@@ -74,7 +74,6 @@ doc->Save(get_ArtifactsDir() + u"InlineStory.InsertInlineStoryNodes.docx");
 ```
 ## See Also
 
-* Enum [StoryType](../../../aspose.words/storytype/)
 * Class [Footnote](../)
 * Namespace [Aspose::Words::Notes](../../)
 * Library [Aspose.Words for C++](../../../)

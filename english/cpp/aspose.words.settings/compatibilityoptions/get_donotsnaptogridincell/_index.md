@@ -13,7 +13,7 @@ url: /cpp/aspose.words.settings/compatibilityoptions/get_donotsnaptogridincell/
 Do Not Snap to Document Grid in Table Cells with Objects.
 
 ```cpp
-bool Aspose::Words::Settings::CompatibilityOptions::get_DoNotSnapToGridInCell()
+_Bool Aspose::Words::Settings::CompatibilityOptions::get_DoNotSnapToGridInCell()
 ```
 
 ## See Also

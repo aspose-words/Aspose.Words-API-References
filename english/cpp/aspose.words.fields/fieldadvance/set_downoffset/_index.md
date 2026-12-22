@@ -60,8 +60,6 @@ doc->Save(get_ArtifactsDir() + u"Field.ADVANCE.docx");
 ```
 ## See Also
 
-* [get_DownOffset](../get_downoffset/)
-
 * Class [FieldAdvance](../)
 * Namespace [Aspose::Words::Fields](../../)
 * Library [Aspose.Words for C++](../../../)

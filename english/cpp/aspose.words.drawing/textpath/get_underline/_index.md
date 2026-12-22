@@ -13,7 +13,7 @@ url: /cpp/aspose.words.drawing/textpath/get_underline/
 True if the font is underlined.
 
 ```cpp
-bool Aspose::Words::Drawing::TextPath::get_Underline()
+_Bool Aspose::Words::Drawing::TextPath::get_Underline()
 ```
 
 ## Remarks

@@ -13,7 +13,7 @@ url: /cpp/aspose.words.saving/pssaveoptions/get_usebookfoldprintingsettings/
 Gets or sets a boolean value indicating whether the document should be saved using a booklet printing layout, if it is specified via [MultiplePages](../../../aspose.words/pagesetup/get_multiplepages/).
 
 ```cpp
-bool Aspose::Words::Saving::PsSaveOptions::get_UseBookFoldPrintingSettings() const
+_Bool Aspose::Words::Saving::PsSaveOptions::get_UseBookFoldPrintingSettings() const
 ```
 
 ## Remarks

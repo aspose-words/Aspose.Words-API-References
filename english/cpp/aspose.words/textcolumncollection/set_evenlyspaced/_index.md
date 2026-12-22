@@ -52,8 +52,6 @@ doc->Save(get_ArtifactsDir() + u"PageSetup.CustomColumnWidth.docx");
 ```
 ## See Also
 
-* [get_EvenlySpaced](../get_evenlyspaced/)
-
 * Class [TextColumnCollection](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

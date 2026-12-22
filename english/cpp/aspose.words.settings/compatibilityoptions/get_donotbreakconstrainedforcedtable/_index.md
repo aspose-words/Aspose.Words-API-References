@@ -13,7 +13,7 @@ url: /cpp/aspose.words.settings/compatibilityoptions/get_donotbreakconstrainedfo
 Don't Break Table Rows Around Floating Tables.
 
 ```cpp
-bool Aspose::Words::Settings::CompatibilityOptions::get_DoNotBreakConstrainedForcedTable()
+_Bool Aspose::Words::Settings::CompatibilityOptions::get_DoNotBreakConstrainedForcedTable()
 ```
 
 ## See Also

@@ -87,8 +87,6 @@ doc->Save(get_ArtifactsDir() + u"Field.INDEX.XE.Formatting.docx");
 ```
 ## See Also
 
-* [get_IsItalic](../get_isitalic/)
-
 * Class [FieldXE](../)
 * Namespace [Aspose::Words::Fields](../../)
 * Library [Aspose.Words for C++](../../../)

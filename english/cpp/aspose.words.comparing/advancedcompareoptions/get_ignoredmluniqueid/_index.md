@@ -13,7 +13,7 @@ url: /cpp/aspose.words.comparing/advancedcompareoptions/get_ignoredmluniqueid/
 Specifies whether to ignore difference in DrawingML unique Id.
 
 ```cpp
-bool Aspose::Words::Comparing::AdvancedCompareOptions::get_IgnoreDmlUniqueId() const
+_Bool Aspose::Words::Comparing::AdvancedCompareOptions::get_IgnoreDmlUniqueId() const
 ```
 
 ## Remarks

@@ -43,7 +43,6 @@ doc->Save(get_ArtifactsDir() + u"DocumentBuilder.InsertTableWithPreferredWidth.d
 ```
 ## See Also
 
-* Class [PreferredWidth](../../preferredwidth/)
 * Class [Table](../)
 * Namespace [Aspose::Words::Tables](../../)
 * Library [Aspose.Words for C++](../../../)

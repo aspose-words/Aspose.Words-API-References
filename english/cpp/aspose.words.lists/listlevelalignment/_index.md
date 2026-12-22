@@ -31,7 +31,7 @@ Used as a value for the [Alignment](../listlevel/get_alignment/) property.
 ## Examples
 
 
-Shows how to apply custom list formatting to paragraphs when using [DocumentBuilder](../../aspose.words/documentbuilder/).
+Shows how to apply custom list formatting to paragraphs when using DocumentBuilder.
 
 ```cpp
 auto doc = System::MakeObject<Aspose::Words::Document>();

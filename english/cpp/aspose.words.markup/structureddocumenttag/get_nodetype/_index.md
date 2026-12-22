@@ -54,7 +54,6 @@ for (auto&& node : System::IterateOver(tags))
 ```
 ## See Also
 
-* Enum [NodeType](../../../aspose.words/nodetype/)
 * Class [StructuredDocumentTag](../)
 * Namespace [Aspose::Words::Markup](../../)
 * Library [Aspose.Words for C++](../../../)

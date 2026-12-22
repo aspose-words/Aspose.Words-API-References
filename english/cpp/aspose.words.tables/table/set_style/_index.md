@@ -58,9 +58,6 @@ doc->Save(get_ArtifactsDir() + u"Table.TableStyleCreation.docx");
 ```
 ## See Also
 
-* [get_Style](../get_style/)
-
-* Class [Style](../../../aspose.words/style/)
 * Class [Table](../)
 * Namespace [Aspose::Words::Tables](../../)
 * Library [Aspose.Words for C++](../../../)

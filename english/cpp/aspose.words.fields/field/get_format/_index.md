@@ -83,7 +83,6 @@ ASSERT_EQ(format->get_GeneralFormats()->get_Count(), 0);
 ```
 ## See Also
 
-* Class [FieldFormat](../../fieldformat/)
 * Class [Field](../)
 * Namespace [Aspose::Words::Fields](../../)
 * Library [Aspose.Words for C++](../../../)

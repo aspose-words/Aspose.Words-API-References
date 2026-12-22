@@ -32,7 +32,6 @@ std::cout << (localeIdFarEast == (int32_t)EditingLanguage::Japanese ? System::St
 ```
 ## See Also
 
-* Class [LanguagePreferences](../../languagepreferences/)
 * Class [LoadOptions](../)
 * Namespace [Aspose::Words::Loading](../../)
 * Library [Aspose.Words for C++](../../../)

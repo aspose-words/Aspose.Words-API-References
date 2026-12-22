@@ -78,9 +78,6 @@ doc->Save(get_ArtifactsDir() + u"Charts.AxisDisplayUnit.docx");
 ```
 ## See Also
 
-* [get_Unit](../get_unit/)
-
-* Enum [AxisBuiltInUnit](../../axisbuiltinunit/)
 * Class [AxisDisplayUnit](../)
 * Namespace [Aspose::Words::Drawing::Charts](../../)
 * Library [Aspose.Words for C++](../../../)

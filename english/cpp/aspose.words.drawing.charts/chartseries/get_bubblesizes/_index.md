@@ -49,7 +49,6 @@ doc->Save(get_ArtifactsDir() + u"Charts.FormatCode.docx");
 ```
 ## See Also
 
-* Class [BubbleSizeCollection](../../bubblesizecollection/)
 * Class [ChartSeries](../)
 * Namespace [Aspose::Words::Drawing::Charts](../../)
 * Library [Aspose.Words for C++](../../../)

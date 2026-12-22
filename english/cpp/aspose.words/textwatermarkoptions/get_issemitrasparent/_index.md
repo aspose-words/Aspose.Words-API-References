@@ -13,7 +13,7 @@ url: /cpp/aspose.words/textwatermarkoptions/get_issemitrasparent/
 Gets or sets a boolean value which is responsible for opacity of the watermark. The default value is **true**.
 
 ```cpp
-bool Aspose::Words::TextWatermarkOptions::get_IsSemitrasparent() const
+_Bool Aspose::Words::TextWatermarkOptions::get_IsSemitrasparent() const
 ```
 
 ## Examples

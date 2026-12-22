@@ -32,7 +32,6 @@ if (tag->get_Appearance() == SdtAppearance::Hidden)
 ```
 ## See Also
 
-* Enum [SdtAppearance](../../sdtappearance/)
 * Class [StructuredDocumentTagRangeStart](../)
 * Namespace [Aspose::Words::Markup](../../)
 * Library [Aspose.Words for C++](../../../)

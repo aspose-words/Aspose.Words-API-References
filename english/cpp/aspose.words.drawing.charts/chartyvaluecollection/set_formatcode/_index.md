@@ -69,8 +69,6 @@ doc->Save(get_ArtifactsDir() + u"Charts.FormatCode.docx");
 ```
 ## See Also
 
-* [get_FormatCode](../get_formatcode/)
-
 * Class [ChartYValueCollection](../)
 * Namespace [Aspose::Words::Drawing::Charts](../../)
 * Library [Aspose.Words for C++](../../../)

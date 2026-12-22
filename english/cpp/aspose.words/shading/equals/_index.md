@@ -13,7 +13,7 @@ url: /cpp/aspose.words/shading/equals/
 Determines whether the specified object is equal in value to the current object.
 
 ```cpp
-bool Aspose::Words::Shading::Equals(System::SharedPtr<System::Object> obj) override
+_Bool Aspose::Words::Shading::Equals(System::SharedPtr<System::Object> obj) override
 ```
 
 ## See Also
@@ -27,7 +27,7 @@ bool Aspose::Words::Shading::Equals(System::SharedPtr<System::Object> obj) overr
 Determines whether the specified [Shading](../) is equal in value to the current [Shading](../).
 
 ```cpp
-bool Aspose::Words::Shading::Equals(const System::SharedPtr<Aspose::Words::Shading> & rhs)
+_Bool Aspose::Words::Shading::Equals(const System::SharedPtr<Aspose::Words::Shading> & rhs)
 ```
 
 ## See Also

@@ -18,12 +18,9 @@ void Aspose::Words::Saving::PdfDigitalSignatureDetails::set_HashAlgorithm(Aspose
 
 ## Remarks
 
-The default value is the SHA-256 algorithm.
+The default value is [Auto](../../pdfdigitalsignaturehashalgorithm/).
 ## See Also
 
-* [get_HashAlgorithm](../get_hashalgorithm/)
-
-* Enum [PdfDigitalSignatureHashAlgorithm](../../pdfdigitalsignaturehashalgorithm/)
 * Class [PdfDigitalSignatureDetails](../)
 * Namespace [Aspose::Words::Saving](../../)
 * Library [Aspose.Words for C++](../../../)

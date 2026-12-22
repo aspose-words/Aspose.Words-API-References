@@ -24,10 +24,7 @@ The name may contain any string content, usually a friendly identifier. Multiple
 Cannot be **null** and cannot be an empty string.
 
 Corresponds to the docPartPr.name element in OOXML.
-[Gallery](../get_gallery/)[Category](../get_category/)
 ## See Also
-
-* [get_Name](../get_name/)
 
 * Class [BuildingBlock](../)
 * Namespace [Aspose::Words::BuildingBlocks](../../)

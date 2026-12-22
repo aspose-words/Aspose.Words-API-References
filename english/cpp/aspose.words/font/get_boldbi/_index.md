@@ -13,7 +13,7 @@ url: /cpp/aspose.words/font/get_boldbi/
 True if the right-to-left text is formatted as bold.
 
 ```cpp
-bool Aspose::Words::Font::get_BoldBi()
+_Bool Aspose::Words::Font::get_BoldBi()
 ```
 
 ## Examples

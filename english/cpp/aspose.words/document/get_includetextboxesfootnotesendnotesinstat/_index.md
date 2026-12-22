@@ -13,7 +13,7 @@ url: /cpp/aspose.words/document/get_includetextboxesfootnotesendnotesinstat/
 Specifies whether to include textboxes, footnotes and endnotes in word count statistics.
 
 ```cpp
-bool Aspose::Words::Document::get_IncludeTextboxesFootnotesEndnotesInStat()
+_Bool Aspose::Words::Document::get_IncludeTextboxesFootnotesEndnotesInStat()
 ```
 
 ## Examples

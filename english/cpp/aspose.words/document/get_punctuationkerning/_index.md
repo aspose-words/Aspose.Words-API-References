@@ -13,7 +13,7 @@ url: /cpp/aspose.words/document/get_punctuationkerning/
 Specifies whether kerning applies to both Latin text and punctuation.
 
 ```cpp
-bool Aspose::Words::Document::get_PunctuationKerning()
+_Bool Aspose::Words::Document::get_PunctuationKerning()
 ```
 
 ## Examples

@@ -53,8 +53,6 @@ doc->Save(get_ArtifactsDir() + u"Font.ChangeStyle.docx");
 ```
 ## See Also
 
-* [get_StyleName](../get_stylename/)
-
 * Class [Font](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

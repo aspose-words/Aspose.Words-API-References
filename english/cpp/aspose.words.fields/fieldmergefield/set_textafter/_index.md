@@ -18,8 +18,6 @@ void Aspose::Words::Fields::FieldMergeField::set_TextAfter(const System::String 
 
 ## See Also
 
-* [get_TextAfter](../get_textafter/)
-
 * Class [FieldMergeField](../)
 * Namespace [Aspose::Words::Fields](../../)
 * Library [Aspose.Words for C++](../../../)

@@ -41,8 +41,6 @@ doc->Save(get_ArtifactsDir() + u"PageSetup.LinesPerPage.docx");
 ```
 ## See Also
 
-* [get_SnapToGrid](../get_snaptogrid/)
-
 * Class [ParagraphFormat](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

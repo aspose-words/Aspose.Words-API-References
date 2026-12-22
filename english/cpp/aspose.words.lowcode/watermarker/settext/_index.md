@@ -31,7 +31,6 @@ If the output format is an image (BMP, EMF, EPS, GIF, JPEG, PNG, or WebP), only 
 If the output format is TIFF, the output will be saved as a single multi-frame TIFF to the specified stream.
 ## See Also
 
-* Enum [SaveFormat](../../../aspose.words/saveformat/)
 * Class [Watermarker](../)
 * Namespace [Aspose::Words::LowCode](../../)
 * Library [Aspose.Words for C++](../../../)
@@ -60,8 +59,6 @@ If the output format is an image (BMP, EMF, EPS, GIF, JPEG, PNG, or WebP), only 
 If the output format is TIFF, the output will be saved as a single multi-frame TIFF to the specified stream.
 ## See Also
 
-* Enum [SaveFormat](../../../aspose.words/saveformat/)
-* Class [TextWatermarkOptions](../../../aspose.words/textwatermarkoptions/)
 * Class [Watermarker](../)
 * Namespace [Aspose::Words::LowCode](../../)
 * Library [Aspose.Words for C++](../../../)
@@ -89,7 +86,6 @@ If the output format is an image (BMP, EMF, EPS, GIF, JPEG, PNG, or WebP), only 
 If the output format is TIFF, the output will be saved as a single multi-frame TIFF to the specified stream.
 ## See Also
 
-* Class [SaveOptions](../../../aspose.words.saving/saveoptions/)
 * Class [Watermarker](../)
 * Namespace [Aspose::Words::LowCode](../../)
 * Library [Aspose.Words for C++](../../../)
@@ -118,8 +114,6 @@ If the output format is an image (BMP, EMF, EPS, GIF, JPEG, PNG, or WebP), only 
 If the output format is TIFF, the output will be saved as a single multi-frame TIFF to the specified stream.
 ## See Also
 
-* Class [SaveOptions](../../../aspose.words.saving/saveoptions/)
-* Class [TextWatermarkOptions](../../../aspose.words/textwatermarkoptions/)
 * Class [Watermarker](../)
 * Namespace [Aspose::Words::LowCode](../../)
 * Library [Aspose.Words for C++](../../../)
@@ -147,7 +141,6 @@ If the output format is an image (BMP, EMF, EPS, GIF, JPEG, PNG, or WebP), each 
 If the output format is TIFF, the output will be saved as a single multi-frame TIFF file.
 ## See Also
 
-* Enum [SaveFormat](../../../aspose.words/saveformat/)
 * Class [Watermarker](../)
 * Namespace [Aspose::Words::LowCode](../../)
 * Library [Aspose.Words for C++](../../../)
@@ -176,8 +169,6 @@ If the output format is an image (BMP, EMF, EPS, GIF, JPEG, PNG, or WebP), each 
 If the output format is TIFF, the output will be saved as a single multi-frame TIFF file.
 ## See Also
 
-* Enum [SaveFormat](../../../aspose.words/saveformat/)
-* Class [TextWatermarkOptions](../../../aspose.words/textwatermarkoptions/)
 * Class [Watermarker](../)
 * Namespace [Aspose::Words::LowCode](../../)
 * Library [Aspose.Words for C++](../../../)
@@ -205,7 +196,6 @@ If the output format is an image (BMP, EMF, EPS, GIF, JPEG, PNG, or WebP), each 
 If the output format is TIFF, the output will be saved as a single multi-frame TIFF file.
 ## See Also
 
-* Class [SaveOptions](../../../aspose.words.saving/saveoptions/)
 * Class [Watermarker](../)
 * Namespace [Aspose::Words::LowCode](../../)
 * Library [Aspose.Words for C++](../../../)
@@ -234,8 +224,6 @@ If the output format is an image (BMP, EMF, EPS, GIF, JPEG, PNG, or WebP), each 
 If the output format is TIFF, the output will be saved as a single multi-frame TIFF file.
 ## See Also
 
-* Class [SaveOptions](../../../aspose.words.saving/saveoptions/)
-* Class [TextWatermarkOptions](../../../aspose.words/textwatermarkoptions/)
 * Class [Watermarker](../)
 * Namespace [Aspose::Words::LowCode](../../)
 * Library [Aspose.Words for C++](../../../)
@@ -289,7 +277,6 @@ If the output format is an image (BMP, EMF, EPS, GIF, JPEG, PNG, or WebP), each 
 If the output format is TIFF, the output will be saved as a single multi-frame TIFF file.
 ## See Also
 
-* Class [TextWatermarkOptions](../../../aspose.words/textwatermarkoptions/)
 * Class [Watermarker](../)
 * Namespace [Aspose::Words::LowCode](../../)
 * Library [Aspose.Words for C++](../../../)

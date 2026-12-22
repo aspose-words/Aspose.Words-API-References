@@ -44,7 +44,6 @@ doc->Save(get_ArtifactsDir() + u"Charts.ChartLegend.docx");
 ```
 ## See Also
 
-* Class [ChartLegend](../../chartlegend/)
 * Class [Chart](../)
 * Namespace [Aspose::Words::Drawing::Charts](../../)
 * Library [Aspose.Words for C++](../../../)

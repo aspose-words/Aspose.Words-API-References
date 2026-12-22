@@ -18,8 +18,6 @@ void Aspose::Words::Settings::CompatibilityOptions::set_AlignTablesRowByRow(bool
 
 ## See Also
 
-* [get_AlignTablesRowByRow](../get_aligntablesrowbyrow/)
-
 * Class [CompatibilityOptions](../)
 * Namespace [Aspose::Words::Settings](../../)
 * Library [Aspose.Words for C++](../../../)

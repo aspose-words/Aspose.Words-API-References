@@ -38,8 +38,6 @@ dstDoc->Save(get_ArtifactsDir() + u"DocumentBuilder.DoNotIgnoreHeaderFooter.docx
 ```
 ## See Also
 
-* [get_IgnoreHeaderFooter](../get_ignoreheaderfooter/)
-
 * Class [ImportFormatOptions](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

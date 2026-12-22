@@ -26,10 +26,10 @@ ASSERT_EQ(FileFormatUtil::SaveFormatToLoadFormat(SaveFormat::Html), LoadFormat::
 
 // Some file types can have documents saved to, but not loaded from using Aspose.Words.
 // If we attempt to convert a save format of such a type to a load format, an exception will be thrown.
-ASSERT_THROW(System::Action<>(static_cast<std::function<void()>>([]() -> void
+ASSERT_THROW(static_cast<std::function<void()>>([]() -> void
 {
     FileFormatUtil::SaveFormatToLoadFormat(SaveFormat::Jpeg);
-}))(), System::ArgumentException);
+})(), System::ArgumentException);
 ```
 ## Exceptions
 
@@ -37,8 +37,6 @@ ASSERT_THROW(System::Action<>(static_cast<std::function<void()>>([]() -> void
 
 ## See Also
 
-* Enum [LoadFormat](../../loadformat/)
-* Enum [SaveFormat](../../saveformat/)
 * Class [FileFormatUtil](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

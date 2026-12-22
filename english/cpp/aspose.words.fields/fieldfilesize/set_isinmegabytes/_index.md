@@ -63,8 +63,6 @@ doc->Save(get_ArtifactsDir() + u"Field.FILESIZE.docx");
 ```
 ## See Also
 
-* [get_IsInMegabytes](../get_isinmegabytes/)
-
 * Class [FieldFileSize](../)
 * Namespace [Aspose::Words::Fields](../../)
 * Library [Aspose.Words for C++](../../../)

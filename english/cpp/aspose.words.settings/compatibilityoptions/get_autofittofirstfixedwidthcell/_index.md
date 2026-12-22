@@ -13,7 +13,7 @@ url: /cpp/aspose.words.settings/compatibilityoptions/get_autofittofirstfixedwidt
 Allow Table Columns To Exceed Preferred Widths of Constituent Cells.
 
 ```cpp
-bool Aspose::Words::Settings::CompatibilityOptions::get_AutofitToFirstFixedWidthCell()
+_Bool Aspose::Words::Settings::CompatibilityOptions::get_AutofitToFirstFixedWidthCell()
 ```
 
 ## Remarks

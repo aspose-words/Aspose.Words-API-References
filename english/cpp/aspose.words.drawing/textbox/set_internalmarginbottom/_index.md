@@ -44,8 +44,6 @@ doc->Save(get_ArtifactsDir() + u"Shape.TextBoxMargins.docx");
 ```
 ## See Also
 
-* [get_InternalMarginBottom](../get_internalmarginbottom/)
-
 * Class [TextBox](../)
 * Namespace [Aspose::Words::Drawing](../../)
 * Library [Aspose.Words for C++](../../../)

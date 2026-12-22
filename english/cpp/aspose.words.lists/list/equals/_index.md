@@ -13,7 +13,7 @@ url: /cpp/aspose.words.lists/list/equals/
 Determines whether the specified object is equal in value to the current object.
 
 ```cpp
-bool Aspose::Words::Lists::List::Equals(System::SharedPtr<System::Object> obj) override
+_Bool Aspose::Words::Lists::List::Equals(System::SharedPtr<System::Object> obj) override
 ```
 
 ## See Also
@@ -27,7 +27,7 @@ bool Aspose::Words::Lists::List::Equals(System::SharedPtr<System::Object> obj) o
 Compares with the specified list.
 
 ```cpp
-bool Aspose::Words::Lists::List::Equals(const System::SharedPtr<Aspose::Words::Lists::List> & list)
+_Bool Aspose::Words::Lists::List::Equals(const System::SharedPtr<Aspose::Words::Lists::List> & list)
 ```
 
 ## See Also

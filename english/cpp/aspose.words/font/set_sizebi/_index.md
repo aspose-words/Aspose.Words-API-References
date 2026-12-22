@@ -54,8 +54,6 @@ doc->Save(get_ArtifactsDir() + u"Font.Bidi.docx");
 ```
 ## See Also
 
-* [get_SizeBi](../get_sizebi/)
-
 * Class [Font](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

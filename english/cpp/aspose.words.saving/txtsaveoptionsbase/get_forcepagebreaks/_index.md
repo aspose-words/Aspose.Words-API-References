@@ -15,7 +15,7 @@ Allows to specify whether the page breaks should be preserved during export.
 The default value is **false**.
 
 ```cpp
-bool Aspose::Words::Saving::TxtSaveOptionsBase::get_ForcePageBreaks() const
+_Bool Aspose::Words::Saving::TxtSaveOptionsBase::get_ForcePageBreaks() const
 ```
 
 ## Remarks

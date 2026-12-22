@@ -43,7 +43,6 @@ ASPOSE_ASSERT_EQ(paragraphFrame->get_FrameFormat()->get_VerticalDistanceFromText
 ```
 ## See Also
 
-* Enum [HeightRule](../../heightrule/)
 * Class [FrameFormat](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)

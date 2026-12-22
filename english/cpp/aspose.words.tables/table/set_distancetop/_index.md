@@ -40,8 +40,6 @@ doc->Save(get_ArtifactsDir() + u"Table.DistanceBetweenTableAndText.docx");
 ```
 ## See Also
 
-* [get_DistanceTop](../get_distancetop/)
-
 * Class [Table](../)
 * Namespace [Aspose::Words::Tables](../../)
 * Library [Aspose.Words for C++](../../../)

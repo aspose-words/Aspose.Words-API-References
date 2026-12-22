@@ -49,9 +49,6 @@ doc->Save(get_ArtifactsDir() + u"Table.ChangeFloatingTableProperties.docx");
 ```
 ## See Also
 
-* [get_RelativeHorizontalAlignment](../get_relativehorizontalalignment/)
-
-* Enum [HorizontalAlignment](../../../aspose.words.drawing/horizontalalignment/)
 * Class [Table](../)
 * Namespace [Aspose::Words::Tables](../../)
 * Library [Aspose.Words for C++](../../../)

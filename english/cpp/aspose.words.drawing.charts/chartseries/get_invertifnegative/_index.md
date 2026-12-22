@@ -13,7 +13,7 @@ url: /cpp/aspose.words.drawing.charts/chartseries/get_invertifnegative/
 Specifies whether the parent element shall inverts its colors if the value is negative.
 
 ```cpp
-bool Aspose::Words::Drawing::Charts::ChartSeries::get_InvertIfNegative() override
+_Bool Aspose::Words::Drawing::Charts::ChartSeries::get_InvertIfNegative() override
 ```
 
 ## See Also

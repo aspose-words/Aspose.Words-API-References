@@ -13,7 +13,7 @@ url: /cpp/aspose.words/imagewatermarkoptions/get_iswashout/
 Gets or sets a boolean value which is responsible for washout effect of the watermark. The default value is **true**.
 
 ```cpp
-bool Aspose::Words::ImageWatermarkOptions::get_IsWashout() const
+_Bool Aspose::Words::ImageWatermarkOptions::get_IsWashout() const
 ```
 
 ## Examples

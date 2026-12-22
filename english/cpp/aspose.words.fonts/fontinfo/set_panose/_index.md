@@ -60,8 +60,6 @@ while (fontCollectionEnumerator->MoveNext())
 ```
 ## See Also
 
-* [get_Panose](../get_panose/)
-
 * Class [FontInfo](../)
 * Namespace [Aspose::Words::Fonts](../../)
 * Library [Aspose.Words for C++](../../../)

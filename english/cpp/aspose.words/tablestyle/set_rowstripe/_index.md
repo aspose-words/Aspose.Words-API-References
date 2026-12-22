@@ -69,8 +69,6 @@ doc->Save(get_ArtifactsDir() + u"Table.AlternatingRowStyles.docx");
 ```
 ## See Also
 
-* [get_RowStripe](../get_rowstripe/)
-
 * Class [TableStyle](../)
 * Namespace [Aspose::Words](../../)
 * Library [Aspose.Words for C++](../../../)
