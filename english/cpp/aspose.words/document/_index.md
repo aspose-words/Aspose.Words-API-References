@@ -54,6 +54,7 @@ class Document : public DocumentBase,
 | [Protect](./protect/)(Aspose::Words::ProtectionType, const System::String \&) | Protects the document from changes and optionally sets a protection password. |
 | [RemoveBlankPages](./removeblankpages/)() | Removes blank pages from the document. |
 | [RemoveCustomizations](./removecustomizations/)() | Removes toolbar and keyboard command customizations from the document. |
+| [RemoveDocumentInformation](./removedocumentinformation/)(Aspose::Words::RemoveDocumentInformationType) | Removes the specified kinds of information from the document. |
 | [RemoveExternalSchemaReferences](./removeexternalschemareferences/)() | Removes external XML schema references from this document. |
 | [RemoveMacros](./removemacros/)() | Removes all macros (the VBA project) as well as toolbars and command customizations from the document. |
 | [RenderToScale](./rendertoscale/)(int32_t, const System::SharedPtr\<System::Drawing::Graphics\> \&, float, float, float) | Renders a document page into a Graphics object to a specified scale. |

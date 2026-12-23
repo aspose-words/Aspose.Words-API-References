@@ -51,10 +51,10 @@ dstDoc->get_FirstSection()->get_Body()->get_FirstParagraph()->AppendChild<System
 // Every node has a parent document, which is the document that contains the node.
 // Inserting a node into a document that the node does not belong to will throw an exception.
 ASPOSE_ASSERT_NE(srcDoc->get_FirstSection()->get_Document(), dstDoc);
-ASSERT_THROW(System::Action<>(static_cast<std::function<void()>>([&dstDoc, &srcDoc]() -> void
+ASSERT_THROW(static_cast<std::function<void()>>([&dstDoc, &srcDoc]() -> void
 {
     dstDoc->AppendChild<System::SharedPtr<Aspose::Words::Section>>(srcDoc->get_FirstSection());
-}))(), System::ArgumentException);
+})(), System::ArgumentException);
 
 // Use the ImportNode method to create a copy of a node, which will have the document
 // that called the ImportNode method set as its new owner document.

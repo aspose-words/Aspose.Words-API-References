@@ -2,7 +2,7 @@
 title: Aspose::Words::Drawing::LayoutFlow enum
 linktitle: LayoutFlow
 second_title: Aspose.Words for C++ API Reference
-description: 'Aspose::Words::Drawing::LayoutFlow enum. Determines the flow of the text layout in a textbox in C++.'
+description: 'Aspose::Words::Drawing::LayoutFlow enum. Determines the flow of the text layout in a text box in C++.'
 type: docs
 weight: 30000
 url: /cpp/aspose.words.drawing/layoutflow/
@@ -10,7 +10,7 @@ url: /cpp/aspose.words.drawing/layoutflow/
 ## LayoutFlow enum
 
 
-Determines the flow of the text layout in a textbox.
+Determines the flow of the text layout in a text box.
 
 ```cpp
 enum class LayoutFlow : int

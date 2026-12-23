@@ -2,7 +2,7 @@
 title: Aspose::Words::Saving::ExportFontFormat enum
 linktitle: ExportFontFormat
 second_title: Aspose.Words for C++ API Reference
-description: 'Aspose::Words::Saving::ExportFontFormat enum. Indicates the format that is used to export fonts while rendering to HTML fixed format in C++.'
+description: 'Aspose::Words::Saving::ExportFontFormat enum. Indicates the format that is used to export fonts while rendering to HTML fixed or SVG format in C++.'
 type: docs
 weight: 54000
 url: /cpp/aspose.words.saving/exportfontformat/
@@ -10,7 +10,7 @@ url: /cpp/aspose.words.saving/exportfontformat/
 ## ExportFontFormat enum
 
 
-Indicates the format that is used to export fonts while rendering to HTML fixed format.
+Indicates the format that is used to export fonts while rendering to HTML fixed or SVG format.
 
 ```cpp
 enum class ExportFontFormat : int
@@ -53,6 +53,7 @@ else
 ## See Also
 
 * [FontFormat](../htmlfixedsaveoptions/get_fontformat/)
+* [FontFormat](../svgsaveoptions/get_fontformat/)
 
 * Namespace [Aspose::Words::Saving](../)
 * Library [Aspose.Words for C++](../../)

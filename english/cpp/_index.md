@@ -37,6 +37,7 @@ is_root: true
 | [Aspose::Words::Replacing](./aspose.words.replacing/) | The Aspose.Words.Replacing namespace provides classes to manipulate with find/replace operations over the document tree. |
 | [Aspose::Words::Saving](./aspose.words.saving/) | The Aspose.Words.Saving namespace provides classes and enumerations that allow to specify additional options for saving or converting documents. |
 | [Aspose::Words::Settings](./aspose.words.settings/) | The Aspose.Words.Settings namespace contains classes and enums that are used when specifying various settings and options stored in a document. These are mail merge, write protection, compatibility and other settings. |
+| [Aspose::Words::Shaping](./aspose.words.shaping/) | The Aspose.Words.Shaping namespace contains classes to provide support for OpenType features using external text shaping engines. |
 | [Aspose::Words::Tables](./aspose.words.tables/) | The Aspose.Words.Tables namespace contains classes that represent tables, rows, cells and their formatting. |
 | [Aspose::Words::Themes](./aspose.words.themes/) | The Aspose.Words.Themes namespace provides classes that allow to access theme information in Microsoft Word documents. |
 | [Aspose::Words::Vba](./aspose.words.vba/) | The Aspose.Words.Vba namespace provides classes to work with VBA projects. |

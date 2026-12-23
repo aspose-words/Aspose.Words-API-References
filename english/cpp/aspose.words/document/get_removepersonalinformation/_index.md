@@ -37,15 +37,23 @@ doc->StopTrackRevisions();
 // Privacy Options -> "Remove personal information from file properties on save" in Microsoft Word.
 doc->set_RemovePersonalInformation(saveWithoutPersonalInfo);
 
-// This option will not take effect during a save operation made using Aspose.Words.
-// Personal data will be removed from our document with the flag set when we save it manually using Microsoft Word.
+// This option will take effect during a save operation made using Aspose.Words.
+// Personal data will be removed from our document with the flag set when we save it.
 doc->Save(get_ArtifactsDir() + u"Document.RemovePersonalInformation.docx");
 doc = System::MakeObject<Aspose::Words::Document>(System::String(get_ArtifactsDir() + u"Document.RemovePersonalInformation.docx"));
 
 ASPOSE_ASSERT_EQ(doc->get_RemovePersonalInformation(), saveWithoutPersonalInfo);
-ASSERT_EQ(doc->get_BuiltInDocumentProperties()->get_Author(), u"John Doe");
-ASSERT_EQ(doc->get_BuiltInDocumentProperties()->get_Company(), u"Placeholder Inc.");
 ASSERT_EQ(doc->get_Revisions()->idx_get(0)->get_Author(), u"John Doe");
+if (saveWithoutPersonalInfo)
+{
+    ASSERT_EQ(doc->get_BuiltInDocumentProperties()->get_Author(), u"");
+    ASSERT_EQ(doc->get_BuiltInDocumentProperties()->get_Company(), u"");
+}
+else
+{
+    ASSERT_EQ(doc->get_BuiltInDocumentProperties()->get_Author(), u"John Doe");
+    ASSERT_EQ(doc->get_BuiltInDocumentProperties()->get_Company(), u"Placeholder Inc.");
+}
 ```
 ## See Also
 

@@ -36,6 +36,7 @@ enum class LoadFormat : int
 | FlatOpcTemplate | 26 | Office Open XML WordprocessingML Template (macro-free) stored in a flat XML file instead of a ZIP package. |
 | FlatOpcTemplateMacroEnabled | 27 | Office Open XML WordprocessingML Macro-Enabled Template stored in a flat XML file instead of a ZIP package. |
 | Html | 50 | HTML format. |
+| Hwp | 66 | Hancom Hangul (HWP 5.0) binary document. Load only. |
 | Markdown | 63 | Markdown text document. |
 | Mhtml | 51 | MHTML (Web archive) format. |
 | Mobi | 52 | MOBI format. Used by MobiPocket reader and Amazon Kindle readers. |
@@ -47,6 +48,7 @@ enum class LoadFormat : int
 | Text | 62 | Plain Text. |
 | Unknown | 255 | Unrecognized format, cannot be loaded by Aspose.Words. |
 | WordML | 31 | Microsoft Word 2003 WordprocessingML format. |
+| WordPerfect | 68 | WordPerfect 6.x or later document. |
 | Xml | 65 | XML document. |
 
 ## Examples
@@ -98,6 +100,32 @@ ASSERT_TRUE(imageShape->get_IsImage());
 
 // This output document will display the image that was missing.
 doc->Save(get_ArtifactsDir() + u"HtmlLoadOptions.BaseUri.docx");
+```
+
+Shows how to load a Hancom Hangul document.
+
+```cpp
+System::SharedPtr<Aspose::Words::FileFormatInfo> info = FileFormatUtil::DetectFileFormat(get_MyDir() + u"HWP document.hwp");
+ASSERT_EQ(info->get_LoadFormat(), LoadFormat::Hwp);
+
+auto loadOptions = System::MakeObject<Aspose::Words::Loading::LoadOptions>();
+loadOptions->set_LoadFormat(LoadFormat::Hwp);
+auto doc = System::MakeObject<Aspose::Words::Document>(get_MyDir() + u"HWP document.hwp", loadOptions);
+
+doc->Save(get_ArtifactsDir() + u"LoadOptions.LoadHwp.docx");
+```
+
+Shows how to load a WordPerfect document.
+
+```cpp
+System::SharedPtr<Aspose::Words::FileFormatInfo> info = FileFormatUtil::DetectFileFormat(get_MyDir() + u"WordPerfect document.wpd");
+ASSERT_EQ(info->get_LoadFormat(), LoadFormat::WordPerfect);
+
+auto loadOptions = System::MakeObject<Aspose::Words::Loading::LoadOptions>();
+loadOptions->set_LoadFormat(LoadFormat::WordPerfect);
+auto doc = System::MakeObject<Aspose::Words::Document>(get_MyDir() + u"WordPerfect document.wpd", loadOptions);
+
+doc->Save(get_ArtifactsDir() + u"LoadOptions.LoadWordPerfect.docx");
 ```
 ## See Also
 
