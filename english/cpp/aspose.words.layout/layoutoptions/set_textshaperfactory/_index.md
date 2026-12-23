@@ -10,7 +10,7 @@ url: /cpp/aspose.words.layout/layoutoptions/set_textshaperfactory/
 ## LayoutOptions::set_TextShaperFactory method
 
 
-Sets ITextShaperFactory implementation used for Advanced Typography rendering features.
+Sets [ITextShaperFactory](../../../aspose.words.shaping/itextshaperfactory/) implementation used for Advanced Typography rendering features.
 
 ```cpp
 void Aspose::Words::Layout::LayoutOptions::set_TextShaperFactory(const System::SharedPtr<Aspose::Words::Shaping::ITextShaperFactory> & value)
@@ -20,6 +20,7 @@ void Aspose::Words::Layout::LayoutOptions::set_TextShaperFactory(const System::S
 
 * [get_TextShaperFactory](../get_textshaperfactory/)
 
+* Interface [ITextShaperFactory](../../../aspose.words.shaping/itextshaperfactory/)
 * Class [LayoutOptions](../)
 * Namespace [Aspose::Words::Layout](../../)
 * Library [Aspose.Words for C++](../../../)

@@ -22,29 +22,33 @@ class SvgSaveOptions : public FixedPageSaveOptions
 | Method | Description |
 | --- | --- |
 | [SvgSaveOptions](./svgsaveoptions/)() |  |
-| [get_ExportEmbeddedImages](./get_exportembeddedimages/)() const | Specifies whether images should be embedded into the SVG document as base64. Be aware that activating this option can lead to a significant increase in the size of the output SVG file. |
-| [get_FitToViewPort](./get_fittoviewport/)() const | Specifies if the output SVG should fill the available viewport area (browser window or container). When set to **true** width and height of output SVG are set to 100%. 
-The default value is **false**. |
-| [get_IdPrefix](./get_idprefix/)() const | Specifies a prefix that is prepended to all generated element IDs in the output document. Default value is null and no prefix is prepended. |
+| [get_ExportEmbeddedFonts](./get_exportembeddedfonts/)() const | Specifies whether fonts should be embedded into the SVG document in Base64 encoding. Default is . |
+| [get_ExportEmbeddedImages](./get_exportembeddedimages/)() const | Specifies whether images should be embedded into the SVG document in Base64 encoding. Be aware that activating this option can lead to a significant increase in the size of the output SVG file. |
+| [get_FitToViewPort](./get_fittoviewport/)() const | Specifies if the output SVG should fill the available viewport area (browser window or container). When set to  width and height of output SVG are set to 100%. 
+The default value is . |
+| [get_FontFormat](./get_fontformat/)() const | Gets or sets [ExportFontFormat](../exportfontformat/) used for font exporting. Default value is [Woff](../exportfontformat/). |
+| [get_IdPrefix](./get_idprefix/)() const | Specifies a prefix that is prepended to all generated element IDs in the output document. Default value is  and no prefix is prepended. |
 | [get_MaxImageResolution](./get_maximageresolution/)() const | Gets or sets a value in pixels per inch that limits resolution of exported raster images. Default value is zero. |
-| [get_RemoveJavaScriptFromLinks](./get_removejavascriptfromlinks/)() const | Specifies whether JavaScript will be removed from links. Default is **false**. If this option is enabled, all links containing JavaScript will be replaced with "javascript:void(0)". |
-| [get_ResourceSavingCallback](./get_resourcesavingcallback/)() const | Allows to control how resources (images) are saved when a document is exported to SVG format. |
-| [get_ResourcesFolder](./get_resourcesfolder/)() const | Specifies the physical folder where resources (images) are saved when exporting a document to Svg format. Default is **null**. |
-| [get_ResourcesFolderAlias](./get_resourcesfolderalias/)() const | Specifies the name of the folder used to construct image URIs written into an SVG document. Default is **null**. |
+| [get_RemoveJavaScriptFromLinks](./get_removejavascriptfromlinks/)() const | Specifies whether JavaScript will be removed from links. Default is . If this option is enabled, all links containing JavaScript will be replaced with "javascript:void(0)". |
+| [get_ResourceSavingCallback](./get_resourcesavingcallback/)() const | Allows to control how resources (images and fonts) are saved when a document is exported to SVG format. |
+| [get_ResourcesFolder](./get_resourcesfolder/)() const | Specifies the physical folder where resources (images and fonts) are saved when exporting a document to Svg format. Default is . |
+| [get_ResourcesFolderAlias](./get_resourcesfolderalias/)() const | Specifies the name of the folder used to construct resource (image and font) URIs written into an SVG document. Default is . |
 | [get_SaveFormat](./get_saveformat/)() override | Specifies the format in which the document will be saved if this save options object is used. Can only be [Svg](../../aspose.words/saveformat/). |
-| [get_ShowPageBorder](./get_showpageborder/)() const | Controls whether a border is added to the outline of the page. Default is **true**. |
+| [get_ShowPageBorder](./get_showpageborder/)() const | Controls whether a border is added to the outline of the page. Default is . |
 | [get_TextOutputMode](./get_textoutputmode/)() const | Gets or sets a value determining how text should be rendered in SVG. |
-| [set_ExportEmbeddedImages](./set_exportembeddedimages/)(bool) | Specifies whether images should be embedded into the SVG document as base64. Be aware that activating this option can lead to a significant increase in the size of the output SVG file. |
-| [set_FitToViewPort](./set_fittoviewport/)(bool) | Specifies if the output SVG should fill the available viewport area (browser window or container). When set to **true** width and height of output SVG are set to 100%. 
-The default value is **false**. |
-| [set_IdPrefix](./set_idprefix/)(const System::String \&) | Specifies a prefix that is prepended to all generated element IDs in the output document. Default value is null and no prefix is prepended. |
+| [set_ExportEmbeddedFonts](./set_exportembeddedfonts/)(bool) | Specifies whether fonts should be embedded into the SVG document in Base64 encoding. Default is . |
+| [set_ExportEmbeddedImages](./set_exportembeddedimages/)(bool) | Specifies whether images should be embedded into the SVG document in Base64 encoding. Be aware that activating this option can lead to a significant increase in the size of the output SVG file. |
+| [set_FitToViewPort](./set_fittoviewport/)(bool) | Specifies if the output SVG should fill the available viewport area (browser window or container). When set to  width and height of output SVG are set to 100%. 
+The default value is . |
+| [set_FontFormat](./set_fontformat/)(Aspose::Words::Saving::ExportFontFormat) | Sets [ExportFontFormat](../exportfontformat/) used for font exporting. Default value is [Woff](../exportfontformat/). |
+| [set_IdPrefix](./set_idprefix/)(const System::String \&) | Specifies a prefix that is prepended to all generated element IDs in the output document. Default value is  and no prefix is prepended. |
 | [set_MaxImageResolution](./set_maximageresolution/)(int32_t) | Sets a value in pixels per inch that limits resolution of exported raster images. Default value is zero. |
-| [set_RemoveJavaScriptFromLinks](./set_removejavascriptfromlinks/)(bool) | Specifies whether JavaScript will be removed from links. Default is **false**. If this option is enabled, all links containing JavaScript will be replaced with "javascript:void(0)". |
-| [set_ResourceSavingCallback](./set_resourcesavingcallback/)(const System::SharedPtr\<Aspose::Words::Saving::IResourceSavingCallback\> \&) | Allows to control how resources (images) are saved when a document is exported to SVG format. |
-| [set_ResourcesFolder](./set_resourcesfolder/)(const System::String \&) | Specifies the physical folder where resources (images) are saved when exporting a document to Svg format. Default is **null**. |
-| [set_ResourcesFolderAlias](./set_resourcesfolderalias/)(const System::String \&) | Specifies the name of the folder used to construct image URIs written into an SVG document. Default is **null**. |
+| [set_RemoveJavaScriptFromLinks](./set_removejavascriptfromlinks/)(bool) | Specifies whether JavaScript will be removed from links. Default is . If this option is enabled, all links containing JavaScript will be replaced with "javascript:void(0)". |
+| [set_ResourceSavingCallback](./set_resourcesavingcallback/)(const System::SharedPtr\<Aspose::Words::Saving::IResourceSavingCallback\> \&) | Allows to control how resources (images and fonts) are saved when a document is exported to SVG format. |
+| [set_ResourcesFolder](./set_resourcesfolder/)(const System::String \&) | Specifies the physical folder where resources (images and fonts) are saved when exporting a document to Svg format. Default is . |
+| [set_ResourcesFolderAlias](./set_resourcesfolderalias/)(const System::String \&) | Specifies the name of the folder used to construct resource (image and font) URIs written into an SVG document. Default is . |
 | [set_SaveFormat](./set_saveformat/)(Aspose::Words::SaveFormat) override | Specifies the format in which the document will be saved if this save options object is used. Can only be [Svg](../../aspose.words/saveformat/). |
-| [set_ShowPageBorder](./set_showpageborder/)(bool) | Controls whether a border is added to the outline of the page. Default is **true**. |
+| [set_ShowPageBorder](./set_showpageborder/)(bool) | Controls whether a border is added to the outline of the page. Default is . |
 | [set_TextOutputMode](./set_textoutputmode/)(Aspose::Words::Saving::SvgTextOutputMode) | Sets a value determining how text should be rendered in SVG. |
 | [Equals](../fixedpagesaveoptions/equals/)(System::SharedPtr\<System::Object\>) override | Determines whether the specified object is equal in value to the current object. |
 | [get_ColorMode](../fixedpagesaveoptions/get_colormode/)() const | Gets or sets a value determining how colors are rendered. |
