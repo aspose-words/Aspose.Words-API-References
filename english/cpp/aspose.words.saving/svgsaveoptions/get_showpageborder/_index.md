@@ -2,7 +2,7 @@
 title: Aspose::Words::Saving::SvgSaveOptions::get_ShowPageBorder method
 linktitle: get_ShowPageBorder
 second_title: Aspose.Words for C++ API Reference
-description: 'Aspose::Words::Saving::SvgSaveOptions::get_ShowPageBorder method. Controls whether a border is added to the outline of the page. Default is true in C++.'
+description: 'Aspose::Words::Saving::SvgSaveOptions::get_ShowPageBorder method. Controls whether a border is added to the outline of the page. Default is  in C++.'
 type: docs
 weight: 9000
 url: /cpp/aspose.words.saving/svgsaveoptions/get_showpageborder/
@@ -10,7 +10,7 @@ url: /cpp/aspose.words.saving/svgsaveoptions/get_showpageborder/
 ## SvgSaveOptions::get_ShowPageBorder method
 
 
-Controls whether a border is added to the outline of the page. Default is **true**.
+Controls whether a border is added to the outline of the page. Default is .
 
 ```cpp
 bool Aspose::Words::Saving::SvgSaveOptions::get_ShowPageBorder() const

@@ -2,7 +2,7 @@
 title: Aspose::Words::Saving::SvgSaveOptions::set_IdPrefix method
 linktitle: set_IdPrefix
 second_title: Aspose.Words for C++ API Reference
-description: 'Aspose::Words::Saving::SvgSaveOptions::set_IdPrefix method. Specifies a prefix that is prepended to all generated element IDs in the output document. Default value is null and no prefix is prepended in C++.'
+description: 'Aspose::Words::Saving::SvgSaveOptions::set_IdPrefix method. Specifies a prefix that is prepended to all generated element IDs in the output document. Default value is  and no prefix is prepended in C++.'
 type: docs
 weight: 14250
 url: /cpp/aspose.words.saving/svgsaveoptions/set_idprefix/
@@ -10,7 +10,7 @@ url: /cpp/aspose.words.saving/svgsaveoptions/set_idprefix/
 ## SvgSaveOptions::set_IdPrefix method
 
 
-Specifies a prefix that is prepended to all generated element IDs in the output document. Default value is null and no prefix is prepended.
+Specifies a prefix that is prepended to all generated element IDs in the output document. Default value is  and no prefix is prepended.
 
 ```cpp
 void Aspose::Words::Saving::SvgSaveOptions::set_IdPrefix(const System::String & value)
